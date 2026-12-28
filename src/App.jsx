@@ -30,6 +30,7 @@ import StatsPanel from './components/stats/StatsPanel.jsx'
 import VerbsTab from './components/verbs/VerbsTab.jsx'
 import VerbRules from './components/rules/VerbRules.jsx'
 import Segmented from './components/ui/Segmented.jsx'
+import TravelTab from './components/travel/TravelTab.jsx'
 import KanjiTab from './components/kanji/KanjiTab.jsx'
 import FilterBar from './components/FilterBar.jsx'
 import DailyBanner from './components/DailyBanner.jsx'
@@ -364,6 +365,7 @@ export default function App() {
           )}
           {tab === 'verbs' && verbView === 'gym' && <VerbsTab focusVerb={gymVerb} onClearFocus={() => setGymVerb(null)} verbs={verbs} lessonOfVerb={lessonOfVerb} filterBar={filterBar} errors={errors} furigana={furigana} onStudy={handleStudy} />}
           {tab === 'kanji' && <KanjiTab deck={deck} furigana={furigana} onFurigana={setFurigana} onStudy={handleStudy} />}
+          {tab === 'travel' && <TravelTab />}
           {tab === 'stats' && <StatsPanel cards={deck} stats={stats} progress={progress} onExport={handleExport} onImport={handleImport} />}
         </main>
       </div>

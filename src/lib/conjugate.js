@@ -128,6 +128,7 @@ const ROMAJI = Object.fromEntries(
     .map((s) => [s[0], s.slice(1)]),
 )
 const SMALL = { ゃ: 'a', ゅ: 'u', ょ: 'o' }
+const SMALL_VOWEL = { ぁ: 'a', ぃ: 'i', ぇ: 'e', ぉ: 'o' } // チェ che, フィ fi, ウィ wi
 
 export function toRomaji(text) {
   // Katakana → hiragana first.
@@ -145,6 +146,11 @@ export function toRomaji(text) {
     const small = SMALL[kana[i + 1]]
     if (small) {
       r = r.slice(0, -1) + (/^(sh|ch|j)/.test(r) ? '' : 'y') + small
+      i++
+    }
+    const vowel = SMALL_VOWEL[kana[i + 1]]
+    if (vowel) {
+      r = (r === 'u' ? 'w' : r.slice(0, -1)) + vowel
       i++
     }
     out += double ? r[0] + r : r

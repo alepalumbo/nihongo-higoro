@@ -7,6 +7,7 @@ export const TABS = [
   { id: 'quiz', label: 'Quiz', icon: '📝', main: true },
   { id: 'verbs', label: 'Verbi', icon: '🏋️', main: true },
   { id: 'kanji', label: 'Kanji', icon: '漢' },
+  { id: 'travel', label: 'Viaggio', icon: '✈️' },
   { id: 'stats', label: 'Statistiche', icon: '📊' },
 ]
 
