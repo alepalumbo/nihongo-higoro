@@ -104,7 +104,7 @@ export default function FlashcardTab({ cards, furigana, onStudy }) {
         correct: s.correct + (correct ? 1 : 0),
         total: s.total + 1,
       }))
-      onStudy({ correct, topic: card.topic })
+      onStudy({ correct, topic: card.topic, key: card.key })
     }
     go(1)
   }

@@ -5,6 +5,7 @@ import { parseMarkdown } from './lib/parseMarkdown.js'
 import { mergeLessons } from './lib/merge.js'
 import { assignLessons } from './lib/lessons.js'
 import { EMPTY_STATS, recordStudy } from './lib/stats.js'
+import { applyAnswer, applyGrade, EMPTY_PROGRESS, normalizeProgress } from './lib/progress.js'
 import { BUNDLED_VERBS, isValidVerbs } from './lib/verbs.js'
 import { fetchRemoteData, SyncError } from './lib/sync.js'
 import { useOnline } from './hooks/useOnline.js'
@@ -19,6 +20,7 @@ import ThemeToggle from './components/ThemeToggle.jsx'
 import UploadButton from './components/UploadButton.jsx'
 import BottomNav from './components/BottomNav.jsx'
 import LessonsTab from './components/lessons/LessonsTab.jsx'
+import TodayTab from './components/today/TodayTab.jsx'
 import FlashcardTab from './components/flashcards/FlashcardTab.jsx'
 import StatsPanel from './components/stats/StatsPanel.jsx'
 import VerbsTab from './components/verbs/VerbsTab.jsx'
@@ -60,6 +62,8 @@ export default function App() {
   const [lessons, setLessons] = useLocalStorage(KEYS.lessons, [])
   const [cards, setCards] = useLocalStorage(KEYS.cards, [])
   const [stats, setStats] = useLocalStorage(KEYS.stats, EMPTY_STATS)
+  const [storedProgress, setProgress] = useLocalStorage(KEYS.progress, EMPTY_PROGRESS)
+  const progress = useMemo(() => normalizeProgress(storedProgress), [storedProgress])
   const [dark, setDark] = useLocalStorage(KEYS.darkmode, false)
   const [furigana, setFurigana] = useState('furigana')
   const [confirm, setConfirm] = useState(CLOSED_CONFIRM)
@@ -182,9 +186,16 @@ export default function App() {
     }
   }
 
-  // Every answer (flashcards, verbs, kanji) goes through here.
+  // Every right/wrong answer goes through here: { correct, topic, key?, errorId? }.
   function handleStudy(event) {
     setStats((s) => recordStudy(s, event))
+    if (event.key || event.errorId) setProgress((p) => applyAnswer(p, event))
+  }
+
+  // SRS review of a card ("Oggi").
+  function handleGrade(card, grade) {
+    setStats((s) => recordStudy(s, { correct: grade !== 'again', topic: card.topic }))
+    setProgress((p) => applyGrade(p, { key: card.key, grade }))
   }
 
   return (
@@ -238,6 +249,15 @@ export default function App() {
 
         {/* Content */}
         <main key={tab}>
+          {tab === 'today' && (
+            <TodayTab
+              cards={deck}
+              progress={progress}
+              furigana={furigana}
+              onGrade={handleGrade}
+              onPrefs={(patch) => setProgress((p) => ({ ...normalizeProgress(p), prefs: { ...progress.prefs, ...patch } }))}
+            />
+          )}
           {tab === 'lessons' && <LessonsTab lessons={lessons} furigana={furigana} />}
           {tab === 'flashcards' && <FlashcardTab cards={deck} furigana={furigana} onStudy={handleStudy} />}
           {tab === 'verbs' && <VerbsTab verbs={verbs} furigana={furigana} onStudy={handleStudy} />}

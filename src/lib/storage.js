@@ -5,6 +5,7 @@ export const KEYS = {
   cards: 'mayu_cards',
   stats: 'mayu_stats',
   darkmode: 'mayu_darkmode',
+  progress: 'mayu_progress', // SRS, seen cards, errors (progress.js)
   verbPrefs: 'mayu_verbi_prefs',
   verbs: 'mayu_verbi', // verbi_studiati.json from the last GitHub sync
 }

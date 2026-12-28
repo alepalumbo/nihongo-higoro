@@ -164,7 +164,7 @@ function Score({ score, onReset }) {
   )
 }
 
-function useQuiz(build, deps, onStudy, topic = 'kanji') {
+function useQuiz(build, keyOf, deps, onStudy, topic = 'kanji') {
   const [q, setQ] = useState(() => build(null)) // first question ready on mount, no empty flash
   const [picked, setPicked] = useState(null)
   const [score, setScore] = useState({ correct: 0, total: 0 })
@@ -187,13 +187,13 @@ function useQuiz(build, deps, onStudy, topic = 'kanji') {
     setPicked(o)
     const ok = o === q.answer
     setScore((s) => ({ correct: s.correct + (ok ? 1 : 0), total: s.total + 1 }))
-    onStudy({ correct: ok, topic })
+    onStudy({ correct: ok, topic, key: keyOf(q) })
   }
   return { q, picked, pick, next, score, reset: () => setScore({ correct: 0, total: 0 }) }
 }
 
 function MeaningQuiz({ items, onStudy, onOpen }) {
-  const { q, picked, pick, next, score, reset } = useQuiz((prev) => buildMeaningQuestion(items, prev?.target), [items], onStudy)
+  const { q, picked, pick, next, score, reset } = useQuiz((prev) => buildMeaningQuestion(items, prev?.target), (q) => q.target.card.key, [items], onStudy)
   if (!q) return <Empty icon="❓" title="Servono almeno 4 kanji" hint="Scegli “Tutti” o una categoria con più kanji." />
   const done = picked != null
   return (
@@ -224,7 +224,7 @@ function PhraseQuiz({ deck, items, furigana, onStudy }) {
     () => phraseCandidates(deck.filter((c) => c.topic === 'frase'), items),
     [deck, items],
   )
-  const { q, picked, pick, next, score, reset } = useQuiz((prev) => buildPhraseQuestion(candidates, items, prev?.phrase), [candidates], onStudy)
+  const { q, picked, pick, next, score, reset } = useQuiz((prev) => buildPhraseQuestion(candidates, items, prev?.phrase), (q) => q.phrase.key, [candidates], onStudy)
 
   if (!q) {
     return (
