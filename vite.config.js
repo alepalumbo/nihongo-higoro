@@ -8,7 +8,6 @@ export default defineConfig({
     react(),
     VitePWA({
       registerType: 'autoUpdate',
-      includeAssets: ['favicon.ico', 'apple-touch-icon.png'],
       manifest: {
         name: 'Nihongo Higoro',
         short_name: 'Nihongo Higoro',
@@ -26,6 +25,7 @@ export default defineConfig({
           { src: 'pwa-maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
         ],
       },
+      includeManifestIcons: false, // already matched by globPatterns
       workbox: {
         // Precache the whole app shell so it runs fully offline after install.
         globPatterns: ['**/*.{js,css,html,svg,png,ico,woff,woff2,json}'],
