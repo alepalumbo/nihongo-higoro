@@ -22,6 +22,7 @@ import UploadButton from './components/UploadButton.jsx'
 import BottomNav from './components/BottomNav.jsx'
 import LessonsTab from './components/lessons/LessonsTab.jsx'
 import TodayTab from './components/today/TodayTab.jsx'
+import QuizTab from './components/quiz/QuizTab.jsx'
 import FlashcardTab from './components/flashcards/FlashcardTab.jsx'
 import StatsPanel from './components/stats/StatsPanel.jsx'
 import VerbsTab from './components/verbs/VerbsTab.jsx'
@@ -291,6 +292,9 @@ export default function App() {
           )}
           {tab === 'lessons' && <LessonsTab lessons={lessons} furigana={furigana} />}
           {tab === 'flashcards' && <FlashcardTab cards={studyDeck} filterBar={filterBar} furigana={furigana} onStudy={handleStudy} />}
+          {tab === 'quiz' && (
+            <QuizTab deck={deck} cards={studyDeck} filterBar={filterBar} errors={errors} furigana={furigana} onStudy={handleStudy} />
+          )}
           {tab === 'verbs' && <VerbsTab verbs={verbs} lessonOfVerb={lessonOfVerb} filterBar={filterBar} errors={errors} furigana={furigana} onStudy={handleStudy} />}
           {tab === 'kanji' && <KanjiTab deck={deck} furigana={furigana} onFurigana={setFurigana} onStudy={handleStudy} />}
           {tab === 'stats' && <StatsPanel cards={deck} stats={stats} />}

@@ -1,6 +1,7 @@
 // Multiple-choice answers. Before a pick every option is clickable; after it,
-// the right answer turns green and a wrong pick turns red.
-export default function ChoiceGrid({ options, answer, picked, onPick, optionClass = '' }) {
+// the right answer turns green and a wrong pick turns red. `render` draws an
+// option when plain text is not enough.
+export default function ChoiceGrid({ options, answer, picked, onPick, optionClass = '', render = (o) => o }) {
   const done = picked != null
   return (
     <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
@@ -23,7 +24,7 @@ export default function ChoiceGrid({ options, answer, picked, onPick, optionClas
           >
             {done && isAnswer && <span aria-hidden>✓ </span>}
             {done && isPicked && !isAnswer && <span aria-hidden>✗ </span>}
-            {o}
+            {render(o)}
           </button>
         )
       })}

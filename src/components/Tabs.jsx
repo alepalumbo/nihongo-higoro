@@ -3,7 +3,8 @@
 export const TABS = [
   { id: 'today', label: 'Oggi', icon: '📅', main: true },
   { id: 'lessons', label: 'Lezioni', icon: '📖', main: true },
-  { id: 'flashcards', label: 'Flashcard', icon: '🃏', main: true },
+  { id: 'flashcards', label: 'Flashcard', icon: '🃏' },
+  { id: 'quiz', label: 'Quiz', icon: '📝', main: true },
   { id: 'verbs', label: 'Verbi', icon: '🏋️', main: true },
   { id: 'kanji', label: 'Kanji', icon: '漢' },
   { id: 'stats', label: 'Statistiche', icon: '📊' },

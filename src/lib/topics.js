@@ -14,6 +14,7 @@ export const TOPIC_STYLES = {
   numero:      { badge: 'bg-amber-500',  soft: 'bg-amber-100 text-amber-700 ring-amber-200',  dot: 'bg-amber-500' },
   saluto:      { badge: 'bg-cyan-500',   soft: 'bg-cyan-100 text-cyan-700 ring-cyan-200',     dot: 'bg-cyan-500' },
   kanji:       { badge: 'bg-stone-700',  soft: 'bg-stone-100 text-stone-700 ring-stone-200',  dot: 'bg-stone-700' },
+  grammatica:  { badge: 'bg-indigo-500', soft: 'bg-indigo-100 text-indigo-700 ring-indigo-200', dot: 'bg-indigo-500' },
   altro:       { badge: 'bg-gray-400',   soft: 'bg-gray-100 text-gray-600 ring-gray-200',     dot: 'bg-gray-400' },
 }
 

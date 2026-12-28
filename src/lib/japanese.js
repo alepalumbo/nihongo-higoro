@@ -88,7 +88,12 @@ export function segmentFurigana(kana, reading) {
     let rt
     if (next) {
       const nextNorm = kataToHira(next.text)
-      const q = nreading.indexOf(nextNorm, p)
+      // A kanji takes at least one kana, and a final kana run ends the word
+      // (聞き手 ききて, 大きい おおきい).
+      const isLast = i + 2 === runs.length
+      const q = isLast && nreading.length - nextNorm.length > p && nreading.endsWith(nextNorm)
+        ? nreading.length - nextNorm.length
+        : nreading.indexOf(nextNorm, p + 1)
       if (q !== -1) {
         rt = reading.slice(p, q)
         p = q
@@ -105,3 +110,21 @@ export function segmentFurigana(kana, reading) {
 
   return segs
 }
+
+// Hand-written sentences use inline furigana: "駅[えき]へ行[い]きます".
+// Returns the same segments as segmentFurigana.
+export function parseRuby(text) {
+  const segs = []
+  const re = /([一-鿿㐀-䶿々]+)\[([^\]]+)\]/g
+  let at = 0
+  for (const m of text.matchAll(re)) {
+    if (m.index > at) segs.push({ text: text.slice(at, m.index) })
+    segs.push({ text: m[1], rt: m[2] })
+    at = m.index + m[0].length
+  }
+  if (at < text.length) segs.push({ text: text.slice(at) })
+  return segs
+}
+
+export const rubyPlain = (text) => parseRuby(text).map((s) => s.text).join('')
+export const rubyReading = (text) => parseRuby(text).map((s) => s.rt || s.text).join('')
