@@ -1,7 +1,12 @@
+import { useMemo, useRef } from 'react'
 import { topicStyle } from '../../lib/topics.js'
-import { STREAK_MIN, last7, normalizeStats, pct, todaySummary } from '../../lib/stats.js'
+import { deckProgress, STREAK_MIN, last7, normalizeStats, pct, todaySummary } from '../../lib/stats.js'
+import { LEARNED_DAYS } from '../../lib/srs.js'
 
-export default function StatsPanel({ cards, stats: rawStats }) {
+const KANJI_TARGET = 300 // roughly what the JLPT N4 asks for
+
+export default function StatsPanel({ cards, stats: rawStats, progress, onExport, onImport }) {
+  const deck = useMemo(() => deckProgress(cards, progress, LEARNED_DAYS), [cards, progress])
   const stats = normalizeStats(rawStats)
   const today = todaySummary(stats)
   const week = last7(stats.studiedDates)
@@ -22,6 +27,8 @@ export default function StatsPanel({ cards, stats: rawStats }) {
 
   const items = [
     { label: 'Carte nel mazzo', value: cards.length, jp: '単語' },
+    { label: 'Schede viste', value: deck.seen, jp: '見た' },
+    { label: `Imparate (≥${LEARNED_DAYS} giorni)`, value: deck.learned, jp: '覚えた' },
     { label: 'Sessioni di studio', value: stats.sessions, jp: '回数' },
     { label: `Serie (≥${STREAK_MIN}/giorno)`, value: `${today.streak}🔥`, jp: '連続' },
     { label: 'Studiate oggi', value: today.seen, jp: '今日' },
@@ -31,7 +38,7 @@ export default function StatsPanel({ cards, stats: rawStats }) {
 
   return (
     <div className="tab-enter space-y-4">
-      <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
+      <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
         {items.map((it) => (
           <div key={it.label} className="rounded-2xl bg-surface p-4 text-center shadow-soft ring-1 ring-line">
             <div className="font-jp text-xs text-accent-400">{it.jp}</div>
@@ -67,6 +74,31 @@ export default function StatsPanel({ cards, stats: rawStats }) {
         </div>
       </Card>
 
+      <Card title="Kanji verso N4" note={`${deck.kanji.total} nelle lezioni`}>
+        <Bar seen={deck.kanji.seen} learned={deck.kanji.learned} total={KANJI_TARGET} label="Kanji verso N4" />
+        <p className="mt-2 text-xs text-muted">
+          <strong className="text-txt">{deck.kanji.seen}</strong> incontrati su circa {KANJI_TARGET}, di cui{' '}
+          <strong className="text-txt">{deck.kanji.learned}</strong> imparati
+        </p>
+      </Card>
+
+      {deck.lessons.length > 0 && (
+        <Card title="Avanzamento per lezione" note="viste / totale">
+          <ul className="grid gap-x-6 gap-y-2 sm:grid-cols-2">
+            {deck.lessons.map((l) => (
+              <li key={l.num} className="flex items-center gap-3">
+                <span className="w-9 shrink-0 text-xs font-semibold text-muted">{l.num ? `L${l.num}` : '—'}</span>
+                <Bar seen={l.seen} learned={l.learned} total={l.total} label={`Lezione ${l.num}`} />
+                <span className="w-16 shrink-0 text-right text-xs font-semibold text-txt">
+                  {l.seen}/{l.total}
+                </span>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-3 text-xs text-muted">Colore pieno = imparate, chiaro = viste.</p>
+        </Card>
+      )}
+
       {/* Topics with most mistakes */}
       <Card title="Topic con più errori">
         {errors.length === 0 ? (
@@ -96,7 +128,61 @@ export default function StatsPanel({ cards, stats: rawStats }) {
           </ul>
         </Card>
       )}
+
+      <Backup onExport={onExport} onImport={onImport} />
     </div>
+  )
+}
+
+// Two-tone bar: learned (solid) inside seen (light).
+function Bar({ seen, learned, total, label }) {
+  const width = (n) => `${Math.min(100, (n / Math.max(1, total)) * 100)}%`
+  return (
+    <div
+      className="relative h-2.5 w-full overflow-hidden rounded-full bg-line"
+      role="progressbar"
+      aria-label={label}
+      aria-valuenow={Math.min(seen, total)}
+      aria-valuemin={0}
+      aria-valuemax={total}
+    >
+      <div className="absolute inset-y-0 left-0 rounded-full bg-accent-500/40" style={{ width: width(seen) }} />
+      <div className="absolute inset-y-0 left-0 rounded-full bg-accent-500" style={{ width: width(learned) }} />
+    </div>
+  )
+}
+
+function Backup({ onExport, onImport }) {
+  const input = useRef(null)
+  const button =
+    'tap flex-1 rounded-xl bg-bg px-4 py-2.5 text-sm font-semibold text-accent-600 ring-1 ring-line transition hover:bg-accent-soft'
+  return (
+    <Card title="Backup dei progressi">
+      <p className="mb-3 text-xs text-muted">
+        Ripassi, errori e statistiche stanno solo su questo dispositivo: salvali in un file JSON per non perderli o per
+        spostarli su un altro.
+      </p>
+      <div className="flex flex-col gap-2 sm:flex-row">
+        <button onClick={onExport} className={button}>
+          Esporta progressi
+        </button>
+        <button onClick={() => input.current?.click()} className={button}>
+          Importa progressi
+        </button>
+      </div>
+      <input
+        ref={input}
+        type="file"
+        accept=".json,application/json"
+        className="hidden"
+        aria-label="File di backup"
+        onChange={async (e) => {
+          const file = e.target.files?.[0]
+          e.target.value = '' // allow the same file again
+          if (file) onImport(await file.text())
+        }}
+      />
+    </Card>
   )
 }
 

@@ -1,5 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
-import { KEYS } from './lib/storage.js'
+import { KEYS, load, save } from './lib/storage.js'
+import { backupName, createBackup, readBackup } from './lib/backup.js'
+import { saveTextFile } from './lib/files.js'
 import { parseCsv } from './lib/parseCsv.js'
 import { parseMarkdown } from './lib/parseMarkdown.js'
 import { lessonNumber, mergeLessons } from './lib/merge.js'
@@ -229,6 +231,40 @@ export default function App() {
     setProgress((p) => applyGrade(p, { key: card.key, grade }))
   }
 
+  async function handleExport() {
+    try {
+      const text = createBackup({ progress, stats, verbPrefs: load(KEYS.verbPrefs, null) })
+      await saveTextFile(backupName(), text, 'application/json')
+    } catch {
+      show('Non sono riuscito a salvare il backup.', 'error')
+    }
+  }
+
+  // Importing replaces the current progress, so it is confirmed first.
+  function handleImport(text) {
+    let backup
+    try {
+      backup = readBackup(text)
+    } catch (e) {
+      show(e.message, 'error')
+      return
+    }
+    const when = backup.exportedAt ? new Date(backup.exportedAt).toLocaleDateString('it-IT') : 'data sconosciuta'
+    setConfirm({
+      open: true,
+      title: 'Importare i progressi?',
+      message: `Backup del ${when}: ${Object.keys(backup.progress.srs).length} schede in ripasso, ${backup.stats.seen} risposte. Sostituisce i progressi attuali (${Object.keys(progress.srs).length} schede in ripasso).`,
+      confirmLabel: 'Sostituisci',
+      action: () => {
+        setProgress(backup.progress)
+        setStats(backup.stats)
+        if (backup.verbPrefs) save(KEYS.verbPrefs, backup.verbPrefs)
+        setConfirm(CLOSED_CONFIRM)
+        show('Progressi importati')
+      },
+    })
+  }
+
   return (
     <div className="min-h-screen bg-bg">
       <div className="mx-auto max-w-3xl px-4 pb-28 pt-6 sm:pb-24 sm:pt-10">
@@ -297,7 +333,7 @@ export default function App() {
           )}
           {tab === 'verbs' && <VerbsTab verbs={verbs} lessonOfVerb={lessonOfVerb} filterBar={filterBar} errors={errors} furigana={furigana} onStudy={handleStudy} />}
           {tab === 'kanji' && <KanjiTab deck={deck} furigana={furigana} onFurigana={setFurigana} onStudy={handleStudy} />}
-          {tab === 'stats' && <StatsPanel cards={deck} stats={stats} />}
+          {tab === 'stats' && <StatsPanel cards={deck} stats={stats} progress={progress} onExport={handleExport} onImport={handleImport} />}
         </main>
       </div>
 
