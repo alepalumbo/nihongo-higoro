@@ -28,7 +28,7 @@ export default defineConfig({
       },
       workbox: {
         // Precache the whole app shell so it runs fully offline after install.
-        globPatterns: ['**/*.{js,css,html,svg,png,ico,woff,woff2}'],
+        globPatterns: ['**/*.{js,css,html,svg,png,ico,woff,woff2,json}'],
         navigateFallback: 'index.html',
         cleanupOutdatedCaches: true,
       },

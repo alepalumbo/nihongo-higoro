@@ -5,6 +5,7 @@ import {
 } from '../../lib/kanji.js'
 import JapaneseText from '../JapaneseText.jsx'
 import Segmented from '../ui/Segmented.jsx'
+import StrokePractice, { hasStrokes } from './StrokePractice.jsx'
 import ChoiceGrid from '../ui/ChoiceGrid.jsx'
 import Empty from '../ui/Empty.jsx'
 
@@ -303,6 +304,7 @@ function Readings({ k, compact }) {
 }
 
 function KanjiDetail({ k, onClose }) {
+  const [writing, setWriting] = useState(false)
   useEffect(() => {
     const onKey = (e) => e.key === 'Escape' && onClose()
     window.addEventListener('keydown', onKey)
@@ -328,6 +330,16 @@ function KanjiDetail({ k, onClose }) {
         </div>
         <p className="mt-2 text-center font-jp text-8xl font-bold text-txt">{k.kanji}</p>
         <p className="mt-2 text-center text-xl font-semibold text-accent-600">{k.meaning}</p>
+        {hasStrokes(k.kanji) && (
+          <button
+            onClick={() => setWriting((w) => !w)}
+            aria-expanded={writing}
+            className="tap mt-3 w-full rounded-xl bg-accent-soft py-2.5 text-sm font-semibold text-accent-600 ring-1 ring-accent-400"
+          >
+            ✍️ {writing ? 'Chiudi la scrittura' : 'Ordine dei tratti e scrittura'}
+          </button>
+        )}
+        {writing && <StrokePractice kanji={k.kanji} />}
         <div className="mt-5 rounded-2xl bg-bg p-4">
           <Readings k={k} />
         </div>
