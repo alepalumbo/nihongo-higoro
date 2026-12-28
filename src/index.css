@@ -277,3 +277,11 @@ ruby rt {
   line-height: 1.1;
   overflow-wrap: anywhere;
 }
+
+/* ---- "Regole dei verbi": the part of the verb that changes ---- */
+.verb-ending {
+  color: #b91c1c;
+}
+[data-theme='dark'] .verb-ending {
+  color: #fca5a5;
+}

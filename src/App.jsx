@@ -28,6 +28,8 @@ import QuizTab from './components/quiz/QuizTab.jsx'
 import FlashcardTab from './components/flashcards/FlashcardTab.jsx'
 import StatsPanel from './components/stats/StatsPanel.jsx'
 import VerbsTab from './components/verbs/VerbsTab.jsx'
+import VerbRules from './components/rules/VerbRules.jsx'
+import Segmented from './components/ui/Segmented.jsx'
 import KanjiTab from './components/kanji/KanjiTab.jsx'
 import FilterBar from './components/FilterBar.jsx'
 import DailyBanner from './components/DailyBanner.jsx'
@@ -73,6 +75,8 @@ export default function App() {
   const [furigana, setFurigana] = useState('furigana')
   const [confirm, setConfirm] = useState(CLOSED_CONFIRM)
   const [uploadSheet, setUploadSheet] = useState(false)
+  const [verbView, setVerbView] = useState('gym') // 'gym' | 'rules'
+  const [gymVerb, setGymVerb] = useState(null) // verb chosen in the rules page
   const [syncedVerbs, setSyncedVerbs] = useLocalStorage(KEYS.verbs, null)
   const [syncing, setSyncing] = useState(false)
   const online = useOnline()
@@ -331,7 +335,34 @@ export default function App() {
           {tab === 'quiz' && (
             <QuizTab deck={deck} cards={studyDeck} filterBar={filterBar} errors={errors} furigana={furigana} onStudy={handleStudy} />
           )}
-          {tab === 'verbs' && <VerbsTab verbs={verbs} lessonOfVerb={lessonOfVerb} filterBar={filterBar} errors={errors} furigana={furigana} onStudy={handleStudy} />}
+          {tab === 'verbs' && (
+            <div className="mb-5 flex justify-center">
+              <Segmented
+                label="Sezione verbi"
+                value={verbView}
+                onChange={(v) => {
+                  setGymVerb(null)
+                  setVerbView(v)
+                }}
+                options={[
+                  { id: 'gym', label: '🏋️ Palestra' },
+                  { id: 'rules', label: '📘 Regole' },
+                ]}
+              />
+            </div>
+          )}
+          {tab === 'verbs' && verbView === 'rules' && (
+            <VerbRules
+              verbs={verbs}
+              onError={(m) => show(m, 'error')}
+              onOpenGym={(v) => {
+                setGymVerb(v)
+                setVerbView('gym')
+                window.scrollTo({ top: 0 })
+              }}
+            />
+          )}
+          {tab === 'verbs' && verbView === 'gym' && <VerbsTab focusVerb={gymVerb} onClearFocus={() => setGymVerb(null)} verbs={verbs} lessonOfVerb={lessonOfVerb} filterBar={filterBar} errors={errors} furigana={furigana} onStudy={handleStudy} />}
           {tab === 'kanji' && <KanjiTab deck={deck} furigana={furigana} onFurigana={setFurigana} onStudy={handleStudy} />}
           {tab === 'stats' && <StatsPanel cards={deck} stats={stats} progress={progress} onExport={handleExport} onImport={handleImport} />}
         </main>

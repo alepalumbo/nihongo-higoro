@@ -27,7 +27,8 @@ const GROUP_STYLE = {
 
 // `verbs` = synced verbi_studiati.json, or the copy bundled in the build.
 // `errors` = ids in "I miei errori" (see progress.js).
-export default function VerbsTab({ verbs, lessonOfVerb, filterBar, errors, furigana, onStudy }) {
+// `focusVerb` = train only this verb (from "Regole dei verbi").
+export default function VerbsTab({ focusVerb, onClearFocus, verbs, lessonOfVerb, filterBar, errors, furigana, onStudy }) {
   const [stored, setPrefs] = useLocalStorage(KEYS.verbPrefs, DEFAULT_PREFS)
   const prefs = { ...DEFAULT_PREFS, ...stored }
   const update = (patch) => setPrefs((p) => ({ ...DEFAULT_PREFS, ...p, ...patch }))
@@ -36,13 +37,16 @@ export default function VerbsTab({ verbs, lessonOfVerb, filterBar, errors, furig
   const formsKey = prefs.forms.join(',')
   // [{ verb, formKey }] left by group, forms, lessons and "Solo i miei errori".
   const pool = useMemo(
-    () =>
-      filterVerbs(verbs, prefs.group)
+    () => {
+      const pair = (verb) => prefs.forms.map((formKey) => ({ verb, formKey }))
+      if (focusVerb) return pair(focusVerb)
+      return filterVerbs(verbs, prefs.group)
         .filter((v) => matchesLesson(filters, lessonOfVerb.get(verbId(v))))
-        .flatMap((verb) => prefs.forms.map((formKey) => ({ verb, formKey })))
-        .filter((q) => !filters.errorsOnly || errors[verbErrorId(q.verb, q.formKey)]),
+        .flatMap(pair)
+        .filter((q) => !filters.errorsOnly || errors[verbErrorId(q.verb, q.formKey)])
+    },
     // eslint-disable-next-line react-hooks/exhaustive-deps
-    [verbs, prefs.group, formsKey, filters, lessonOfVerb, errors],
+    [focusVerb, verbs, prefs.group, formsKey, filters, lessonOfVerb, errors],
   )
   const verbCount = useMemo(() => new Set(pool.map((q) => verbId(q.verb))).size, [pool])
 
@@ -104,7 +108,18 @@ export default function VerbsTab({ verbs, lessonOfVerb, filterBar, errors, furig
 
   return (
     <div className="tab-enter space-y-4">
-      <FilterBar {...filterBar} showKind={false} />
+      {focusVerb ? (
+        <div className="flex items-center justify-between gap-3 rounded-2xl bg-accent-soft px-4 py-2 text-sm text-txt">
+          <span>
+            Solo <strong className="font-jp">{focusVerb.kana}</strong> ({focusVerb.italiano})
+          </span>
+          <button onClick={onClearFocus} className="tap font-semibold text-accent-600 hover:underline">
+            Tutti i verbi
+          </button>
+        </div>
+      ) : (
+        <FilterBar {...filterBar} showKind={false} />
+      )}
 
       {/* Settings */}
       <section className="rounded-2xl bg-surface p-4 shadow-soft ring-1 ring-line">
@@ -212,7 +227,7 @@ export default function VerbsTab({ verbs, lessonOfVerb, filterBar, errors, furig
       ) : (
         <>
           <div className="flex items-center justify-between px-1 text-sm text-muted">
-            <span>{verbCount} verbi con questi filtri</span>
+            <span>{verbCount === 1 ? '1 verbo' : `${verbCount} verbi`} con questi filtri</span>
             <button onClick={() => setScore({ correct: 0, total: 0 })} className="font-medium text-accent-600 hover:underline">
               Punteggio: {score.correct} / {score.total} · azzera
             </button>

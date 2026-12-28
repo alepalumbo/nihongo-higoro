@@ -1,0 +1,20 @@
+[
+  { "pattern": "〜てください", "base": "forma_te", "tail": "ください", "meaning": "per favore, fai…", "verb": "書く", "q": "ここに名前[なまえ]を書[か]いてください。", "it": "Scriva qui il nome, per favore." },
+  { "pattern": "〜ないでください", "base": "neg_informale", "tail": "でください", "meaning": "per favore, non fare…", "verb": "撮る", "q": "ここで写真[しゃしん]を撮[と]らないでください。", "it": "Per favore, non faccia foto qui." },
+  { "pattern": "〜ている", "base": "forma_te", "tail": "います", "meaning": "sto facendo / stato che dura", "verb": "読む", "q": "今[いま]、本[ほん]を読[よ]んでいます。", "it": "Adesso sto leggendo un libro.", "note": "Anche abitudini e stati: 東京に住んでいます = abito a Tokyo." },
+  { "pattern": "〜てから", "base": "forma_te", "tail": "から", "meaning": "dopo aver fatto…, poi", "verb": "洗う", "q": "手[て]を洗[あら]ってから、食[た]べます。", "it": "Dopo essermi lavato le mani, mangio.", "note": "Non confondere: 食べるから = siccome mangio." },
+  { "pattern": "〜た後で", "base": "plain_past", "tail": "後で", "meaning": "dopo aver fatto…", "verb": "食べる", "q": "ご飯[はん]を食[た]べた後[あと]で、散歩[さんぽ]します。", "it": "Dopo aver mangiato faccio una passeggiata.", "note": "Il contrario usa la forma dizionario: 食べる前に = prima di mangiare." },
+  { "pattern": "〜たり〜たり", "base": "plain_past", "tail": "り", "meaning": "fare cose come… e…", "verb": "聞く", "q": "週末[しゅうまつ]は音楽[おんがく]を聞[き]いたり、本[ほん]を読[よ]んだりします。", "it": "Nel fine settimana ascolto musica, leggo libri e così via.", "note": "Alla fine c'è sempre する." },
+  { "pattern": "〜てもいいです", "base": "forma_te", "tail": "もいいです", "meaning": "si può / va bene se…", "verb": "座る", "q": "ここに座[すわ]ってもいいですか。", "it": "Posso sedermi qui?" },
+  { "pattern": "〜てはいけません", "base": "forma_te", "tail": "はいけません", "meaning": "non si può, è vietato", "verb": "吸う", "q": "ここでたばこを吸[す]ってはいけません。", "it": "Qui non si può fumare." },
+  { "pattern": "〜なければなりません", "base": "neg_informale", "cut": 1, "tail": "ければなりません", "meaning": "devo fare…", "verb": "起きる", "q": "明日[あした]は早[はや]く起[お]きなければなりません。", "it": "Domani devo alzarmi presto.", "note": "Dal negativo: ない → なければ." },
+  { "pattern": "〜なくてもいいです", "base": "forma_te_neg", "tail": "もいいです", "meaning": "non è necessario…", "verb": "来る", "q": "明日[あした]は来[こ]なくてもいいです。", "it": "Domani non è necessario che tu venga." },
+  { "pattern": "〜たことがある", "base": "plain_past", "tail": "ことがあります", "meaning": "ho già fatto… (esperienza)", "verb": "行く", "q": "日本[にほん]へ行[い]ったことがあります。", "it": "Sono già stato in Giappone." },
+  { "pattern": "〜ことができる", "base": "dizionario", "tail": "ことができます", "meaning": "so / posso fare…", "verb": "泳ぐ", "q": "私[わたし]は泳[およ]ぐことができます。", "it": "So nuotare." },
+  { "pattern": "〜つもり", "base": "dizionario", "tail": "つもりです", "meaning": "ho intenzione di…", "verb": "旅行する", "q": "来年[らいねん]、日本[にほん]を旅行[りょこう]するつもりです。", "it": "L'anno prossimo ho intenzione di viaggiare in Giappone." },
+  { "pattern": "〜ほうがいい", "base": "plain_past", "tail": "ほうがいいです", "meaning": "è meglio…, dovresti…", "verb": "休む", "q": "今日[きょう]は家[いえ]で休[やす]んだほうがいいです。", "it": "Oggi è meglio che ti riposi a casa.", "note": "In negativo: 〜ないほうがいい (行かないほうがいい = è meglio non andare)." },
+  { "pattern": "〜ながら", "base": "radice", "tail": "ながら", "meaning": "mentre… (due azioni insieme)", "verb": "聞く", "q": "音楽[おんがく]を聞[き]きながら、勉強[べんきょう]します。", "it": "Studio ascoltando la musica." },
+  { "pattern": "〜に行く", "base": "radice", "tail": "に行きます", "meaning": "andare a fare… (scopo)", "verb": "会う", "q": "友達[ともだち]に会[あ]いに行[い]きます。", "it": "Vado a trovare un amico." },
+  { "pattern": "〜たい", "base": "tai", "tail": "です", "meaning": "voglio fare…", "verb": "食べる", "q": "日本[にほん]で寿司[すし]を食[た]べたいです。", "it": "In Giappone voglio mangiare il sushi.", "note": "たい si coniuga come un aggettivo in い: たくない, たかった, たくなかった." },
+  { "pattern": "〜ので", "base": "plain_past", "tail": "ので", "meaning": "siccome…, dato che…", "verb": "遅れる", "q": "電車[でんしゃ]が遅[おく]れたので、タクシーで行[い]きました。", "it": "Siccome il treno era in ritardo, sono andato in taxi.", "note": "Va dopo qualsiasi forma informale: 行くので, 行かないので, 行ったので." }
+]
