@@ -11,6 +11,8 @@
 // split by writing order + compound keywords (see splitOnKun).
 // Columns may be swapped (kanji in the romaji column…): see detectFields.
 
+import categoryMap from '../data/kanji_categories.json' with { type: 'json' }
+
 const KANJI_RE = /[一-鿿㐀-䶿]/
 const KATAKANA_RE = /[ァ-ヶ]/
 
@@ -151,39 +153,30 @@ export function parseKanjiCard(card) {
 
 export const KANJI_CATEGORIES = [
   { id: 'natura', label: 'Natura', icon: '🌿' },
-  { id: 'corpo', label: 'Corpo', icon: '✋' },
-  { id: 'azioni', label: 'Azioni', icon: '🏃' },
-  { id: 'persone', label: 'Persone', icon: '👤' },
   { id: 'tempo', label: 'Tempo', icon: '⏰' },
-  { id: 'luoghi', label: 'Studio e luoghi', icon: '🏫' },
   { id: 'numeri', label: 'Numeri', icon: '🔢' },
+  { id: 'persone', label: 'Persone', icon: '👤' },
+  { id: 'corpo', label: 'Corpo e salute', icon: '✋' },
+  { id: 'luoghi', label: 'Luoghi', icon: '🗾' },
+  { id: 'azioni', label: 'Azioni', icon: '🏃' },
+  { id: 'colori', label: 'Colori', icon: '🎨' },
+  { id: 'direzioni', label: 'Direzioni', icon: '🧭' },
+  { id: 'scuola_lavoro', label: 'Scuola e lavoro', icon: '🏫' },
+  { id: 'cibo', label: 'Cibo', icon: '🍚' },
   { id: 'altro', label: 'Altro', icon: '✳️' },
 ]
 
-const BY_KANJI = {
-  natura: '山川木林森水火土金石雨天空花草竹雪風海池田気星犬猫魚鳥牛馬虫晴雲',
-  corpo: '目耳口手足体頭顔心力歯首毛声',
-  azioni: '行来見聞食飲書読話言出入休立帰買売会知思作使持待歩走起寝住泳遊開閉教習勉',
-  persone: '人男女子父母兄弟姉妹友名私彼王様君族家',
-  tempo: '日月年時分半週今午前後毎朝昼夜夕曜春夏秋冬早間',
-  luoghi: '学校生先本字文語国店駅道社室院町村市京東西南北上下中外左右車電門',
-  numeri: '一二三四五六七八九十百千万円',
-}
+// Hand-made map (src/data/kanji_categories.json). A kanji that is not there yet
+// falls into "Altro" and is reported once in the console, so it can be added.
+const reported = new Set()
 
-const BY_MEANING = [
-  ['natura', /montagn|fium|albero|bosc|foresta|acqua|fuoco|terra|pietra|pioggia|cielo|fiore|erba|neve|vento|mare|lago|risaia|campo|stella|animale|cane|gatto|pesce|uccell|sole sereno|nuvol/],
-  ['corpo', /occhi|orecchi|bocca|mano|piede|gamba|corpo|testa|viso|faccia|cuore|forza|dent|collo|capell|voce/],
-  ['persone', /persona|uomo|donna|bambin|figli|padre|madre|fratell|sorell|amic|nome|famiglia|io\b|lui|lei/],
-  ['tempo', /giorno|mese|anno|ora\b|minut|mezz|settiman|adesso|ora,|mattin|pomerigg|sera|notte|primavera|estate|autunno|inverno|prima|dopo|presto|tempo/],
-  ['luoghi', /scuola|studi|libro|carattere|lingua|paese|negozio|stazione|strada|citt|paese|nord|sud|est|ovest|sopra|sotto|dentro|fuori|sinistra|destra|auto|treno|elettric|porta|lettera/],
-  ['numeri', /^\d|uno|due|tre|quattro|cinque|sei|sette|otto|nove|dieci|cento|mille|diecimila|yen/],
-  ['azioni', /^(andare|venire|vedere|guardare|ascoltare|mangiare|bere|scrivere|leggere|parlare|dire|uscire|entrare|riposare|alzarsi|tornare|comprare|vendere|incontrare|sapere|pensare|fare|usare|tenere|aspettare|camminare|correre|dormire|abitare|nuotare|giocare|aprire|chiudere|insegnare|imparare)/],
-]
-
-export function kanjiCategory(kanji, meaning = '') {
-  for (const [cat, chars] of Object.entries(BY_KANJI)) if (chars.includes(kanji)) return cat
-  const m = meaning.toLowerCase()
-  for (const [cat, re] of BY_MEANING) if (re.test(m)) return cat
+export function kanjiCategory(kanji) {
+  const cat = categoryMap[kanji]
+  if (cat) return cat
+  if (!reported.has(kanji)) {
+    reported.add(kanji)
+    console.warn(`[kanji] "${kanji}" non è in kanji_categories.json: messo in "Altro".`)
+  }
   return 'altro'
 }
 
@@ -262,7 +255,7 @@ export function kanjiItemsFromDeck(deck) {
     if (c.topic !== 'kanji') continue
     const k = parseKanjiCard(c)
     if (!k.kanji) continue
-    if (!map.has(k.kanji)) map.set(k.kanji, { ...k, card: c, category: kanjiCategory(k.kanji, k.meaning) })
+    if (!map.has(k.kanji)) map.set(k.kanji, { ...k, card: c, category: kanjiCategory(k.kanji) })
   }
   return [...map.values()]
 }

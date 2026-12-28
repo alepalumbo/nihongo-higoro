@@ -9,12 +9,17 @@
 // matches the most cards. Unmatched cards inherit their neighbours' lesson,
 // and ties lean towards the earlier lesson.
 //
-// Each returned card also gets `uid` (its row index) — a stable identity even
-// when two cards share the same romaji (e.g. kimasu = 来ます / 着ます).
+// Each returned card also gets `uid` (its row index), `key` (stable identity,
+// see cardKey) and `lessonNum` (number, or null when unknown).
 
 import { lessonNumber } from './merge.js'
 
 export const NO_LESSON = 'Senza lezione'
+
+// Identity of a card across syncs: progress (SRS, errors…) is stored under it.
+export function cardKey(card) {
+  return `${card.topic}|${card.romaji}|${card.kana}`
+}
 
 export function parseLessonRef(value) {
   const m = /(\d+)/.exec(value || '')
@@ -65,16 +70,25 @@ export function assignLessons(cards, lessons) {
     }
   }
   const universe = [...byNum.values()].sort((a, b) => a.num - b.num)
-  if (!universe.length) return cards.map((c, i) => ({ ...c, uid: i, lesson: NO_LESSON }))
+  if (!universe.length) return cards.map((c, i) => ({ ...c, uid: i, key: cardKey(c), lesson: NO_LESSON, lessonNum: null }))
 
   const n = cards.length
   const L = universe.length
   const NEG = -1e9
   const EPS = 1e-6
 
-  const score = (card, m, l) => {
+  // A card can't belong to a lesson after the next tagged one: skipping those
+  // lessons also spares most of the text matching.
+  const ceiling = new Float64Array(n)
+  for (let i = n - 1, c = Infinity; i >= 0; i--) {
+    if (cards[i].lessonRef != null) c = Math.min(c, cards[i].lessonRef)
+    ceiling[i] = c
+  }
+
+  const score = (card, m, l, max) => {
     if (card.lessonRef != null) return universe[l].num === card.lessonRef ? 0 : NEG
     const lesson = universe[l]
+    if (lesson.num > max) return NEG
     const hit = m.jp.some((t) => lesson.jp.includes(t)) || m.latin.some((re) => re.test(lesson.latin))
     return (hit ? 1 : 0) - l * EPS
   }
@@ -93,7 +107,7 @@ export function assignLessons(cards, lessons) {
         bestPrev = prev[l]
         bestK = l
       }
-      cur[l] = score(card, m, l) + (i > 0 ? bestPrev : 0)
+      cur[l] = score(card, m, l, ceiling[i]) + (i > 0 ? bestPrev : 0)
       parent[i * L + l] = bestK
     }
     ;[prev, cur] = [cur, prev]
@@ -107,5 +121,10 @@ export function assignLessons(cards, lessons) {
     l = parent[i * L + l]
   }
 
-  return cards.map((c, i) => ({ ...c, uid: i, lesson: universe[assigned[i]].title }))
+  return cards.map((c, i) => {
+    const u = universe[assigned[i]]
+    // Untagged card and no notes to compare it with: the lesson is unknown.
+    if (c.lessonRef == null && !u.jp) return { ...c, uid: i, key: cardKey(c), lesson: NO_LESSON, lessonNum: null }
+    return { ...c, uid: i, key: cardKey(c), lesson: u.title, lessonNum: u.num }
+  })
 }
