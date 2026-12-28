@@ -5,6 +5,8 @@ import {
   VERB_FORMS, FORM_BY_KEY, GROUP_LABEL,
   filterVerbs, pickQuestion, buildOptions, isCorrectAnswer,
 } from '../../lib/verbs.js'
+import { matchesLesson, verbErrorId, verbId } from '../../lib/filters.js'
+import FilterBar from '../FilterBar.jsx'
 import JapaneseText from '../JapaneseText.jsx'
 import Segmented from '../ui/Segmented.jsx'
 import ChoiceGrid from '../ui/ChoiceGrid.jsx'
@@ -24,16 +26,28 @@ const GROUP_STYLE = {
 }
 
 // `verbs` = synced verbi_studiati.json, or the copy bundled in the build.
-export default function VerbsTab({ verbs, furigana, onStudy }) {
+// `errors` = ids in "I miei errori" (see progress.js).
+export default function VerbsTab({ verbs, lessonOfVerb, filterBar, errors, furigana, onStudy }) {
   const [stored, setPrefs] = useLocalStorage(KEYS.verbPrefs, DEFAULT_PREFS)
   const prefs = { ...DEFAULT_PREFS, ...stored }
   const update = (patch) => setPrefs((p) => ({ ...DEFAULT_PREFS, ...p, ...patch }))
 
-  const pool = useMemo(() => filterVerbs(verbs, prefs.group), [verbs, prefs.group])
+  const { filters } = filterBar
   const formsKey = prefs.forms.join(',')
+  // [{ verb, formKey }] left by group, forms, lessons and "Solo i miei errori".
+  const pool = useMemo(
+    () =>
+      filterVerbs(verbs, prefs.group)
+        .filter((v) => matchesLesson(filters, lessonOfVerb.get(verbId(v))))
+        .flatMap((verb) => prefs.forms.map((formKey) => ({ verb, formKey })))
+        .filter((q) => !filters.errorsOnly || errors[verbErrorId(q.verb, q.formKey)]),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [verbs, prefs.group, formsKey, filters, lessonOfVerb, errors],
+  )
+  const verbCount = useMemo(() => new Set(pool.map((q) => verbId(q.verb))).size, [pool])
 
   // First question is ready on mount (no empty-state flash).
-  const [q, setQ] = useState(() => pickQuestion(pool, prefs.forms, null))
+  const [q, setQ] = useState(() => pickQuestion(pool, null))
   const [options, setOptions] = useState(() => (q ? buildOptions(q, verbs) : []))
   const [picked, setPicked] = useState(null) // MC choice or submitted text
   const [input, setInput] = useState('')
@@ -43,7 +57,7 @@ export default function VerbsTab({ verbs, furigana, onStudy }) {
   const inputRef = useRef(null)
 
   const next = (prev) => {
-    const nq = pickQuestion(pool, prefs.forms, prev)
+    const nq = pickQuestion(pool, prev)
     setQ(nq)
     setOptions(nq ? buildOptions(nq, verbs) : [])
     setPicked(null)
@@ -60,7 +74,7 @@ export default function VerbsTab({ verbs, furigana, onStudy }) {
     }
     next(null)
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [pool, formsKey])
+  }, [pool])
 
   useEffect(() => {
     if (prefs.mode === 'write' && picked == null) inputRef.current?.focus()
@@ -76,7 +90,7 @@ export default function VerbsTab({ verbs, furigana, onStudy }) {
     setPicked(value)
     const ok = prefs.mode === 'choice' ? value === answer : isCorrectAnswer(value, answer)
     setScore((s) => ({ correct: s.correct + (ok ? 1 : 0), total: s.total + 1 }))
-    onStudy({ correct: ok, topic: 'verbo' })
+    onStudy({ correct: ok, topic: 'verbo', errorId: verbErrorId(q.verb, q.formKey) })
   }
 
   const toggleForm = (key) =>
@@ -90,6 +104,8 @@ export default function VerbsTab({ verbs, furigana, onStudy }) {
 
   return (
     <div className="tab-enter space-y-4">
+      <FilterBar {...filterBar} showKind={false} />
+
       {/* Settings */}
       <section className="rounded-2xl bg-surface p-4 shadow-soft ring-1 ring-line">
         <button
@@ -191,12 +207,12 @@ export default function VerbsTab({ verbs, furigana, onStudy }) {
         <Empty
           icon="🏋️"
           title="Nessun esercizio disponibile"
-          hint="Seleziona almeno una forma da esercitare."
+          hint={filters.errorsOnly ? 'Nessun errore da ripassare con questi filtri: ottimo!' : 'Scegli almeno una forma o allarga i filtri.'}
         />
       ) : (
         <>
           <div className="flex items-center justify-between px-1 text-sm text-muted">
-            <span>{pool.length} verbi nel gruppo</span>
+            <span>{verbCount} verbi con questi filtri</span>
             <button onClick={() => setScore({ correct: 0, total: 0 })} className="font-medium text-accent-600 hover:underline">
               Punteggio: {score.correct} / {score.total} · azzera
             </button>

@@ -78,17 +78,11 @@ export function filterVerbs(verbs, group) {
   return group === 'all' ? verbs : verbs.filter((v) => String(v.gruppo) === String(group))
 }
 
-// Random { verb, formKey }, avoiding an immediate repeat of the previous one.
-export function pickQuestion(pool, formKeys, prev) {
-  if (!pool.length || !formKeys.length) return null
-  for (let tries = 0; tries < 10; tries++) {
-    const verb = pool[Math.floor(Math.random() * pool.length)]
-    const formKey = formKeys[Math.floor(Math.random() * formKeys.length)]
-    if (!verb.forme?.[formKey]) continue
-    if (prev && prev.verb.romaji === verb.romaji && prev.formKey === formKey && pool.length * formKeys.length > 1) continue
-    return { verb, formKey }
-  }
-  return null
+// Random entry of `pool` ([{ verb, formKey }]), never the previous one again.
+export function pickQuestion(pool, prev) {
+  const rest = pool.filter((q) => q.verb.forme?.[q.formKey] && !(q.verb === prev?.verb && q.formKey === prev?.formKey))
+  const from = rest.length ? rest : pool
+  return from.length ? from[Math.floor(Math.random() * from.length)] : null
 }
 
 // 4 options: the correct form, up to 2 other forms of the SAME verb (tests

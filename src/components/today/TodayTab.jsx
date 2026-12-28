@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import { buildQueue, GRADES, intervalLabel, previewIntervals } from '../../lib/srs.js'
+import { cleanTitle } from '../../lib/merge.js'
 import { dayKey } from '../../lib/stats.js'
 import Flashcard from '../flashcards/Flashcard.jsx'
 import Empty from '../ui/Empty.jsx'
@@ -14,7 +15,7 @@ const GRADE_STYLE = {
 const AGAIN_GAP = 5 // a "Di nuovo" card comes back after this many others
 
 // "Oggi": today's spaced-repetition session. `cards` is the filtered deck.
-export default function TodayTab({ cards, progress, furigana, onGrade, onPrefs }) {
+export default function TodayTab({ cards, filterBar, progress, furigana, onGrade, onPrefs }) {
   const { srs, newLog, prefs } = progress
   const today = dayKey()
   const { due, fresh, freshTotal } = useMemo(
@@ -66,7 +67,7 @@ export default function TodayTab({ cards, progress, furigana, onGrade, onPrefs }
         <div>
           <div className="mb-1 flex items-center justify-between text-sm text-muted">
             <span>
-              {session.done} / {total} · {srs[card.key] ? 'ripasso' : 'nuova'} · {card.lesson.replace(/^\S+\s(?=Lezione)/, '').split(' —')[0]}
+              {session.done} / {total} · {srs[card.key] ? 'ripasso' : 'nuova'} · {cleanTitle(card.lesson).split(' —')[0]}
             </span>
             <button onClick={() => setSession(null)} className="tap font-medium text-accent-600 hover:underline">
               Termina
@@ -114,6 +115,7 @@ export default function TodayTab({ cards, progress, furigana, onGrade, onPrefs }
   const count = due.length + fresh.length
   return (
     <div className="tab-enter space-y-4">
+      {filterBar}
       {session && (
         <p role="status" className="rounded-2xl bg-green-600/10 p-4 text-sm font-medium text-txt ring-1 ring-green-600/40">
           Sessione finita: {session.done} schede ripassate{session.again > 0 && `, ${session.again} da rivedere`}. お疲れさま！

@@ -2,9 +2,10 @@ import { useEffect, useMemo, useState } from 'react'
 import { KEYS } from './lib/storage.js'
 import { parseCsv } from './lib/parseCsv.js'
 import { parseMarkdown } from './lib/parseMarkdown.js'
-import { mergeLessons } from './lib/merge.js'
+import { lessonNumber, mergeLessons } from './lib/merge.js'
 import { assignLessons } from './lib/lessons.js'
 import { EMPTY_STATS, recordStudy } from './lib/stats.js'
+import { DEFAULT_FILTERS, filterDeck, lessonNumbers, normalizeFilters, verbLessons } from './lib/filters.js'
 import { applyAnswer, applyGrade, EMPTY_PROGRESS, normalizeProgress } from './lib/progress.js'
 import { BUNDLED_VERBS, isValidVerbs } from './lib/verbs.js'
 import { fetchRemoteData, SyncError } from './lib/sync.js'
@@ -25,6 +26,7 @@ import FlashcardTab from './components/flashcards/FlashcardTab.jsx'
 import StatsPanel from './components/stats/StatsPanel.jsx'
 import VerbsTab from './components/verbs/VerbsTab.jsx'
 import KanjiTab from './components/kanji/KanjiTab.jsx'
+import FilterBar from './components/FilterBar.jsx'
 import DailyBanner from './components/DailyBanner.jsx'
 import SyncButton from './components/SyncButton.jsx'
 
@@ -79,6 +81,34 @@ export default function App() {
   // Deck = stored cards + inferred lesson + stable uid. Recomputed only when
   // the cards or the lessons change.
   const deck = useMemo(() => assignLessons(cards, lessons), [cards, lessons])
+
+  // Shared study filter (Oggi, Flashcard, Quiz, Verbi).
+  const [storedFilters, setFilters] = useLocalStorage(KEYS.filters, DEFAULT_FILTERS)
+  const filters = useMemo(() => normalizeFilters(storedFilters, lessonNumbers(deck)), [storedFilters, deck])
+  // "Solo i miei errori" uses the list as it was when the filter was set or the
+  // section opened, so cards don't vanish from under a running session.
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const errors = useMemo(() => progress.errors, [filters, deck, tab])
+  const studyDeck = useMemo(() => filterDeck(deck, filters, errors), [deck, filters, errors])
+  const lessonOptions = useMemo(() => {
+    const byNum = new Map()
+    for (const c of deck) {
+      const num = c.lessonNum ?? 0
+      const o = byNum.get(num) || { num, title: c.lesson, count: 0 }
+      o.count++
+      byNum.set(num, o)
+    }
+    return [...byNum.values()].sort((a, b) => a.num - b.num)
+  }, [deck])
+  const filterBar = {
+    filters,
+    lessons: lessonOptions,
+    onChange: (patch) => setFilters({ ...filters, ...patch }),
+  }
+  const lessonOfVerb = useMemo(
+    () => verbLessons(verbs, deck, lessons.map((l) => ({ num: Number.isFinite(lessonNumber(l.title)) ? lessonNumber(l.title) : 0, content: l.content || '' }))),
+    [verbs, deck, lessons],
+  )
 
   // One-time graceful migration of legacy localStorage cards.
   useEffect(() => {
@@ -251,7 +281,8 @@ export default function App() {
         <main key={tab}>
           {tab === 'today' && (
             <TodayTab
-              cards={deck}
+              cards={studyDeck}
+              filterBar={<FilterBar {...filterBar} />}
               progress={progress}
               furigana={furigana}
               onGrade={handleGrade}
@@ -259,8 +290,8 @@ export default function App() {
             />
           )}
           {tab === 'lessons' && <LessonsTab lessons={lessons} furigana={furigana} />}
-          {tab === 'flashcards' && <FlashcardTab cards={deck} furigana={furigana} onStudy={handleStudy} />}
-          {tab === 'verbs' && <VerbsTab verbs={verbs} furigana={furigana} onStudy={handleStudy} />}
+          {tab === 'flashcards' && <FlashcardTab cards={studyDeck} filterBar={filterBar} furigana={furigana} onStudy={handleStudy} />}
+          {tab === 'verbs' && <VerbsTab verbs={verbs} lessonOfVerb={lessonOfVerb} filterBar={filterBar} errors={errors} furigana={furigana} onStudy={handleStudy} />}
           {tab === 'kanji' && <KanjiTab deck={deck} furigana={furigana} onFurigana={setFurigana} onStudy={handleStudy} />}
           {tab === 'stats' && <StatsPanel cards={deck} stats={stats} />}
         </main>

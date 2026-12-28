@@ -1,12 +1,11 @@
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import Flashcard from './Flashcard.jsx'
 import Controls from './Controls.jsx'
 import MultiSelect from '../MultiSelect.jsx'
+import FilterBar from '../FilterBar.jsx'
 import Segmented from '../ui/Segmented.jsx'
 import Empty from '../ui/Empty.jsx'
 import { topicStyle } from '../../lib/topics.js'
-import { lessonNumber } from '../../lib/merge.js'
-import { NO_LESSON } from '../../lib/lessons.js'
 
 function shuffleArr(arr) {
   const a = [...arr]
@@ -17,8 +16,8 @@ function shuffleArr(arr) {
   return a
 }
 
-// `cards` is the deck with lessons already assigned (see lessons.js).
-export default function FlashcardTab({ cards, furigana, onStudy }) {
+// `cards` = deck after the shared filter, `filterBar` = props of FilterBar.
+export default function FlashcardTab({ cards, filterBar, furigana, onStudy }) {
   const [mode, setMode] = useState('jp-it') // 'jp-it' | 'it-jp'
   const [shuffled, setShuffled] = useState(false)
   const [seed, setSeed] = useState(0)
@@ -28,67 +27,37 @@ export default function FlashcardTab({ cards, furigana, onStudy }) {
   const [session, setSession] = useState({ correct: 0, total: 0 })
   const [judged, setJudged] = useState(() => new Set())
 
-  // Available filter values (only lessons/topics that actually have cards).
+  // Topics available with the current lesson filter.
   const counts = useMemo(() => {
-    const lesson = new Map()
     const topic = new Map()
-    for (const c of cards) {
-      lesson.set(c.lesson, (lesson.get(c.lesson) || 0) + 1)
-      topic.set(c.topic || 'altro', (topic.get(c.topic || 'altro') || 0) + 1)
-    }
-    return { lesson, topic }
+    for (const c of cards) topic.set(c.topic || 'altro', (topic.get(c.topic || 'altro') || 0) + 1)
+    return topic
   }, [cards])
-  const lessonNames = useMemo(
-    () => [...counts.lesson.keys()].sort((a, b) => lessonNumber(a) - lessonNumber(b)),
-    [counts],
-  )
-  const topicNames = useMemo(() => [...counts.topic.keys()], [counts])
+  const topicNames = useMemo(() => [...counts.keys()], [counts])
 
-  // Selections default to "all"; newly-uploaded values auto-join the selection.
-  const [selLessons, setSelLessons] = useState(lessonNames)
-  const [selTopics, setSelTopics] = useState(topicNames)
-  const prevL = useRef(lessonNames)
-  const prevT = useRef(topicNames)
+  // Chosen topics, or null for all. Topics missing from the current cards are
+  // ignored rather than leaving an empty deck.
+  const [pickedTopics, setPickedTopics] = useState(null)
+  const selTopics = useMemo(() => {
+    const kept = pickedTopics?.filter((n) => topicNames.includes(n))
+    return pickedTopics && (kept.length || !pickedTopics.length) ? kept : topicNames
+  }, [pickedTopics, topicNames])
 
-  useEffect(() => {
-    const added = lessonNames.filter((n) => !prevL.current.includes(n))
-    setSelLessons((cur) => [...cur.filter((n) => lessonNames.includes(n)), ...added])
-    prevL.current = lessonNames
-  }, [lessonNames])
-
-  useEffect(() => {
-    const added = topicNames.filter((n) => !prevT.current.includes(n))
-    setSelTopics((cur) => [...cur.filter((n) => topicNames.includes(n)), ...added])
-    prevT.current = topicNames
-  }, [topicNames])
-
-  // Deck = intersection of selected lessons AND selected topics.
+  // `cards` already follows the shared filter; here only the topics are chosen.
   const filtered = useMemo(() => {
-    const base = cards.filter(
-      (c) => selLessons.includes(c.lesson) && selTopics.includes(c.topic || 'altro'),
-    )
+    const base = cards.filter((c) => selTopics.includes(c.topic || 'altro'))
     return shuffled ? shuffleArr(base) : base
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [cards, selLessons, selTopics, shuffled, seed])
+  }, [cards, selTopics, shuffled, seed])
 
   useEffect(() => {
     setIndex(0)
     setFlipped(false)
-  }, [selLessons, selTopics, shuffled, seed, mode])
+  }, [cards, selTopics, shuffled, seed, mode])
 
-  const lessonOptions = lessonNames.map((n) => ({ value: n, label: `${n} (${counts.lesson.get(n)})` }))
-  const topicOptions = topicNames.map((n) => ({ value: n, label: `${n} (${counts.topic.get(n)})`, dotClass: topicStyle(n).dot }))
+  const topicOptions = topicNames.map((n) => ({ value: n, label: `${n} (${counts.get(n)})`, dotClass: topicStyle(n).dot }))
 
-  if (!cards.length) {
-    return (
-      <Empty
-        title="Nessuna flashcard"
-        hint="Carica il tuo .csv (topic;romaji;kana;italiano;hiragana) con il pulsante Upload."
-      />
-    )
-  }
-
-  const card = filtered[index]
+  const card = filtered[index] || filtered[0] // index is reset right after the deck shrinks
 
   const go = (delta) => {
     if (!filtered.length) return
@@ -118,30 +87,15 @@ export default function FlashcardTab({ cards, furigana, onStudy }) {
 
   return (
     <div className="tab-enter space-y-5">
-      {/* Dual filters */}
-      <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+      <FilterBar {...filterBar}>
         <MultiSelect
-          label="Filtra per lezione"
-          options={lessonOptions}
-          selected={selLessons}
-          onChange={setSelLessons}
-          allLabel="Tutte le lezioni"
-        />
-        <MultiSelect
-          label="Filtra per topic"
+          label="Topic"
           options={topicOptions}
           selected={selTopics}
-          onChange={setSelTopics}
+          onChange={(v) => setPickedTopics(v.length === topicNames.length ? null : v)}
           allLabel="Tutti i topic"
         />
-      </div>
-
-      {lessonNames.length === 1 && lessonNames[0] === NO_LESSON && (
-        <p className="rounded-xl bg-accent-soft px-4 py-2.5 text-xs text-txt">
-          Le carte non sono ancora abbinate alle lezioni: carica gli appunti (.md) o premi{' '}
-          <strong>Sincronizza</strong> per poter filtrare per lezione.
-        </p>
-      )}
+      </FilterBar>
 
       {/* Mode + shuffle + count */}
       <div className="flex flex-wrap items-center justify-between gap-3">
