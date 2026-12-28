@@ -152,3 +152,14 @@ export function toRomaji(text) {
   }
   return out
 }
+
+// Kana form of a verb of the JSON, or null when it doesn't match the romaji
+// written there: the JSON is the authority, so nothing doubtful is shown.
+export function verifiedForm(verb, formKey) {
+  try {
+    const c = conjugate(verb, formKey)
+    return toRomaji(c.reading) === verb.forme[formKey].replace(/\s/g, '') ? c : null
+  } catch {
+    return null
+  }
+}

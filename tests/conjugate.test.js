@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { conjugate, explainForm, FORMS, G1_FINALS, toRomaji } from '../src/lib/conjugate.js'
+import { conjugate, explainForm, FORMS, G1_FINALS, toRomaji, verifiedForm } from '../src/lib/conjugate.js'
 import { BUNDLED_VERBS } from '../src/lib/verbs.js'
 
 const V = (kana) => BUNDLED_VERBS.find((v) => v.kana === kana)
@@ -47,6 +47,12 @@ describe('coniugazioni di "Regole dei verbi" contro verbi_studiati.json', () => 
         expect(toRomaji(v.hiragana.slice(0, -1) + r.ta), v.kana).toBe(compact(v.forme.plain_past))
       }
     }
+  })
+  it('se il JSON dice altro, la forma in kana non viene mostrata', () => {
+    const v = V('書く')
+    expect(verifiedForm(v, 'forma_te').text).toBe('書いて')
+    expect(verifiedForm({ ...v, forme: { ...v.forme, forma_te: 'kakite' } }, 'forma_te')).toBeNull()
+    expect(verifiedForm({ ...v, hiragana: '' }, 'forma_te')).toBeNull()
   })
   it('la regola spiegata porta alla forma giusta', () => {
     expect(explainForm(V('書く'), 'forma_te')).toMatchObject({ rule: 'Gruppo 1: finale く → いて', steps: '書く → 書いて' })

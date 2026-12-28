@@ -6,7 +6,9 @@ import {
   filterVerbs, pickQuestion, buildOptions, isCorrectAnswer,
 } from '../../lib/verbs.js'
 import { matchesLesson, verbErrorId, verbId } from '../../lib/filters.js'
+import { explainForm, verifiedForm } from '../../lib/conjugate.js'
 import FilterBar from '../FilterBar.jsx'
+import Conjugated from '../rules/Conjugated.jsx'
 import JapaneseText from '../JapaneseText.jsx'
 import Segmented from '../ui/Segmented.jsx'
 import ChoiceGrid from '../ui/ChoiceGrid.jsx'
@@ -86,6 +88,8 @@ export default function VerbsTab({ focusVerb, onClearFocus, verbs, lessonOfVerb,
 
   const answer = q ? q.verb.forme[q.formKey] : ''
   const done = picked != null
+  const kana = q && done ? verifiedForm(q.verb, q.formKey) : null
+  const why = kana && explainForm(q.verb, q.formKey)
   const correct = done && (prefs.mode === 'choice' ? picked === answer : isCorrectAnswer(picked, answer))
 
   const submit = (value) => {
@@ -321,6 +325,14 @@ export default function VerbsTab({ focusVerb, onClearFocus, verbs, lessonOfVerb,
               </p>
               {!correct && prefs.mode === 'write' && (
                 <p className="mt-1 text-xs text-muted">Hai scritto: {picked}</p>
+              )}
+              {/* The rule behind the answer */}
+              {why && (
+                <div className="mt-3 rounded-xl bg-surface p-3 ring-1 ring-line">
+                  <Conjugated c={kana} className="text-2xl" />
+                  <p className="mt-1 text-sm text-txt">{why.rule}</p>
+                  <p className="font-jp text-sm text-muted">{why.steps}</p>
+                </div>
               )}
               {q.verb.nota && <p className="mt-2 text-xs text-muted">{q.verb.nota}</p>}
               <button

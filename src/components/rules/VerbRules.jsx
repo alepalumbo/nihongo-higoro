@@ -1,5 +1,5 @@
 import { useCallback, useMemo, useState } from 'react'
-import { conjugate, FORMS, toRomaji } from '../../lib/conjugate.js'
+import { conjugate, FORMS, toRomaji, verifiedForm } from '../../lib/conjugate.js'
 import { verbId } from '../../lib/filters.js'
 import { buildStructures, EXAMPLES, FORM_ROWS, G1_EXCEPTIONS, GROUPS, IRREGULAR_TE, SOUND_ROWS } from '../../lib/verbRules.js'
 import { BUNDLED_VERBS } from '../../lib/verbs.js'
@@ -305,15 +305,18 @@ function TryIt({ verbs, onOpenGym }) {
           <GroupBadge n={verb.gruppo} />
         </div>
         <ul className="divide-y divide-line border-y border-line">
-          {FORMS.filter((f) => verb.forme[f.key]).map((f) => (
+          {FORMS.filter((f) => verb.forme[f.key]).map((f) => {
+            const c = verifiedForm(verb, f.key)
+            return (
             <li key={f.key} className="flex items-center justify-between gap-4 py-2">
               <span className="text-xs text-muted">{f.label}</span>
               <span className="text-right">
-                <Conjugated c={conjugate(verb, f.key)} />
+                {c && <Conjugated c={c} />}
                 <span className="block text-xs text-muted">{verb.forme[f.key]}</span>
               </span>
             </li>
-          ))}
+            )
+          })}
         </ul>
         <button
           onClick={() => onOpenGym(verb)}
