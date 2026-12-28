@@ -3898,4 +3898,767 @@ Aggiunti anche al JSON della palestra dei verbi.
 
 ---
 
-*Ultima lezione: Lezione 21 — 11 novembre 2026*
+---
+
+# 📗 Lezione 22 — 18 novembre 2026
+
+## 🎌 Frasi e grammatica
+
+| Giapponese | Significato / nota |
+|---|---|
+| 夏休みは家族でよく海へ行きます。 | In estate vado spesso al mare con la famiglia. **で** = "in gruppo/come unità" (家族**で**); **と** = "insieme a" una persona precisa (家族**と**). |
+| ほしい / ほしかったです | Desiderare (aggettivo in い, l'oggetto vuole **が**); passato ほしかったです. |
+| 高かったですから → 高かったので | **ので** è più naturale e morbido di から per motivare. |
+| 二人で | In due. |
+| あげる (に = destinatario) | Dare; chi riceve si marca con **に**. |
+| 〜ことにしました | Ho deciso di… |
+| 〜といいです | Sarebbe bene / è meglio se… |
+| 〜枚 | Contatore per oggetti piatti (fogli, biglietti, magliette). |
+| 母は花が好きですが | **が** a fine frase parziale = contrasto ("ma"). |
+| 以上 / 以下 | "Da … in su" / "da … in giù": **include** il numero (3日以上 = 3 giorni o più). |
+| 同じ | Uguale: senza な davanti al nome (同じ本). |
+| ぐらい | Circa. |
+| でも | Segna il contrasto: la risposta è ciò che è successo quella domenica. |
+| 中文読解 | "Comprensione di testi di media lunghezza". |
+
+## 🔢 Numeri e prezzi
+3000円 さんぜんえん · 1500円 せんごひゃくえん · 4500円 よんせんごひゃくえん
+
+## 📝 Esercizi (risposte)
+Le quattro domande a scelta hanno come risposte: **2, 2, 1, 4**. Memo del panificio: 担当 = persona incaricata (佐藤).
+
+## 🈶 Kanji nuovi (30)
+
+| Kanji | Significato | Kun'yomi | On'yomi | Parole chiave |
+|---|---|---|---|---|
+| 質 | qualità | — | しつ・しち・ち | 質問 |
+| 問 | domanda | と.う | もん | 質問・問題 |
+| 答 | rispondere | こた.える | とう | 答える |
+| 次 | prossimo | つぎ | じ・し | 次 |
+| 題 | titolo, tema | — | だい | 問題 |
+| 章 | capitolo | — | しょう | 文章 |
+| 内 | dentro | うち | ない・だい | 内容 |
+| 容 | contenere | — | よう | 内容 |
+| 解 | sciogliere, capire | と.く | かい・げ | 解く |
+| 正 | corretto | ただ.しい | せい・しょう | 正しい |
+| 円 | yen, cerchio | まる.い | えん | 3000円 |
+| 高 | alto, caro | たか.い | こう | 高い |
+| 売 | vendere | う.る | ばい | 売る |
+| 使 | usare | つか.う | し | 使う |
+| 担 | farsi carico | かつ.ぐ・にな.う | たん | 担当 |
+| 意 | intenzione | — | い | 注意 |
+| 以 | a partire da | — | い | 以上 |
+| 田 | risaia | た | でん | 田中 |
+| 中 | dentro, mezzo | なか | ちゅう | 中文 |
+| 佐 | assistere | — | さ | 佐藤 |
+| 藤 | glicine | ふじ | とう | 佐藤 |
+| 走 | correre | はし.る | そう | 走る |
+| 決 | decidere | き.める | けつ | 決める |
+| 同 | uguale | おな.じ | どう | 同じ |
+| 白 | bianco | しろ.い | はく・びゃく | 白い |
+| 何 | cosa | なに・なん | か | 何 |
+| 前 | davanti, prima | まえ | ぜん | 前 |
+| 曜 | giorno della settimana | — | よう | 日曜日 |
+| 先 | prima, avanti | さき | せん | 先 |
+| 年 | anno | とし | ねん | 去年 |
+
+## 🆕 Verbi nuovi
+あげる (dare, G2) · かれる (appassire, G2) · 喜ぶ よろこぶ (essere felice, G1) · 決める (decidere, G2) · 答える (rispondere, G2)
+
+---
+
+---
+
+# 📗 Lezione 23 — 27 novembre 2026
+
+**Tema:** 健康と病院 — Salute, malattie, sintomi e vita sana (livello N5–N4)
+
+## 🎯 Obiettivi
+- Parlare del proprio stato di salute (体調・具合).
+- Descrivere sintomi e malattie, e sostenere una conversazione dal medico o in farmacia.
+- Dire cosa si fa per la salute.
+- Usare 〜たほうがいい / 〜ないほうがいい / 〜なければなりません / 〜てはいけません / 〜んです / 〜ために.
+
+## 📖 Grammatica
+
+| Struttura | Formazione | Significato | Esempio |
+|---|---|---|---|
+| 〜たほうがいいです | passato plain (た) + ほうがいい | è meglio…, dovresti… (consiglio) | 疲れているので、早く寝たほうがいいです。 |
+| 〜ないほうがいいです | negativo plain (ない) + ほうがいい | è meglio non… | 熱があるときは、運動しないほうがいいです。 |
+| 〜なければなりません | ない → なければ + なりません | devo / bisogna (obbligo) | 毎日、薬を飲まなければなりません。 |
+| 〜てはいけません | forma て + はいけません | non si deve / è vietato | 病院で大きな声で話してはいけません。 |
+| 〜んです | forma plain + んです (な-agg. e nomi: なんです) | è che… / il fatto è che… (spiega o motiva) | 頭が痛いんです。 |
+| 〜ために | verbo dizionario / nome + の + ために | per, allo scopo di | 健康になるために、運動します。 |
+
+**Note:**
+- Il consiglio con ほうがいい usa il **passato** per l'affermativo (行った) ma il **presente negativo** per il negativo (行かない).
+- なければなりません è formale; nel parlato si usa spesso なければいけません o なくてはいけません.
+- どうしましたか (il medico) / どうしたんですか (tra conoscenti): "che cosa c'è?".
+- 〜ようにしています = "cerco di…" (abitudine con impegno), vista nelle risposte sulla salute.
+- Per i confronti: 〜より〜のほうが…, 〜と〜は似ています (simili), 〜と〜は違います (diversi).
+- ⚠️ Nel PDF 「お腹」 è scritto con la lettura 「なか」: la lettura corretta è **おなか**.
+
+## 🏥 Vocabolario
+
+| Giapponese | Lettura | Italiano |
+|---|---|---|
+| 健康 | けんこう | salute |
+| 病気 | びょうき | malattia |
+| 医者 | いしゃ | medico |
+| 看護師 | かんごし | infermiere/a |
+| 診察 | しんさつ | visita medica |
+| 薬 / 薬局 | くすり / やっきょく | medicina / farmacia |
+| 体 | からだ | corpo |
+| 頭・お腹・背中・喉 | あたま・おなか・せなか・のど | testa, pancia, schiena, gola |
+| 歯・目・耳・手・足 | は・め・みみ・て・あし | dente, occhio, orecchio, mano, piede/gamba |
+| 熱 / 咳 | ねつ / せき | febbre / tosse |
+| 頭痛 / 腹痛 | ずつう / ふくつう | mal di testa / mal di pancia |
+| 風邪 | かぜ | raffreddore |
+| インフルエンザ・アレルギー | — | influenza, allergia |
+| 痛い / 苦しい / 眠い | いたい / くるしい / ねむい | doloroso / penoso / assonnato |
+| 疲れる | つかれる | stancarsi |
+| 元気 / 具合 / 体調 | げんき / ぐあい / たいちょう | in forma / condizione fisica / stato di salute |
+| 栄養 / 睡眠 / 体温 | えいよう / すいみん / たいおん | nutrizione / sonno / temperatura corporea |
+| 健康的 | けんこうてき | salutare (な-agg.) |
+| 測る / 治る | はかる / なおる | misurare / guarire |
+| 熱がある | ねつがある | avere la febbre |
+| 咳が出る | せきがでる | avere la tosse |
+| 医者に診てもらう | いしゃにみてもらう | farsi visitare dal medico |
+| 無理をする | むりをする | sforzarsi troppo |
+| 防ぐ | ふせぐ | prevenire |
+
+## 💬 Dialogo — 病院で
+- A: どうしましたか？ → B: 昨日から頭が痛いんです。
+- A: 熱がありますか？ → B: はい、少し熱があります。
+- A: 咳も出ますか？ → B: いいえ、出ません。でも、体がとても疲れています。
+- A: 今日はゆっくり休んだほうがいいですよ。
+- B: 薬を飲まなければなりませんか？ → A: はい。この薬を一日三回飲んでください。
+- A: 無理をしないで、早く寝てくださいね。 → B: はい、そうします。
+
+**Domande sul dialogo:** 1) 昨日から。 2) はい、少しあります。 3) いいえ、出ません。 4) 今日はゆっくり休んだほうがいいと言いました。 5) 一日三回。
+
+## ✏️ Esercizi (risposte)
+
+**練習1 — Completa:** 1. ほうがいい 2. ほうがいい 3. なければ 4. ては 5. んです 6. んです 7. ために 8. ない
+
+**練習2 — Traduci:**
+1. 病気のときは、医者に診てもらったほうがいいです。
+2. 頭が痛いので、休みたいです。
+3. 毎日、薬を飲まなければなりません。
+4. お酒をたくさん飲んではいけません。
+5. どうしたんですか？ 熱があるんです。
+6. 健康のために、毎日運動しています。
+7. 熱があるときは、スポーツをしないほうがいいです。
+8. 明日、病院に行かなければなりません。
+
+**練習3 — Scelta multipla:** 1. A 2. A 3. A 4. A
+
+## 🗣️ Le tue risposte (自分で答えましょう)
+- 健康のために何をしていますか？ → **ジムに行っています。** / 健康的な食事をしています。
+- 毎日何時間寝ますか？ → **毎日6、7時間寝ます。**
+- 野菜や果物をよく食べますか？ → ancora da rispondere.
+- Frase extra: ゆっくり休んだほうがいいと言いました。(ha detto che è meglio riposarsi con calma)
+
+## 🈶 Kanji nuovi (78)
+
+### 🏥 Salute e ospedale
+
+| Kanji | Significato | Kun'yomi | On'yomi | Parole chiave |
+|---|---|---|---|---|
+| 健 | sano / robusto | すこ.やか | けん | 健康(けんこう) |
+| 康 | salute / tranquillità | — | こう | 健康(けんこう) |
+| 病 | malattia | や.む・やまい | びょう・へい | 病気(びょうき)・病院(びょういん) |
+| 院 | istituto / ospedale | — | いん | 病院(びょういん) |
+| 症 | sintomo | — | しょう | 症状(しょうじょう) |
+| 状 | stato / condizione | — | じょう | 症状(しょうじょう)・状態(じょうたい) |
+| 態 | stato / atteggiamento | — | たい | 状態(じょうたい) |
+| 的 | -ico / bersaglio | まと | てき | 健康的(けんこうてき) |
+| 体 | corpo | からだ | たい・てい | 体(からだ)・体温(たいおん) |
+| 調 | indagare / tono | しら.べる・ととの.える | ちょう | 体調(たいちょう) |
+| 薬 | medicina | くすり | やく | 薬(くすり)・薬局(やっきょく) |
+| 局 | ufficio / sezione | — | きょく | 薬局(やっきょく) |
+| 医 | medicina / medico | — | い | 医者(いしゃ) |
+| 者 | persona | もの | しゃ | 医者(いしゃ) |
+| 看 | guardare / curare | み.る | かん | 看護師(かんごし) |
+| 護 | proteggere | — | ご | 看護師(かんごし) |
+| 師 | maestro / esperto | — | し | 看護師(かんごし) |
+| 診 | visitare (medico) | み.る | しん | 診察(しんさつ) |
+| 察 | esaminare / intuire | — | さつ | 診察(しんさつ) |
+
+### 🤒 Parti del corpo e sintomi
+
+| Kanji | Significato | Kun'yomi | On'yomi | Parole chiave |
+|---|---|---|---|---|
+| 腹 | pancia | はら | ふく | お腹(おなか)・腹痛(ふくつう) |
+| 背 | schiena | せ・せい | はい | 背中(せなか) |
+| 喉 | gola | のど | こう | 喉(のど) |
+| 歯 | dente | は | し | 歯(は) |
+| 熱 | febbre / calore | あつ.い | ねつ | 熱(ねつ) |
+| 咳 | tosse | せき | がい | 咳(せき) |
+| 痛 | dolore | いた.い・いた.む | つう | 痛い(いたい)・頭痛(ずつう) |
+| 風 | vento / aria | かぜ | ふう・ふ | 風邪(かぜ) |
+| 邪 | disturbo / male | — | じゃ | 風邪(かぜ) |
+| 苦 | difficile / penoso | くる.しい・にが.い | く | 苦しい(くるしい) |
+| 疲 | stancarsi | つか.れる | ひ | 疲れる(つかれる) |
+| 眠 | sonno | ねむ.い・ねむ.る | みん | 眠い(ねむい)・睡眠(すいみん) |
+| 元 | origine / energia | もと | げん・がん | 元気(げんき) |
+| 具 | utensile / strumento | — | ぐ | 具合(ぐあい) |
+
+### 🏃 Stile di vita
+
+| Kanji | Significato | Kun'yomi | On'yomi | Parole chiave |
+|---|---|---|---|---|
+| 運 | trasportare / fortuna | はこ.ぶ | うん | 運動(うんどう) |
+| 動 | muoversi | うご.く | どう | 運動(うんどう) |
+| 栄 | prosperare | さか.える・は.え | えい | 栄養(えいよう) |
+| 養 | nutrire / allevare | やしな.う | よう | 栄養(えいよう) |
+| 睡 | dormire | — | すい | 睡眠(すいみん) |
+| 測 | misurare | はか.る | そく | 測る(はかる) |
+| 治 | guarire / curare | なお.る・おさ.める | じ・ち | 治る(なおる) |
+| 出 | uscire | で.る・だ.す | しゅつ・すい | 出る(でる) |
+| 防 | prevenire / difendere | ふせ.ぐ | ぼう | 防ぐ(ふせぐ) |
+| 無 | non esserci / senza | な.い | む・ぶ | 無理(むり) |
+| 慣 | abituarsi | な.れる・な.らす | かん | 習慣(しゅうかん) |
+| 転 | rotolare / girare | ころ.ぶ・ころ.がる | てん | 自転車(じてんしゃ) |
+| 乗 | salire / andare su | の.る・の.せる | じょう | 乗る(のる) |
+| 続 | continuare | つづ.く・つづ.ける | ぞく | 続ける(つづける) |
+| 将 | futuro / comandante | — | しょう | 将来(しょうらい) |
+| 切 | tagliare / importante | き.る・き.れる | せつ・さい | 大切(たいせつ) |
+
+### 💬 Studio ed espressioni
+
+| Kanji | Significato | Kun'yomi | On'yomi | Parole chiave |
+|---|---|---|---|---|
+| 標 | segno / meta | — | ひょう | 目標(もくひょう) |
+| 説 | spiegare | と.く | せつ・ぜい | 説明(せつめい) |
+| 必 | necessariamente | かなら.ず | ひつ | 必要(ひつよう) |
+| 要 | servire / necessario | い.る・かなめ | よう | 必要(ひつよう) |
+| 単 | semplice | — | たん | 単語(たんご) |
+| 表 | superficie / esprimere | おもて・あらわ.す | ひょう | 表現(ひょうげん) |
+| 現 | apparire / presente | あらわ.れる | げん | 表現(ひょうげん) |
+| 練 | allenarsi / esercitarsi | ね.る | れん | 練習(れんしゅう) |
+| 参 | andare (umile) / consultare | まい.る | さん | 参考(さんこう) |
+| 考 | pensare / riflettere | かんが.える | こう | 参考(さんこう) |
+| 由 | motivo / ragione | よし | ゆ・ゆう | 自由(じゆう) |
+| 復 | ritornare / ripetere | — | ふく | 復習(ふくしゅう) |
+| 思 | pensare | おも.う | し | 思う(おもう) |
+
+### 🔤 Parole di base
+
+| Kanji | Significato | Kun'yomi | On'yomi | Parole chiave |
+|---|---|---|---|---|
+| 早 | presto | はや.い | そう・さっ | 早く(はやく) |
+| 声 | voce | こえ・こわ | せい・しょう | 声(こえ) |
+| 静 | silenzioso / calmo | しず.か・しず.まる | せい・じょう | 静か(しずか) |
+| 回 | volta / girare | まわ.る・まわ.す | かい・え | 三回(さんかい) |
+| 下 | sotto / giù | した・さ.げる・くだ.る | か・げ | 以下(いか) |
+| 夜 | notte / sera | よる・よ | や | 夜(よる) |
+| 変 | cambiare / strano | か.わる・か.える | へん | 変える(かえる) |
+| 誰 | chi | だれ | すい | 誰(だれ) |
+| 助 | aiutare / salvare | たす.ける・たす.かる | じょ | 助けて(たすけて) |
+| 長 | lungo / capo | なが.い | ちょう | 長く(ながく) |
+| 比 | confrontare | くら.べる | ひ | 比較(ひかく) |
+| 較 | confrontare | — | かく・こう | 比較(ひかく) |
+| 違 | essere diverso / sbagliare | ちが.う・ちが.える | い | 違う(ちがう) |
+| 似 | assomigliare | に.る | じ | 似ています(にています) |
+| 多 | molti | おお.い | た | 多い(おおい) |
+| 活 | vivace / vita | — | かつ | 生活(せいかつ) |
+
+## 🆕 Verbi nuovi
+休む (G1) · 疲れる (G2) · 測る (G1) · 治る (G1) · 防ぐ (G1) · 続ける (G2) · 変える (G2, ≠ 帰る) · 助ける (G2) · 違う (G1) · 似る (G2) · 比較する (G3) · 説明する (G3)
+
+---
+
+---
+
+# 📗 Lezione 24 — 2 dicembre 2026
+
+**Tema:** 旅行と交通 — Viaggi e trasporti: mezzi, indicazioni stradali, organizzare un viaggio (livello N5–N4). Più i commenti di Mayu nella parte finale della lezione.
+
+## 🎯 Obiettivi
+- Parlare dei piani di viaggio e dei mezzi di trasporto; conversazione in stazione/aeroporto; chiedere e dare indicazioni; parlare di esperienze e desideri.
+- Strutture: 〜つもりです / 〜てから / 〜ながら / 〜前に / 〜たことがあります.
+
+## 📖 Grammatica
+
+| Struttura | Formazione | Significato | Esempio |
+|---|---|---|---|
+| 〜つもりです | verbo dizionario + つもり (neg.: 〜ない + つもり) | ho intenzione di… | 来年、日本へ旅行するつもりです。 |
+| 〜てから | forma て + から | dopo aver… | 朝ご飯を食べてから、駅へ行きます。 |
+| 〜ながら | stem ます + ながら | mentre… (due azioni insieme) | 音楽を聞きながら、電車に乗ります。 |
+| 〜前に | verbo dizionario + 前に / nome + **の** + 前に | prima di… | 旅行する前に、ホテルを予約します。 |
+| 〜たことがあります | passato plain (た) + ことがあります | ho già… (esperienza) | 日本へ行ったことがあります。 |
+
+**Note:**
+- **〜たい vs 〜つもり:** 行きたいです = "vorrei andare" (desiderio); 行くつもりです = "ho intenzione di andare" (piano deciso).
+- **前に** vuole sempre il presente dizionario (寝る前に), anche per cose passate; con un nome serve の (出発の前に).
+- **たことがある** parla di esperienze di vita; per un fatto preciso si usa il passato semplice (行きました). Risposte: いいえ、まだありません (no, non ancora) / はい、一度あります (sì, una volta).
+- **ながら:** l'azione principale è l'ultima della frase.
+- **最後に行った国** = "l'ultimo paese dove sono stato": la frase relativa (行った) sta prima del nome.
+- **どうして** (neutro) / **なぜ** (formale) / **なんで** (colloquiale) = perché; risposta con 〜からです / 〜ので.
+- **実は** = "in realtà"; **は…が** (タリアテッレは私が作りました) mette in evidenza chi ha fatto l'azione.
+- **を con i verbi di movimento:** リスボンを歩き回りました (ho girato per Lisbona).
+
+## ✈️ Vocabolario
+
+| Giapponese | Lettura | Italiano |
+|---|---|---|
+| 旅行者 / 観光地 | りょこうしゃ / かんこうち | viaggiatore / luogo turistico |
+| 旅行会社 | りょこうがいしゃ | agenzia di viaggi |
+| 旅行の計画 | りょこうのけいかく | programma di viaggio |
+| 予約 | よやく | prenotazione |
+| 切符・片道・往復 | きっぷ・かたみち・おうふく | biglietto, solo andata, andata e ritorno |
+| 駅・空港 | えき・くうこう | stazione, aeroporto |
+| 電車・新幹線・地下鉄 | でんしゃ・しんかんせん・ちかてつ | treno, Shinkansen, metropolitana |
+| バス・タクシー・飛行機・車・船 | — | autobus, taxi, aereo, auto, nave |
+| 乗り物 / 乗り場 | のりもの / のりば | mezzo / fermata |
+| 時刻表 / 運転手 | じこくひょう / うんてんしゅ | orario / autista |
+| 乗る・降りる・乗り換える | のる・おりる・のりかえる | salire, scendere, cambiare mezzo |
+| 出発する・到着する | しゅっぱつする・とうちゃくする | partire, arrivare |
+| 遅れる・急ぐ | おくれる・いそぐ | essere in ritardo, affrettarsi |
+| 歩く・曲がる・渡る | あるく・まがる・わたる | camminare, girare, attraversare |
+| まっすぐ・右・左 | — ・みぎ・ひだり | dritto, destra, sinistra |
+| 近い・遠い | ちかい・とおい | vicino, lontano |
+| 便利・不便 | べんり・ふべん | comodo, scomodo |
+| 景色 / 地図 / 住所 | けしき / ちず / じゅうしょ | paesaggio / mappa / indirizzo |
+| ホテル / 旅館 | — / りょかん | hotel / locanda tradizionale |
+| 荷物・パスポート・財布 | にもつ・—・さいふ | bagaglio, passaporto, portafoglio |
+| 写真 / お土産 | しゃしん / おみやげ | foto / souvenir |
+| 海外旅行 / 国内旅行 / 一人旅 | かいがいりょこう / こくないりょこう / ひとりたび | viaggio all'estero / nazionale / in solitaria |
+
+## 🗣️ Parole dei commenti di Mayu
+
+| Giapponese | Lettura | Italiano |
+|---|---|---|
+| ベルギー / ワルシャワ | — | Belgio / Varsavia |
+| 書類 | しょるい | documenti |
+| 洋服 | ようふく | abbigliamento |
+| 歴史的 | れきしてき | storico |
+| 場所 | ばしょ | luogo |
+| 最近 | さいきん | di recente |
+| 湖 | みずうみ | lago |
+| 地区 | ちく | zona, distretto |
+| 実は | じつは | in realtà |
+| 生まれる | うまれる | nascere |
+| 両方 | りょうほう | entrambi |
+| 最後にローマに行った時は | さいごにローマにいったときは | l'ultima volta che sono andato a Roma… |
+| 訪れる | おとずれる | visitare (un luogo) |
+| 路面電車 | ろめんでんしゃ | tram |
+| 塔 | とう | torre |
+| 工事 | こうじ | lavori in corso |
+| 小麦アレルギー | こむぎアレルギー | allergia al grano |
+| 米粉パスタ | こめこパスタ | pasta di farina di riso |
+| 陶器 | とうき | ceramica |
+
+## 💬 Dialogo e risposte
+- A: 夏休みに何をするつもりですか？ → B: 日本へ旅行するつもりです。
+- A: 日本のどこへ行きたいですか？ → B: 東京と京都へ行きたいです。
+- A: 日本へ行ったことがありますか？ → B: いいえ、まだありません。初めてです。
+- A: 旅行する前に、何を準備しますか？ → B: ホテルを予約して、パスポートを確認します。
+- A: 東京から京都まで、どうやって行きますか？ → B: 新幹線で行くつもりです。
+
+**Domande sul dialogo:** 1) 日本へ旅行するつもりです。 2) 東京と京都へ行きたいです。 3) いいえ、まだありません。 4) ホテルを予約して、パスポートを確認します。 5) 新幹線で行きます。
+
+## ✏️ Esercizi (risposte)
+**練習1:** 1. つもり 2. から 3. ながら 4. 前 5. あります 6. から 7. 前 8. あります
+
+**練習2:**
+1. 来年、日本へ行くつもりです。 2. 朝ご飯を食べてから、駅へ行きます。 3. 電車に乗りながら、音楽を聞きます。 4. 出発する前に、荷物を準備します。 5. 東京へ行ったことがありますか？ 6. ホテルに着いてから、休みたいです。 7. 日本へ行く前に、日本語を勉強したいです。 8. 日本の新幹線に乗ったことがあります。
+
+**練習3 (ordine delle parole):**
+1. 来年、日本へ行くつもりです。 2. 朝ご飯を食べてから、駅へ行きます。 3. 音楽を聞きながら、歩きます。 4. 旅行する前に、ホテルを予約します。 5. 日本へ行ったことがありますか？
+
+## 🗣️ Le tue frasi di oggi
+- 実は、タリアテッレは私が作りました。(in realtà le tagliatelle le ho fatte io) — corretta.
+- 最後に行った国は…? / リスボンを歩き回りました。/ どうしてカルタジローネですか？
+- 元気です。寒いです。→ 元気です。でも、寒いです。(più naturale con でも)
+- Risposte modello su viaggi (自分で答えましょう) preparate in chat: ジムに…, 日本へ行くつもり, 新幹線のほうが好き, ecc.
+
+## 🈶 Kanji nuovi (97)
+
+### 🚆 Mezzi e stazioni
+
+| Kanji | Significato | Kun'yomi | On'yomi | Parole chiave |
+|---|---|---|---|---|
+| 交 | incrociare / scambiare | まじ.わる・か.う | こう | 交通(こうつう) |
+| 通 | passare / attraversare | とお.る・かよ.う | つう・つ | 交通(こうつう) |
+| 鉄 | ferro | — | てつ | 地下鉄(ちかてつ) |
+| 線 | linea | — | せん | 新幹線(しんかんせん) |
+| 幹 | tronco / fusto | みき | かん | 新幹線(しんかんせん) |
+| 飛 | volare | と.ぶ・と.ばす | ひ | 飛行機(ひこうき) |
+| 機 | macchina / occasione | はた | き | 飛行機(ひこうき) |
+| 船 | nave | ふね・ふな | せん | 船(ふね) |
+| 港 | porto | みなと | こう | 空港(くうこう) |
+| 符 | biglietto / segno | — | ふ | 切符(きっぷ) |
+| 片 | uno dei due / frammento | かた | へん | 片道(かたみち) |
+| 往 | andare | — | おう | 往復(おうふく) |
+| 刻 | incidere / momento | きざ.む | こく | 時刻表(じこくひょう) |
+| 場 | luogo / posto | ば | じょう | 乗り場(のりば) |
+| 換 | scambiare / cambiare | か.える・か.わる | かん | 乗り換える(のりかえる) |
+| 路 | strada / percorso | みち | ろ・る | 路面電車(ろめんでんしゃ) |
+| 面 | faccia / superficie | おも・おもて・つら | めん | 路面電車(ろめんでんしゃ) |
+| 塔 | torre | — | とう | 塔(とう) |
+| 工 | lavoro / costruzione | — | こう・く | 工事(こうじ) |
+
+### 🧭 Muoversi e indicazioni
+
+| Kanji | Significato | Kun'yomi | On'yomi | Parole chiave |
+|---|---|---|---|---|
+| 道 | strada / via | みち | どう・とう | 道(みち)・道案内(みちあんない) |
+| 案 | proposta / guida | — | あん | 道案内(みちあんない) |
+| 段 | gradino / mezzo | — | だん | 交通手段(こうつうしゅだん) |
+| 発 | partire / emettere | た.つ・あば.く | はつ・ほつ | 出発(しゅっぱつ) |
+| 到 | arrivare / raggiungere | — | とう | 到着(とうちゃく) |
+| 着 | arrivare / indossare | き.る・つ.く | ちゃく・じゃく | 着く(つく)・到着(とうちゃく) |
+| 遅 | tardi / in ritardo | おそ.い・おく.れる | ち | 遅れる(おくれる) |
+| 急 | affrettarsi / urgente | いそ.ぐ | きゅう | 急ぐ(いそぐ) |
+| 曲 | curvare / brano | ま.がる | きょく | 曲がる(まがる) |
+| 渡 | attraversare | わた.る・わた.す | と | 渡る(わたる) |
+| 右 | destra | みぎ | う・ゆう | 右(みぎ) |
+| 左 | sinistra | ひだり | さ・しゃ | 左(ひだり) |
+| 遠 | lontano | とお.い | えん・おん | 遠い(とおい) |
+| 速 | veloce | はや.い・はや.める | そく | 速い(はやい) |
+| 移 | spostarsi | うつ.る・うつ.す | い | 移動(いどう) |
+| 訪 | visitare | おとず.れる・たず.ねる | ほう | 訪れる(おとずれる) |
+| 迷 | perdersi / esitare | まよ.う | めい | 迷う(まよう) |
+| 便 | comodo / posta | たよ.り | べん・びん | 便利(べんり) |
+| 利 | vantaggio / utile | き.く | り | 便利(べんり) |
+| 不 | non / negazione | — | ふ・ぶ | 不便(ふべん) |
+
+### 🗺️ Viaggio e luoghi
+
+| Kanji | Significato | Kun'yomi | On'yomi | Parole chiave |
+|---|---|---|---|---|
+| 観 | osservare / aspetto | — | かん | 観光(かんこう) |
+| 光 | luce | ひかり・ひか.る | こう | 観光(かんこう) |
+| 地 | terra / luogo | — | ち・じ | 観光地(かんこうち)・地図(ちず) |
+| 図 | figura / mappa | はか.る | ず・と | 地図(ちず) |
+| 景 | panorama / scenario | — | けい | 景色(けしき) |
+| 色 | colore | いろ | しょく・しき | 景色(けしき) |
+| 住 | abitare | す.む | じゅう | 住所(じゅうしょ) |
+| 所 | luogo | ところ | しょ | 住所(じゅうしょ) |
+| 館 | edificio / locanda | やかた | かん | 旅館(りょかん) |
+| 湖 | lago | みずうみ | こ | 湖(みずうみ) |
+| 区 | distretto / zona | — | く | 地区(ちく) |
+| 歴 | passare / storia | — | れき | 歴史的(れきしてき) |
+| 史 | storia | — | し | 歴史的(れきしてき) |
+| 外 | fuori / estero | そと・ほか | がい・げ | 海外(かいがい) |
+| 東 | est | ひがし | とう | 東京(とうきょう) |
+| 阪 | pendio | さか | はん | 大阪(おおさか) |
+| 泉 | sorgente | いずみ | せん | 温泉(おんせん) |
+| 桜 | ciliegio | さくら | おう | 桜(さくら) |
+| 世 | mondo / epoca | よ | せい・せ | 世界(せかい) |
+| 界 | mondo / confine | — | かい | 世界(せかい) |
+
+### 🧳 Bagagli e preparativi
+
+| Kanji | Significato | Kun'yomi | On'yomi | Parole chiave |
+|---|---|---|---|---|
+| 荷 | carico / bagaglio | に | か | 荷物(にもつ) |
+| 財 | ricchezza / patrimonio | — | ざい・さい | 財布(さいふ) |
+| 布 | stoffa | ぬの | ふ | 財布(さいふ) |
+| 写 | copiare / fotografare | うつ.す・うつ.る | しゃ | 写真(しゃしん) |
+| 真 | vero / autentico | ま | しん | 写真(しゃしん) |
+| 産 | produrre / nascere | う.む・う.まれる | さん | お土産(おみやげ) |
+| 置 | posare / mettere | お.く | ち | 置く(おく) |
+| 準 | standard / preparare | — | じゅん | 準備(じゅんび) |
+| 備 | predisporre / provvedere | そな.える・そな.わる | び | 準備(じゅんび) |
+| 確 | sicuro / certo | たし.か・たし.かめる | かく | 確認(かくにん) |
+| 認 | riconoscere / approvare | みと.める | にん | 確認(かくにん) |
+| 予 | in anticipo / previamente | — | よ | 予約(よやく) |
+| 約 | promessa / circa | — | やく | 予約(よやく) |
+| 類 | genere / tipo | たぐ.い | るい | 書類(しょるい) |
+| 洋 | oceano / stile occidentale | — | よう | 洋服(ようふく) |
+| 服 | abito / vestito | — | ふく | 洋服(ようふく) |
+
+### 💭 Esperienze e desideri
+
+| Kanji | Significato | Kun'yomi | On'yomi | Parole chiave |
+|---|---|---|---|---|
+| 方 | modo di / direzione | かた | ほう | 聞き方(ききかた)・両方(りょうほう) |
+| 教 | insegnare | おし.える・おそ.わる | きょう | 教え方(おしえかた) |
+| 経 | attraversare (tempo) | へ.る | けい・きょう | 経験(けいけん) |
+| 験 | prova / verifica | — | けん | 経験(けいけん) |
+| 希 | desiderio / raro | — | き | 希望(きぼう) |
+| 望 | sperare / desiderare | のぞ.む | ぼう・もう | 希望(きぼう) |
+| 度 | volta / grado | たび | ど・と・たく | 一度(いちど) |
+| 初 | primo / inizio | はじ.め・はじ.めて・はつ | しょ | 初めて(はじめて) |
+| 想 | pensiero / immaginare | おも.う | そう・そ | 理想(りそう) |
+| 化 | trasformare / cultura | ば.ける・ば.かす | か・け | 文化(ぶんか) |
+| 興 | interesse / prosperare | おこ.る・おこ.す | こう・きょう | 興味(きょうみ) |
+| 撮 | riprendere (foto) | と.る | さつ | 撮る(とる) |
+| 入 | entrare | い.る・い.れる・はい.る | にゅう・じゅ | 入る(はいる) |
+| 立 | stare in piedi / costruire | た.つ・た.てる | りつ・りゅう | 立てる(たてる) |
+| 選 | scegliere | えら.ぶ | せん | 選ぶ(えらぶ) |
+| 実 | realtà / frutto | み・みの.る | じつ | 実は(じつは) |
+| 両 | entrambi | — | りょう | 両方(りょうほう) |
+
+### 🍝 Dal discorso con Mayu
+
+| Kanji | Significato | Kun'yomi | On'yomi | Parole chiave |
+|---|---|---|---|---|
+| 麦 | grano / orzo | むぎ | ばく | 小麦(こむぎ) |
+| 米 | riso | こめ | べい・まい | 米粉(こめこ) |
+| 粉 | polvere / farina | こな・こ | ふん | 米粉(こめこ) |
+| 陶 | ceramica | — | とう | 陶器(とうき) |
+| 器 | recipiente / strumento | うつわ | き | 陶器(とうき) |
+
+## 🆕 Verbi nuovi
+乗り換える (G2) · 降りる (G2) · 到着する (G3) · 遅れる (G2) · 急ぐ (G1) · 渡る (G1) · 楽しむ (G1) · 訪れる (G2) · 迷う (G1) · 撮る (G1) · 立てる (G2) · 選ぶ (G1) · 着く (G1) · 置く (G1) · 準備する (G3) · 確認する (G3) · 予約する (G3) · 観光する (G3) · 移動する (G3) · 体験する (G3)
+
+---
+
+---
+
+# 📗 Lezione 25 — 11 dicembre 2026
+
+**Tema:** 日常生活とライフスタイル — Vita quotidiana e stile di vita: abitudini, faccende domestiche, tempo libero, confronto Giappone–Italia (livello N5–N4).
+
+## 🎯 Obiettivi
+- Parlare della giornata e delle abitudini, delle faccende domestiche e del tempo libero.
+- Strutture: 〜たり〜たりします / 〜ながら / 〜前に / 〜た後で / 〜ようにしています / 〜ことがあります.
+
+## 📖 Grammatica
+
+| Struttura | Formazione | Significato | Esempio |
+|---|---|---|---|
+| 〜たり〜たりします | passato plain (た) + り, ... + りします | fare cose come… e… (esempi, non l'elenco completo) | 週末は映画を見たり、買い物したりします。 |
+| 〜ながら | stem ます + ながら | mentre… (stesso soggetto) | 音楽を聞きながら、料理します。 |
+| 〜前に | verbo dizionario + 前に / nome + の前に | prima di… | 寝る前に、歯を磨きます。 |
+| 〜た後で | passato plain (た) + 後で | dopo aver… | 朝ご飯を食べた後で、仕事に行きます。 |
+| 〜ようにしています | dizionario / negativo ない + ようにしています | cerco di… (sforzo abituale) | 毎日、野菜を食べるようにしています。 |
+| 〜ことがあります | verbo dizionario + ことがあります | a volte capita che… | 忙しい日は、料理しないことがあります。 |
+
+**Note:**
+- **たことがある vs ることがある:** 日本へ行ったことがあります = "ci sono già stato" (esperienza); 日本へ行くことがあります = "a volte ci vado" (capita).
+- **〜てから vs 〜た後で:** quasi equivalenti ("dopo aver…"); 〜てから è la sequenza di azioni, 〜た後で si usa anche con nomi (仕事の後で).
+- **〜ようにしています** = sforzo continuo; **〜ように気をつけています** = faccio attenzione a (evitare qualcosa).
+- **Domanda negativa:** 好きではありませんか？ si risponde in base alla frase: いいえ、好きです (no, mi piace) / はい、好きではありません (sì, non mi piace).
+- **好きじゃない / 好きではない:** 好き è un な-aggettivo, non 好きくない.
+- **Frequenza:** いつも → よく → 時々 → たまに → あまり〜ない → 全然〜ない.
+- **Durate:** 1時間 いちじかん, 2時間 にじかん, 4時間 よじかん, 7時間 しちじかん, 8時間 はちじかん, 30分 さんじゅっぷん; 一日 = いちにち (un giorno) / ついたち (il primo del mese).
+- **Giorni 1-5:** ついたち, ふつか, みっか, よっか, いつか.
+- **Fumare:** たばこを**吸う**; 吸う ≠ 飲む.
+
+## 🏠 Vocabolario (selezione)
+
+| Giapponese | Lettura | Italiano |
+|---|---|---|
+| 日常生活 | にちじょうせいかつ | vita quotidiana |
+| 平日 / 週末 / 休日 | へいじつ / しゅうまつ / きゅうじつ | giorni feriali / weekend / giorno libero |
+| 毎朝 / 毎晩 | まいあさ / まいばん | ogni mattina / ogni sera |
+| 顔を洗う / 歯を磨く | かおをあらう / はをみがく | lavarsi il viso / i denti |
+| シャワーを浴びる | シャワーをあびる | fare la doccia |
+| 着替える | きがえる | cambiarsi |
+| 掃除する / 洗濯する / 片付ける | そうじする / せんたくする / かたづける | pulire / fare il bucato / riordinare |
+| 買い物する | かいものする | fare la spesa |
+| 家事 | かじ | faccende domestiche |
+| 約束 | やくそく | appuntamento, impegno |
+| 忙しい | いそがしい | impegnato |
+| 生活費 | せいかつひ | spese quotidiane |
+| 外食 / 自炊 | がいしょく / じすい | mangiare fuori / cucinare a casa |
+| 得意 | とくい | bravo (in qualcosa) |
+| みそ汁 | みそしる | zuppa di miso |
+
+## 💬 Espressioni per la discussione
+
+| Giapponese | Lettura | Italiano |
+|---|---|---|
+| 私は〜と思います | わたしは〜とおもいます | penso che… |
+| 私の意見では | わたしのいけんでは | secondo me |
+| なぜなら〜からです | — | perché… |
+| 私もそう思います | わたしもそうおもいます | lo penso anch'io |
+| 確かにそうですね | たしかにそうですね | è vero |
+| 私は少し違うと思います | わたしはすこしちがうとおもいます | io la vedo un po' diversamente |
+| それもいいですが、〜 | — | anche quello va bene, ma… |
+| 例えば、〜 | たとえば | per esempio |
+| 私の場合は、〜 | わたしのばあいは | nel mio caso |
+
+## ☀️ Dialogo — 私の毎日の生活
+- A: 毎朝、何時に起きますか？ → B: 毎朝7時に起きます。
+- A: 起きてから、何をしますか？ → B: 顔を洗ってから、朝ご飯を食べます。
+- A: 朝ご飯は毎日食べますか？ → B: はい、毎日食べるようにしています。でも、忙しい日は食べないこともあります。
+- A: 夜は何をしますか？ → B: 音楽を聞きながら、晩ご飯を作ります。その後で、テレビを見たり、本を読んだりします。
+- A: 健康のために何かしていますか？ → B: はい。毎朝30分ぐらい歩くようにしています。
+
+**Domande sul dialogo:** 1) 7時 2) 顔を洗ってから、朝ご飯を食べます。 3) はい、毎日食べるようにしています。 4) 音楽を聞きながら作ります。 5) テレビを見たり、本を読んだりします。 6) 友達と会ったり、買い物に行ったりします。 7) 毎朝30分ぐらい歩くようにしています。
+
+## ✏️ Esercizi (risposte)
+**練習1:** 1. します 2. ながら 3. 前に 4. 後で 5. ように 6. あります 7. ながら 8. 前に 9. 後で 10. ように
+
+**練習2:**
+1. 週末は映画を見たり、買い物をしたりします。 2. 音楽を聞きながら、料理します。 3. 寝る前に、歯を磨きます。 4. 朝ご飯を食べてから、仕事に行きます。 5. 毎日、運動するようにしています。 6. 時々、レストランで食べることがあります。 7. 出かける前に、かばんを準備します。 8. 仕事が終わってから、友達に会います。 9. 寝るのが遅くなりすぎないようにしています。 10. 夜は、お茶を飲みながら、本を読みます。
+
+**練習3 (ordine delle parole):**
+1. 週末は映画を見たり、買い物したりします。 2. 音楽を聞きながら、料理します。 3. 寝る前に、歯を磨きます。 4. 朝ご飯を食べた後で、学校へ行きます。 5. 毎日運動するようにしています。
+
+## 🗣️ Le tue frasi di oggi
+- 音楽を聞きながら、仕事に行きます。
+- 出かける前に、シャワーを浴びます。
+- 仕事をしてから、ビールを飲みに行きます。
+- 朝早く起きるようにしています。 / 毎朝7時に起きます。
+- ときどき、夜ずっとギターを弾くことがあります。
+- 朝起きてから、最初にコーヒーを飲みます。 / 牛乳に入れたシリアルを食べます。
+- 時々は好きです。 (risposta a: 料理するのが好きではありませんか？)
+- リスボンから帰ってから…
+
+## 🈶 Kanji nuovi (24)
+
+### 🏠 Vita quotidiana
+
+| Kanji | Significato | Kun'yomi | On'yomi | Parole chiave |
+|---|---|---|---|---|
+| 常 | ordinario / sempre | つね・とこ | じょう | 日常生活(にちじょうせいかつ) |
+| 平 | piano / pace | たい.ら・ひら | へい・びょう | 平日(へいじつ) |
+| 普 | comune / generale | — | ふ | 普段(ふだん) |
+| 磨 | lucidare / lavare (denti) | みが.く | ま | 歯を磨く(はをみがく) |
+| 浴 | farsi il bagno / esporsi | あ.びる・あ.びせる | よく | シャワーを浴びる |
+| 替 | sostituire / cambiare | か.える・か.わる | たい | 着替える(きがえる) |
+| 濯 | sciacquare | すす.ぐ | たく | 洗濯(せんたく) |
+| 付 | attaccare / unire | つ.く・つ.ける | ふ | 片付ける(かたづける) |
+| 炊 | cuocere (riso) | た.く | すい | 自炊(じすい) |
+| 汁 | zuppa / brodo | しる | じゅう | みそ汁(みそしる) |
+
+### 📅 Tempo, impegni e sforzo
+
+| Kanji | Significato | Kun'yomi | On'yomi | Parole chiave |
+|---|---|---|---|---|
+| 束 | fascio / promessa | たば | そく | 約束(やくそく) |
+| 忙 | occupato | いそが.しい | ぼう | 忙しい(いそがしい) |
+| 費 | spendere / spesa | つい.やす | ひ | 生活費(せいかつひ) |
+| 校 | scuola | — | こう | 学校(がっこう) |
+| 終 | finire | お.わる・お.える | しゅう | 終わる(おわる) |
+| 始 | iniziare | はじ.める・はじ.まる | し | 始める(はじめる) |
+| 努 | sforzarsi | つと.める | ど | 努力(どりょく) |
+| 力 | forza | ちから | りょく・りき | 努力(どりょく) |
+| 得 | ottenere | え.る・う.る | とく | 得意(とくい) |
+| 幸 | felicità | さいわ.い・しあわ.せ・さち | こう | 幸せ(しあわせ) |
+
+### 💬 Opinioni
+
+| Kanji | Significato | Kun'yomi | On'yomi | Parole chiave |
+|---|---|---|---|---|
+| 賛 | approvare | — | さん | 賛成(さんせい) |
+| 成 | diventare / riuscire | な.る・な.す | せい・じょう | 賛成(さんせい) |
+| 反 | opposto / contro | そ.る | はん・ほん・たん | 反対(はんたい) |
+| 対 | contro / di fronte | — | たい・つい | 反対(はんたい) |
+
+## 🆕 Verbi nuovi
+着替える (G2) · 洗濯する (G3) · 買い物する (G3) · 浴びる (G2) · 磨く (G1) · 過ごす (G1) · 気をつける (G2) · 吸う (G1) · やめる (G2) · 戻る (G1) · 外食する (G3) · 自炊する (G3) · 賛成する (G3) · 反対する (G3) · 比べる (G2) · リラックスする (G3)
+
+---
+
+---
+
+# 📗 Lezione 26 — 16 dicembre 2026
+
+**Tema:** 読解練習 — Comprensione del testo in stile JLPT (livello N5–N4). Mayu ha proposto 6 esercizi di lettura, in gran parte scritti in hiragana.
+
+## 📝 Esercizi e risposte
+
+| # | Tipo | Risposta | Perché |
+|---|---|---|---|
+| 1 | Completa (1)(2): stanza al 3º piano | (1) **あります** · (2) **とても** | Il parco è una cosa → ある (います è per persone/animali). Testo positivo → とても (あまり/ぜんぜん vogliono il negativo). |
+| 2 | Domenica scorsa, cosa ha fatto? | **2. うちにあるもので料理を作りました** | Pioveva, non è andato al supermercato; ha fatto l'omurice con uova e riso che aveva. |
+| 3 | Conversazione Tanaka–Li (Hokkaido) | **2. リーさんは ともだちと 6日間 ほっかいどうに います** | Dal 10 al 15 agosto = 6 giorni (si contano gli estremi). Va in aereo, Tanaka non viaggia. |
+| 4 | Completa (1)(2): compleanno | (1) **でも** · (2) **に** | Contrasto (buona ↔ un po' dolce) → でも. Momento preciso (たんじょうび) → に. |
+| 5 | Appuntamento in stazione | **2. おくれたので、ともだちに でんわを しました** | Treno in ritardo, arrivo alle 2:30, amico non c'era, ha telefonato. |
+| 6 | Avviso della biblioteca Midori | **3. 金よう日のごご6じに、学生しょうをもって行きます** | Mercoledì chiuso; sabato apre alle 10; domenica chiude alle 17 e serve un documento. |
+
+## 📖 Punti grammaticali
+
+| Struttura | Significato | Esempio |
+|---|---|---|
+| あります / います | esistenza: cose (ある) / persone e animali (いる) | 大きい こうえんが あります |
+| とても / あまり / ぜんぜん / ちょっと | molto (affermativo) / non molto, per niente (negativo) / un po' | とても すきです |
+| でも / だから / そして / それから | però / perciò / e / e poi | でも、ちょっと あまかったです |
+| に (momento) | segna giorno, ora, evento | らいねんの たんじょうびに |
+| 〜から〜まで | da… a… (estremi inclusi nel conteggio dei giorni) | 8月10日から15日まで = 6日間 |
+| どこへも + negativo | da nessuna parte | どこへも 行きません |
+| 〜て くれる | qualcuno fa qualcosa per me | ケーキを 買って くれました |
+| 〜ので / 〜から | motivo ("siccome…") | あめが ふって いたので |
+| 〜と言いました | citazione indiretta | 「…まって いるよ」と 言いました |
+
+**Contare giorni e settimane:** 〜日間 (6日間 = むいかかん), 〜週間 (2週間 = にしゅうかん), 本は 〜冊 (5冊 = ごさつ), piano 〜階 (3階 = さんがい).
+**Date irregolari:** 10日 = とおか; 15日 = じゅうごにち.
+
+## 🎯 Strategia d'esame
+1. Cerca verbi **negativi** (行きませんでした) e **tempi** (desiderio -たい o futuro ≠ azione avvenuta).
+2. Controlla **orari e giorni** contro la tabella (apertura, chiusura, giorno di riposo).
+3. Con 〜から〜まで fai +1.
+4. Se nessuna opzione è perfetta, scegli quella che descrive un'azione realmente compiuta nel testo.
+
+## 🏛️ Avviso della biblioteca
+- Orari: lun–ven 9:00–19:00; sab–dom 10:00–17:00. Chiuso ogni mercoledì.
+- Prestito: 5 libri a persona, per 2 settimane.
+- Prima volta: portare un documento con nome e indirizzo (es. 学生証).
+
+## 🗣️ Parole di Mayu in chat
+正しい (corretto) · 間違った (sbagliato) · 間違え(る) (sbagliare) · お知らせ (avviso)
+
+## 🈶 Kanji nuovo (1)
+
+| Kanji | Significato | Kun'yomi | On'yomi | Parole chiave |
+|---|---|---|---|---|
+| 知 | sapere / conoscere | し.る | ち | お知らせ(おしらせ)・知る(しる) |
+
+## 🆕 Verbi nuovi
+借りる (G2) · 間違える (G2) · 鳴く (G1) · 聞こえる (G2) · 開く (G1) · 言う (G1) · 約束する (G3)
+
+---
+
+---
+
+# 📗 Lezione 27 — 23 dicembre 2026
+
+**Tema:** Esercizi JLPT N5–N4 — lettura in hiragana (問題1), scelta del kanji (問題2) e grammatica (文法). Mayu ha fatto due serie di 問題1/2 più una serie di 7 domande di grammatica.
+
+## 📝 Risposte
+
+| Serie | Risposte |
+|---|---|
+| 問題1 (serie 1) | 2 – 3 – 1 – 4 – 3 (新しい, 八時, 来週, 北口, 白い) |
+| 問題2 (serie 1) | 1 – 2 – 3 – 1 – 4 (日本語, 中, 雨, 会社, 買いました) |
+| 問題1 (serie 2) | 1 – 2 – 3 – 1 – 2 (友だち, 水, 木曜日, 本, 大きい) |
+| 問題2 (serie 2) | 2 – 1 – 2 – 2 – 3 (学校, 出しました, 名前, 先生, 国) |
+| 文法 | 2 – 4 – 1 – 3 – 4 – 2 – 3 |
+
+## 🧭 Kanji nuovi
+
+| Kanji | Significato | Kun'yomi | On'yomi | Parole |
+|---|---|---|---|---|
+| 北 | nord | きた | ほく | 北口(きたぐち) |
+| 南 | sud | みなみ | なん | 南口(みなみぐち) |
+| 西 | ovest | にし | せい・さい | 西口(にしぐち) |
+| 夕 | sera | ゆう | せき | 夕方(ゆうがた) |
+| 犬 | cane | いぬ | けん | 犬(いぬ) |
+| 玉 | sfera / gemma | たま | ぎょく | けん玉 |
+| 王 | re | - | おう | 王子(おうじ) |
+| 絵 | disegno | え | かい | 絵(え) |
+| 赤 / 青 / 黒 | rosso / blu / nero | あか.い / あお.い / くろ.い | せき / せい / こく | 赤い・青い・黒い |
+| 低 | basso | ひく.い | てい | 低い(ひくい) |
+| 子 | bambino | こ | し | 子供・王子 |
+| 失 | perdere | うしな.う | しつ | 失礼 |
+| 夫 | marito | おっと | ふ | 夫婦 |
+
+**Direzioni:** 北(nord) 南(sud) 東(est) 西(ovest) + 口 = uscita: 北口 きたぐち, 南口 みなみぐち, 東口 ひがしぐち, 西口 にしぐち. **Colori:** 黒い 赤い 白い 青い.
+
+## 📖 Grammatica
+
+| Struttura | Significato | Esempio |
+|---|---|---|
+| N + で | mezzo di trasporto | バスで会社へ行きます |
+| あまり + negativo | non molto | あまり さむくなかったです |
+| 〜ないでください | per favore non fare | ここに くるまを とめないでください |
+| 〜なくてもいいです | non è necessario | はやく おきなくても いいです |
+| 〜ことができます | essere capace di | ギターを ひくことが できます |
+| だれも + negativo | nessuno | だれも いません |
+| V(radice ます) + に行く | andare per fare | 本を かりに いきました |
+
+## ⚠️ Trappole kanji
+
+本/木 · 社/杜 · 買/売 · 校/交 · 出/山 · 玉/王/国 · 失/夫/先 · 名 = 夕 + 口
+
+---
+
+*Ultima lezione: Lezione 27 — 23 dicembre 2026*

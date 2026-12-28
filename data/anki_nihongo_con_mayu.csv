@@ -1423,3 +1423,657 @@ frase;asa wa ame ga futte imashita;朝は雨が降っていました;stamattina 
 frase;haru wa atatakakute hana ga takusan sakimasu;春は暖かくて、花がたくさん咲きます;in primavera fa caldo e sbocciano molti fiori;はるはあたたかくて、はながたくさんさきます;L21
 frase;kouen wo sanpo suru no ga suki desu;公園を散歩するのが好きです;mi piace passeggiare nel parco;こうえんをさんぽするのがすきです;L21
 frase;totemo tanoshimi ni shite imasu;とても楽しみにしています;non vedo l'ora;とてもたのしみにしています;L21
+kanji;shitsu / shichi;質;qualità / sostanza;on: しつ・しち・ち — 質問(しつもん);L22
+kanji;to(u) / mon;問;domandare / problema;kun: と.う・と.い | on: もん — 質問(しつもん)・問題(もんだい);L22
+kanji;kota(eru) / tou;答;rispondere;kun: こた.える・こた.え | on: とう — 答えてください(こたえてください);L22
+kanji;tsugi / ji / shi;次;prossimo / seguente;kun: つぎ・つ.ぐ | on: じ・し — 次の(つぎの);L22
+kanji;dai;題;tema / titolo;on: だい — 問題(もんだい);L22
+kanji;shou;章;capitolo / testo;on: しょう — 文章(ぶんしょう);L22
+kanji;uchi / nai;内;dentro;kun: うち | on: ない・だい — 内容(ないよう);L22
+kanji;you;容;contenuto / forma;on: よう — 内容(ないよう);L22
+kanji;to(ku) / kai / ge;解;sciogliere / capire;kun: と.く・と.ける | on: かい・げ — 理解(りかい)・読解(どっかい);L22
+kanji;tada(shii) / sei / shou;正;corretto;kun: ただ.しい・まさ.に | on: せい・しょう — 正しい(ただしい);L22
+kanji;en / maru(i);円;yen / cerchio;kun: まる.い | on: えん — 3000円(さんぜんえん);L22
+kanji;taka(i) / kou;高;alto / caro;kun: たか.い・たか.まる | on: こう — 高い(たかい);L22
+kanji;u(ru) / bai;売;vendere;kun: う.る | on: ばい — 売る(うる);L22
+kanji;tsuka(u) / shi;使;usare / spendere;kun: つか.う | on: し — 使いました(つかいました);L22
+kanji;tan / katsu(gu) / nina(u);担;portare / incaricarsi;kun: かつ.ぐ・にな.う | on: たん — 担当(たんとう);L22
+kanji;i;意;mente / attenzione;on: い — 注意(ちゅうい);L22
+kanji;i (a partire da);以;a partire da / da;on: い — 以上(いじょう);L22
+kanji;ta / den;田;risaia;kun: た | on: でん — 田中(たなか);L22
+kanji;naka / chuu;中;dentro / centro;kun: なか | on: ちゅう・じゅう — 田中(たなか)・中文(ちゅうぶん);L22
+kanji;sa;佐;aiutare;on: さ — 佐藤(さとう);L22
+kanji;fuji / tou;藤;glicine;kun: ふじ | on: とう — 佐藤(さとう);L22
+kanji;hashi(ru) / sou;走;correre;kun: はし.る | on: そう — 走ります(はしります);L22
+kanji;ki(meru) / ketsu;決;decidere;kun: き.める・き.まる | on: けつ — 決めて(きめて);L22
+kanji;ona(ji) / dou;同;stesso;kun: おな.じ | on: どう — 同じ(おなじ);L22
+kanji;shiro(i) / haku / byaku;白;bianco;kun: しろ.い・しろ | on: はく・びゃく — 白い(しろい);L22
+kanji;nani / nan / ka;何;cosa / che;kun: なに・なん | on: か — 何を(なにを);L22
+kanji;mae / zen;前;davanti / prima;kun: まえ | on: ぜん — 午前(ごぜん);L22
+kanji;you (giorno della settimana);曜;giorno della settimana;on: よう — 土曜日(どようび);L22
+kanji;saki / sen;先;prima / punta;kun: さき | on: せん — 先週(せんしゅう);L22
+kanji;toshi / nen;年;anno;kun: とし | on: ねん — 今年(ことし);L22
+sostantivo;natsuyasumi;夏休み;vacanze estive;なつやすみ;L22
+sostantivo;maitoshi;毎年;ogni anno;まいとし;L22
+sostantivo;depaato;デパート;grande magazzino;デパート;L22
+sostantivo;kutsu;くつ;scarpe;くつ;L22
+sostantivo;boushi;ぼうし;cappello;ぼうし;L22
+sostantivo;kaban;かばん;borsa;かばん;L22
+sostantivo;en;円;yen;えん;L22
+aggettivo;takai;高い;caro / alto;たかい;L22
+sostantivo;tanjoubi;たんじょうび;compleanno;たんじょうび;L22
+sostantivo;purezento;プレゼント;regalo;プレゼント;L22
+verbo;ageru;あげる;dare (a qualcuno);あげる;L22
+sostantivo;osara;おさら;piatto;おさら;L22
+verbo;kareru;かれる;appassire;かれる;L22
+verbo;yorokobu;よろこぶ;essere contento;よろこぶ;L22
+verbo;kimeru;決める;decidere;きめる;L22
+verbo;kotaeru;答える;rispondere;こたえる;L22
+espressione;mai;〜枚;contatore per cose piatte (ichimai, nimai, sanmai);〜まい;L22
+sostantivo;arubaito;アルバイト;lavoretto part-time;アルバイト;L22
+sostantivo;panya;パン屋;panetteria;パンや;L22
+sostantivo;tantou;担当;responsabile / persona incaricata;たんとう;L22
+sostantivo;chuui;注意;attenzione / avviso;ちゅうい;L22
+espressione;ijou;〜以上;… o più (numero incluso);〜いじょう;L22
+espressione;ika;〜以下;… o meno (numero incluso);〜いか;L22
+aggettivo;daijoubu;大丈夫;va bene / non c'è problema;だいじょうぶ;L22
+sostantivo;senshuu;先週;settimana scorsa;せんしゅう;L22
+aggettivo;onaji;同じ;stesso (senza な: 同じ店);おなじ;L22
+sostantivo;kissaten;きっさてん;bar / caffetteria in stile giapponese;きっさてん;L22
+espressione;soko de;そこで;lì / in quel posto;そこで;L22
+sostantivo;shitsumon;質問;domanda;しつもん;L22
+sostantivo;mondai;問題;problema / esercizio;もんだい;L22
+aggettivo;tadashii;正しい;corretto;ただしい;L22
+espressione;tsugi no;次の;il seguente / prossimo;つぎの;L22
+sostantivo;bunshou;文章;testo scritto;ぶんしょう;L22
+sostantivo;dokkai;読解;comprensione del testo;どっかい;L22
+espressione;ni iku;〜に行く;andare a… (scopo: 買い物に行く);〜にいく;L22
+espressione;koto ni suru;〜ことにする;decidere di… (decisione di chi parla);〜ことにする;L22
+espressione;to ii desu;〜といいです;spero che… / sarebbe bello se…;〜といいです;L22
+numero;sanzen en;3000円;tremila yen;さんぜんえん;L22
+numero;sengohyaku en;1500円;millecinquecento yen;せんごひゃくえん;L22
+numero;yonsen gohyaku en;4500円;quattromilacinquecento yen;よんせんごひゃくえん;L22
+frase;natsuyasumi wa kazoku de yoku umi e ikimasu;夏休みは家族でよく海へ行きます;nelle vacanze estive vado spesso al mare con la famiglia;なつやすみはかぞくでよくうみへいきます;L22
+frase;watashi wa atarashii kutsu ga hoshikatta desu ga takakatta desu kara kaimasen deshita;私は新しいくつがほしかったですが、高かったですから、買いませんでした;volevo delle scarpe nuove ma erano care quindi non le ho comprate;わたしはあたらしいくつがほしかったですが、たかかったですから、かいませんでした;L22
+frase;tanaka san wa sanzen en no boushi to sengohyaku en no kaban wo kaimashita;田中さんは3000円のぼうしと1500円のかばんを買いました;tanaka ha comprato un cappello da 3000 yen e una borsa da 1500;たなかさんはさんぜんえんのぼうしとせんごひゃくえんのかばんをかいました;L22
+frase;sono ato futari de resutoran e itte oishii karee wo tabemashita;そのあと、二人でレストランへ行って、おいしいカレーを食べました;dopo siamo andati in due al ristorante e abbiamo mangiato un ottimo curry;そのあと、ふたりでレストランへいって、おいしいカレーをたべました;L22
+frase;kotoshi wa kirei na osara wo ageru koto ni shimashita;今年はきれいなおさらをあげることにしました;quest'anno ho deciso di regalare dei bei piatti;ことしはきれいなおさらをあげることにしました;L22
+frase;haha ga yorokobu to ii desu;母がよろこぶといいです;spero che mia madre sia contenta;ははがよろこぶといいです;L22
+frase;gakusei mo daijoubu desu demo isshuukan ni mikka ijou hataraite kudasai;学生も大丈夫です。でも、1週間に3日以上働いてください;vanno bene anche gli studenti ma lavorate almeno 3 giorni a settimana;がくせいもだいじょうぶです。でも、いっしゅうかんにみっかいじょうはたらいてください;L22
+frase;senshuu no nichiyoubi wa totemo samukatta desu kara kouen e ikimasen deshita;先週の日曜日はとても寒かったですから、公園へ行きませんでした;domenica scorsa faceva molto freddo quindi non sono andato al parco;せんしゅうのにちようびはとてもさむかったですから、こうえんへいきませんでした;L22
+frase;soko de ichijikan gurai hashirimasu;そこで1時間ぐらい走ります;lì corro per circa un'ora;そこでいちじかんぐらいはしります;L22
+frase;itsumo onaji kissaten de koohii wo nomimasu;いつも同じきっさてんでコーヒーを飲みます;bevo sempre il caffè nello stesso bar;いつもおなじきっさてんでコーヒーをのみます;L22
+frase;tsugi no bunshou wo yonde shitsumon ni kotaete kudasai;次の文章を読んで、質問に答えてください;leggi il testo seguente e rispondi alla domanda;つぎのぶんしょうをよんで、しつもんにこたえてください;L22
+frase;tadashii mono wa dore desu ka;正しいものはどれですか;qual è quella corretta?;ただしいものはどれですか;L22
+kanji;suko(yaka) / ken;健;sano / robusto;kun: すこ.やか | on: けん — 健康(けんこう);L23
+kanji;kou;康;salute / tranquillità;on: こう — 健康(けんこう);L23
+kanji;yamai / byou;病;malattia;kun: や.む・やまい | on: びょう・へい — 病気(びょうき)・病院(びょういん);L23
+kanji;in;院;istituto / ospedale;on: いん — 病院(びょういん);L23
+kanji;shou (sintomo);症;sintomo;on: しょう — 症状(しょうじょう);L23
+kanji;jou;状;stato / condizione;on: じょう — 症状(しょうじょう)・状態(じょうたい);L23
+kanji;tai;態;stato / atteggiamento;on: たい — 状態(じょうたい);L23
+kanji;mato / teki;的;-ico / bersaglio;kun: まと | on: てき — 健康的(けんこうてき);L23
+kanji;karada / tai;体;corpo;kun: からだ | on: たい・てい — 体(からだ)・体温(たいおん);L23
+kanji;shira(beru) / chou;調;indagare / tono;kun: しら.べる・ととの.える | on: ちょう — 体調(たいちょう);L23
+kanji;kusuri / yaku;薬;medicina;kun: くすり | on: やく — 薬(くすり)・薬局(やっきょく);L23
+kanji;kyoku;局;ufficio / sezione;on: きょく — 薬局(やっきょく);L23
+kanji;i (medicina);医;medicina / medico;on: い — 医者(いしゃ);L23
+kanji;mono / sha;者;persona;kun: もの | on: しゃ — 医者(いしゃ);L23
+kanji;kan (guardare);看;guardare / curare;kun: み.る | on: かん — 看護師(かんごし);L23
+kanji;go (proteggere);護;proteggere;on: ご — 看護師(かんごし);L23
+kanji;shi;師;maestro / esperto;on: し — 看護師(かんごし);L23
+kanji;mi(ru) / shin;診;visitare (medico);kun: み.る | on: しん — 診察(しんさつ);L23
+kanji;satsu;察;esaminare / intuire;on: さつ — 診察(しんさつ);L23
+kanji;hara / fuku;腹;pancia;kun: はら | on: ふく — お腹(おなか)・腹痛(ふくつう);L23
+kanji;se / hai;背;schiena;kun: せ・せい | on: はい — 背中(せなか);L23
+kanji;nodo / kou;喉;gola;kun: のど | on: こう — 喉(のど);L23
+kanji;ha / shi;歯;dente;kun: は | on: し — 歯(は);L23
+kanji;netsu;熱;febbre / calore;kun: あつ.い | on: ねつ — 熱(ねつ);L23
+kanji;seki;咳;tosse;kun: せき | on: がい — 咳(せき);L23
+kanji;ita(i) / tsuu;痛;dolore;kun: いた.い・いた.む | on: つう — 痛い(いたい)・頭痛(ずつう);L23
+kanji;kaze / fuu;風;vento / aria;kun: かぜ | on: ふう・ふ — 風邪(かぜ);L23
+kanji;ja;邪;disturbo / male;on: じゃ — 風邪(かぜ);L23
+kanji;kuru(shii) / ku;苦;difficile / penoso;kun: くる.しい・にが.い | on: く — 苦しい(くるしい);L23
+kanji;tsuka(reru) / hi;疲;stancarsi;kun: つか.れる | on: ひ — 疲れる(つかれる);L23
+kanji;nemu(i) / min;眠;sonno;kun: ねむ.い・ねむ.る | on: みん — 眠い(ねむい)・睡眠(すいみん);L23
+kanji;moto / gen;元;origine / energia;kun: もと | on: げん・がん — 元気(げんき);L23
+kanji;gu;具;utensile / strumento;on: ぐ — 具合(ぐあい);L23
+kanji;hako(bu) / un;運;trasportare / fortuna;kun: はこ.ぶ | on: うん — 運動(うんどう);L23
+kanji;ugo(ku) / dou;動;muoversi;kun: うご.く | on: どう — 運動(うんどう);L23
+kanji;saka(eru) / ei;栄;prosperare;kun: さか.える・は.え | on: えい — 栄養(えいよう);L23
+kanji;yashina(u) / you;養;nutrire / allevare;kun: やしな.う | on: よう — 栄養(えいよう);L23
+kanji;sui;睡;dormire;on: すい — 睡眠(すいみん);L23
+kanji;haka(ru) / soku;測;misurare;kun: はか.る | on: そく — 測る(はかる);L23
+kanji;nao(ru) / ji;治;guarire / curare;kun: なお.る・おさ.める | on: じ・ち — 治る(なおる);L23
+kanji;de(ru) / shutsu;出;uscire;kun: で.る・だ.す | on: しゅつ・すい — 出る(でる);L23
+kanji;fuse(gu) / bou;防;prevenire / difendere;kun: ふせ.ぐ | on: ぼう — 防ぐ(ふせぐ);L23
+kanji;na(i) / mu;無;non esserci / senza;kun: な.い | on: む・ぶ — 無理(むり);L23
+kanji;na(reru) / kan;慣;abituarsi;kun: な.れる・な.らす | on: かん — 習慣(しゅうかん);L23
+kanji;koro(bu) / ten;転;rotolare / girare;kun: ころ.ぶ・ころ.がる | on: てん — 自転車(じてんしゃ);L23
+kanji;no(ru) / jou;乗;salire / andare su;kun: の.る・の.せる | on: じょう — 乗る(のる);L23
+kanji;tsuzu(ku) / zoku;続;continuare;kun: つづ.く・つづ.ける | on: ぞく — 続ける(つづける);L23
+kanji;shou (futuro);将;futuro / comandante;on: しょう — 将来(しょうらい);L23
+kanji;ki(ru) / setsu;切;tagliare / importante;kun: き.る・き.れる | on: せつ・さい — 大切(たいせつ);L23
+kanji;hyou;標;segno / meta;on: ひょう — 目標(もくひょう);L23
+kanji;to(ku) / setsu;説;spiegare;kun: と.く | on: せつ・ぜい — 説明(せつめい);L23
+kanji;kanara(zu) / hitsu;必;necessariamente;kun: かなら.ず | on: ひつ — 必要(ひつよう);L23
+kanji;i(ru) / you;要;servire / necessario;kun: い.る・かなめ | on: よう — 必要(ひつよう);L23
+kanji;tan;単;semplice;on: たん — 単語(たんご);L23
+kanji;omote / hyou;表;superficie / esprimere;kun: おもて・あらわ.す | on: ひょう — 表現(ひょうげん);L23
+kanji;araware(ru) / gen;現;apparire / presente;kun: あらわ.れる | on: げん — 表現(ひょうげん);L23
+kanji;ne(ru) / ren;練;allenarsi / esercitarsi;kun: ね.る | on: れん — 練習(れんしゅう);L23
+kanji;mai(ru) / san;参;andare (umile) / consultare;kun: まい.る | on: さん — 参考(さんこう);L23
+kanji;kanga(eru) / kou;考;pensare / riflettere;kun: かんが.える | on: こう — 参考(さんこう);L23
+kanji;yoshi / yu;由;motivo / ragione;kun: よし | on: ゆ・ゆう — 自由(じゆう);L23
+kanji;fuku;復;ritornare / ripetere;on: ふく — 復習(ふくしゅう);L23
+kanji;omo(u) / shi;思;pensare;kun: おも.う | on: し — 思う(おもう);L23
+kanji;haya(i) / sou;早;presto;kun: はや.い | on: そう・さっ — 早く(はやく);L23
+kanji;koe / sei;声;voce;kun: こえ・こわ | on: せい・しょう — 声(こえ);L23
+kanji;shizu(ka) / sei;静;silenzioso / calmo;kun: しず.か・しず.まる | on: せい・じょう — 静か(しずか);L23
+kanji;mawa(ru) / kai;回;volta / girare;kun: まわ.る・まわ.す | on: かい・え — 三回(さんかい);L23
+kanji;shita / ka;下;sotto / giù;kun: した・さ.げる・くだ.る | on: か・げ — 以下(いか);L23
+kanji;yoru / ya;夜;notte / sera;kun: よる・よ | on: や — 夜(よる);L23
+kanji;ka(eru) / hen;変;cambiare / strano;kun: か.わる・か.える | on: へん — 変える(かえる);L23
+kanji;dare;誰;chi;kun: だれ | on: すい — 誰(だれ);L23
+kanji;tasu(keru) / jo;助;aiutare / salvare;kun: たす.ける・たす.かる | on: じょ — 助けて(たすけて);L23
+kanji;naga(i) / chou;長;lungo / capo;kun: なが.い | on: ちょう — 長く(ながく);L23
+kanji;kura(beru) / hi;比;confrontare;kun: くら.べる | on: ひ — 比較(ひかく);L23
+kanji;kaku;較;confrontare;on: かく・こう — 比較(ひかく);L23
+kanji;chiga(u) / i;違;essere diverso / sbagliare;kun: ちが.う・ちが.える | on: い — 違う(ちがう);L23
+kanji;ni(ru) / ji;似;assomigliare;kun: に.る | on: じ — 似ています(にています);L23
+kanji;oo(i) / ta;多;molti;kun: おお.い | on: た — 多い(おおい);L23
+kanji;katsu;活;vivace / vita;on: かつ — 生活(せいかつ);L23
+sostantivo;kenkou;健康;salute;けんこう;L23
+sostantivo;byouki;病気;malattia;びょうき;L23
+sostantivo;isha;医者;medico;いしゃ;L23
+sostantivo;kangoshi;看護師;infermiere / infermiera;かんごし;L23
+sostantivo;shinsatsu;診察;visita medica;しんさつ;L23
+sostantivo;karada;体;corpo;からだ;L23
+sostantivo;atama;頭;testa / testa (capo);あたま;L23
+sostantivo;onaka;お腹;pancia;おなか;L23
+sostantivo;senaka;背中;schiena;せなか;L23
+sostantivo;nodo;喉;gola;のど;L23
+sostantivo;ha;歯;dente;は;L23
+sostantivo;me;目;occhio;め;L23
+sostantivo;mimi;耳;orecchio;みみ;L23
+sostantivo;te;手;mano;て;L23
+sostantivo;ashi;足;piede / gamba;あし;L23
+sostantivo;netsu;熱;febbre;ねつ;L23
+sostantivo;seki;咳;tosse;せき;L23
+sostantivo;fukutsuu;腹痛;mal di pancia;ふくつう;L23
+sostantivo;kaze (raffreddore);風邪;raffreddore;かぜ;L23
+sostantivo;infuruenza;インフルエンザ;influenza;インフルエンザ;L23
+sostantivo;arerugii;アレルギー;allergia;アレルギー;L23
+sostantivo;guai;具合;condizione fisica;ぐあい;L23
+sostantivo;taichou;体調;stato di salute;たいちょう;L23
+sostantivo;eiyou;栄養;nutrizione;えいよう;L23
+sostantivo;suimin;睡眠;sonno;すいみん;L23
+sostantivo;taion;体温;temperatura corporea;たいおん;L23
+sostantivo;shoujou;症状;sintomo;しょうじょう;L23
+sostantivo;jitensha;自転車;bicicletta;じてんしゃ;L23
+sostantivo;shourai;将来;futuro;しょうらい;L23
+sostantivo;seikatsu;生活;vita / stile di vita;せいかつ;L23
+sostantivo;shuukan (abitudine);習慣;abitudine;しゅうかん;L23
+sostantivo;ninki;人気;popolarità;にんき;L23
+sostantivo;supootsu;スポーツ;sport;スポーツ;L23
+sostantivo;mokuhyou;目標;obiettivo;もくひょう;L23
+sostantivo;hyougen;表現;espressione;ひょうげん;L23
+sostantivo;tango;単語;parola / vocabolo;たんご;L23
+sostantivo;sankou;参考;riferimento / spunto;さんこう;L23
+sostantivo;fukushuu;復習;ripasso;ふくしゅう;L23
+sostantivo;sutoresu;ストレス;stress;ストレス;L23
+sostantivo;shokuseikatsu;食生活;abitudini alimentari;しょくせいかつ;L23
+aggettivo;kenkouteki;健康的;salutare;けんこうてき;L23
+aggettivo;muri;無理;impossibile / eccessivo;むり;L23
+verbo;yasumu;休む;riposarsi / essere assente;やすむ;L23
+verbo;tsukareru;疲れる;stancarsi;つかれる;L23
+verbo;hakaru;測る;misurare;はかる;L23
+verbo;naoru;治る;guarire;なおる;L23
+verbo;fusegu;防ぐ;prevenire;ふせぐ;L23
+verbo;tsuzukeru;続ける;continuare;つづける;L23
+verbo;kaeru (cambiare);変える;cambiare (qualcosa);かえる;L23
+verbo;tasukeru;助ける;aiutare / salvare;たすける;L23
+verbo;chigau;違う;essere diverso / sbagliato;ちがう;L23
+verbo;niru;似る;assomigliare;にる;L23
+verbo;hikaku suru;比較する;confrontare;ひかくする;L23
+verbo;setsumei suru;説明する;spiegare;せつめいする;L23
+espressione;itaku naru;痛くなる;cominciare a far male;いたくなる;L23
+espressione;kusuri wo nomu;薬を飲む;prendere una medicina;くすりをのむ;L23
+espressione;netsu ga aru;熱がある;avere la febbre;ねつがある;L23
+espressione;seki ga deru;咳が出る;avere la tosse;せきがでる;L23
+espressione;byouin ni iku;病院に行く;andare in ospedale;びょういんにいく;L23
+espressione;isha ni mite morau;医者に診てもらう;farsi visitare dal medico;いしゃにみてもらう;L23
+espressione;muri wo suru;無理をする;sforzarsi troppo;むりをする;L23
+espressione;ki wo tsukeru;気をつける;stare attento / badare a;きをつける;L23
+espressione;ta hou ga ii;〜たほうがいい;è meglio… (verbo al passato plain);〜たほうがいい;L23
+espressione;nai hou ga ii;〜ないほうがいい;è meglio non… (negativo plain);〜ないほうがいい;L23
+espressione;nakereba narimasen;〜なければなりません;devo / bisogna;〜なければなりません;L23
+espressione;nakereba ikemasen;〜なければいけません;devo / bisogna (più colloquiale);〜なければいけません;L23
+espressione;nakute wa ikemasen;〜なくてはいけません;devo / bisogna (colloquiale);〜なくてはいけません;L23
+espressione;te wa ikemasen;〜てはいけません;non si deve / è vietato;〜てはいけません;L23
+espressione;n desu;〜んです;è che… / il fatto è che… (spiega una situazione);〜んです;L23
+espressione;tame ni;〜ために;per / allo scopo di;〜ために;L23
+espressione;you ni shite imasu;〜ようにしています;cerco di… / faccio in modo di…;〜ようにしています;L23
+espressione;yori no hou ga;〜より〜のほうが;… più di …;〜より〜のほうが;L23
+espressione;to wa nite imasu;〜と〜は似ています;A e B sono simili;〜と〜はにています;L23
+espressione;to wa chigaimasu;〜と〜は違います;A e B sono diversi;〜と〜はちがいます;L23
+frase;doushimashita ka;どうしましたか;che cosa è successo? / cosa c'è? (dal medico);どうしましたか;L23
+frase;doushita n desu ka;どうしたんですか;che cosa è successo?;どうしたんですか;L23
+frase;kinou kara atama ga itai n desu;昨日から頭が痛いんです;ho mal di testa da ieri;きのうからあたまがいたいんです;L23
+frase;netsu ga arimasu ka;熱がありますか;ha la febbre?;ねつがありますか;L23
+frase;seki mo demasu ka;咳も出ますか;ha anche la tosse?;せきもでますか;L23
+frase;karada ga totemo tsukarete imasu;体がとても疲れています;sono molto stanco/a;からだがとてもつかれています;L23
+frase;kyou wa yukkuri yasunda hou ga ii desu yo;今日はゆっくり休んだほうがいいですよ;oggi è meglio che si riposi con calma;きょうはゆっくりやすんだほうがいいですよ;L23
+frase;kusuri wo nomanakereba narimasen ka;薬を飲まなければなりませんか;devo prendere delle medicine?;くすりをのまなければなりませんか;L23
+frase;kono kusuri wo ichinichi sankai nonde kudasai;この薬を一日三回飲んでください;prenda questa medicina tre volte al giorno;このくすりをいちにちさんかいのんでください;L23
+frase;muri wo shinaide hayaku nete kudasai ne;無理をしないで、早く寝てくださいね;non si sforzi e vada a dormire presto;むりをしないで、はやくねてくださいね;L23
+frase;hai sou shimasu;はい、そうします;sì, farò così;はい、そうします;L23
+frase;byouin de ookina koe de hanashite wa ikemasen;病院で大きな声で話してはいけません;in ospedale non si deve parlare ad alta voce;びょういんでおおきなこえではなしてはいけません;L23
+frase;netsu ga aru toki wa undou shinai hou ga ii desu;熱があるときは、運動しないほうがいいです;quando hai la febbre è meglio non fare attività fisica;ねつがあるときは、うんどうしないほうがいいです;L23
+frase;kenkou ni naru tame ni mainichi undou shimasu;健康になるために、毎日運動します;per diventare più sano faccio attività fisica ogni giorno;けんこうになるために、まいにちうんどうします;L23
+frase;kenkouteki na shokuji wo shite imasu;健康的な食事をしています;mi alimento in modo sano;けんこうてきなしょくじをしています;L23
+frase;jimu ni itte imasu;ジムに行っています;vado in palestra (abitudine);ジムにいっています;L23
+frase;shuu ni sankai jimu ni itte imasu;週に3回、ジムに行っています;vado in palestra 3 volte a settimana;しゅうにさんかい、ジムにいっています;L23
+frase;mainichi rokuji shichijikan nemasu;毎日6、7時間寝ます;dormo 6-7 ore ogni giorno;まいにちろくじ、しちじかんねます;L23
+frase;yukkuri yasunda hou ga ii to iimashita;ゆっくり休んだほうがいいと言いました;ha detto che è meglio riposarsi con calma;ゆっくりやすんだほうがいいといいました;L23
+kanji;ma(jiru) / kou;交;incrociare / scambiare;kun: まじ.わる・か.う | on: こう — 交通(こうつう);L24
+kanji;too(ru) / tsuu;通;passare / attraversare;kun: とお.る・かよ.う | on: つう・つ — 交通(こうつう);L24
+kanji;tetsu;鉄;ferro;on: てつ — 地下鉄(ちかてつ);L24
+kanji;sen;線;linea;on: せん — 新幹線(しんかんせん);L24
+kanji;miki / kan;幹;tronco / fusto;kun: みき | on: かん — 新幹線(しんかんせん);L24
+kanji;to(bu) / hi;飛;volare;kun: と.ぶ・と.ばす | on: ひ — 飛行機(ひこうき);L24
+kanji;hata / ki;機;macchina / occasione;kun: はた | on: き — 飛行機(ひこうき);L24
+kanji;fune / sen;船;nave;kun: ふね・ふな | on: せん — 船(ふね);L24
+kanji;minato / kou;港;porto;kun: みなと | on: こう — 空港(くうこう);L24
+kanji;fu;符;biglietto / segno;on: ふ — 切符(きっぷ);L24
+kanji;kata / hen;片;uno dei due / frammento;kun: かた | on: へん — 片道(かたみち);L24
+kanji;ou;往;andare;on: おう — 往復(おうふく);L24
+kanji;kiza(mu) / koku;刻;incidere / momento;kun: きざ.む | on: こく — 時刻表(じこくひょう);L24
+kanji;ba / jou;場;luogo / posto;kun: ば | on: じょう — 乗り場(のりば);L24
+kanji;ka(eru) / kan;換;scambiare / cambiare;kun: か.える・か.わる | on: かん — 乗り換える(のりかえる);L24
+kanji;michi / ro;路;strada / percorso;kun: みち | on: ろ・る — 路面電車(ろめんでんしゃ);L24
+kanji;omote / men;面;faccia / superficie;kun: おも・おもて・つら | on: めん — 路面電車(ろめんでんしゃ);L24
+kanji;tou;塔;torre;on: とう — 塔(とう);L24
+kanji;kou / ku;工;lavoro / costruzione;on: こう・く — 工事(こうじ);L24
+kanji;michi / dou;道;strada / via;kun: みち | on: どう・とう — 道(みち)・道案内(みちあんない);L24
+kanji;an;案;proposta / guida;on: あん — 道案内(みちあんない);L24
+kanji;dan;段;gradino / mezzo;on: だん — 交通手段(こうつうしゅだん);L24
+kanji;ta(tsu) / hatsu;発;partire / emettere;kun: た.つ・あば.く | on: はつ・ほつ — 出発(しゅっぱつ);L24
+kanji;tou (arrivare);到;arrivare / raggiungere;on: とう — 到着(とうちゃく);L24
+kanji;tsu(ku) / chaku;着;arrivare / indossare;kun: き.る・つ.く | on: ちゃく・じゃく — 着く(つく)・到着(とうちゃく);L24
+kanji;oku(reru) / chi;遅;tardi / in ritardo;kun: おそ.い・おく.れる | on: ち — 遅れる(おくれる);L24
+kanji;iso(gu) / kyuu;急;affrettarsi / urgente;kun: いそ.ぐ | on: きゅう — 急ぐ(いそぐ);L24
+kanji;ma(garu) / kyoku;曲;curvare / brano;kun: ま.がる | on: きょく — 曲がる(まがる);L24
+kanji;wata(ru) / to;渡;attraversare;kun: わた.る・わた.す | on: と — 渡る(わたる);L24
+kanji;migi / u;右;destra;kun: みぎ | on: う・ゆう — 右(みぎ);L24
+kanji;hidari / sa;左;sinistra;kun: ひだり | on: さ・しゃ — 左(ひだり);L24
+kanji;too(i) / en;遠;lontano;kun: とお.い | on: えん・おん — 遠い(とおい);L24
+kanji;haya(i) / soku;速;veloce;kun: はや.い・はや.める | on: そく — 速い(はやい);L24
+kanji;utsu(ru) / i;移;spostarsi;kun: うつ.る・うつ.す | on: い — 移動(いどう);L24
+kanji;otozu(reru) / hou;訪;visitare;kun: おとず.れる・たず.ねる | on: ほう — 訪れる(おとずれる);L24
+kanji;mayo(u) / mei;迷;perdersi / esitare;kun: まよ.う | on: めい — 迷う(まよう);L24
+kanji;ben / tayo(ri);便;comodo / posta;kun: たよ.り | on: べん・びん — 便利(べんり);L24
+kanji;ri (vantaggio);利;vantaggio / utile;kun: き.く | on: り — 便利(べんり);L24
+kanji;fu (non);不;non / negazione;on: ふ・ぶ — 不便(ふべん);L24
+kanji;kan (osservare);観;osservare / aspetto;on: かん — 観光(かんこう);L24
+kanji;hikari / kou;光;luce;kun: ひかり・ひか.る | on: こう — 観光(かんこう);L24
+kanji;chi / ji;地;terra / luogo;on: ち・じ — 観光地(かんこうち)・地図(ちず);L24
+kanji;zu / haka(ru);図;figura / mappa;kun: はか.る | on: ず・と — 地図(ちず);L24
+kanji;kei;景;panorama / scenario;on: けい — 景色(けしき);L24
+kanji;iro / shoku;色;colore;kun: いろ | on: しょく・しき — 景色(けしき);L24
+kanji;su(mu) / juu;住;abitare;kun: す.む | on: じゅう — 住所(じゅうしょ);L24
+kanji;tokoro / sho;所;luogo;kun: ところ | on: しょ — 住所(じゅうしょ);L24
+kanji;yakata / kan;館;edificio / locanda;kun: やかた | on: かん — 旅館(りょかん);L24
+kanji;mizuumi / ko;湖;lago;kun: みずうみ | on: こ — 湖(みずうみ);L24
+kanji;ku;区;distretto / zona;on: く — 地区(ちく);L24
+kanji;reki;歴;passare / storia;on: れき — 歴史的(れきしてき);L24
+kanji;shi (storia);史;storia;on: し — 歴史的(れきしてき);L24
+kanji;soto / gai;外;fuori / estero;kun: そと・ほか | on: がい・げ — 海外(かいがい);L24
+kanji;higashi / tou;東;est;kun: ひがし | on: とう — 東京(とうきょう);L24
+kanji;saka / han;阪;pendio;kun: さか | on: はん — 大阪(おおさか);L24
+kanji;izumi / sen;泉;sorgente;kun: いずみ | on: せん — 温泉(おんせん);L24
+kanji;sakura / ou;桜;ciliegio;kun: さくら | on: おう — 桜(さくら);L24
+kanji;yo / sei;世;mondo / epoca;kun: よ | on: せい・せ — 世界(せかい);L24
+kanji;kai;界;mondo / confine;on: かい — 世界(せかい);L24
+kanji;ni / ka;荷;carico / bagaglio;kun: に | on: か — 荷物(にもつ);L24
+kanji;zai / sai;財;ricchezza / patrimonio;on: ざい・さい — 財布(さいふ);L24
+kanji;nuno / fu;布;stoffa;kun: ぬの | on: ふ — 財布(さいふ);L24
+kanji;utsu(su) / sha;写;copiare / fotografare;kun: うつ.す・うつ.る | on: しゃ — 写真(しゃしん);L24
+kanji;ma / shin;真;vero / autentico;kun: ま | on: しん — 写真(しゃしん);L24
+kanji;u(mu) / san;産;produrre / nascere;kun: う.む・う.まれる | on: さん — お土産(おみやげ);L24
+kanji;o(ku) / chi;置;posare / mettere;kun: お.く | on: ち — 置く(おく);L24
+kanji;jun;準;standard / preparare;on: じゅん — 準備(じゅんび);L24
+kanji;sona(eru) / bi;備;predisporre / provvedere;kun: そな.える・そな.わる | on: び — 準備(じゅんび);L24
+kanji;tashi(ka) / kaku;確;sicuro / certo;kun: たし.か・たし.かめる | on: かく — 確認(かくにん);L24
+kanji;mito(meru) / nin;認;riconoscere / approvare;kun: みと.める | on: にん — 確認(かくにん);L24
+kanji;yo;予;in anticipo / previamente;on: よ — 予約(よやく);L24
+kanji;yaku;約;promessa / circa;on: やく — 予約(よやく);L24
+kanji;tagui / rui;類;genere / tipo;kun: たぐ.い | on: るい — 書類(しょるい);L24
+kanji;you (oceano);洋;oceano / stile occidentale;on: よう — 洋服(ようふく);L24
+kanji;fuku (abito);服;abito / vestito;on: ふく — 洋服(ようふく);L24
+kanji;kata / hou;方;modo di / direzione;kun: かた | on: ほう — 聞き方(ききかた)・両方(りょうほう);L24
+kanji;oshi(eru) / kyou;教;insegnare;kun: おし.える・おそ.わる | on: きょう — 教え方(おしえかた);L24
+kanji;he(ru) / kei;経;attraversare (tempo);kun: へ.る | on: けい・きょう — 経験(けいけん);L24
+kanji;ken;験;prova / verifica;on: けん — 経験(けいけん);L24
+kanji;ki (desiderio);希;desiderio / raro;on: き — 希望(きぼう);L24
+kanji;nozo(mu) / bou;望;sperare / desiderare;kun: のぞ.む | on: ぼう・もう — 希望(きぼう);L24
+kanji;tabi / do;度;volta / grado;kun: たび | on: ど・と・たく — 一度(いちど);L24
+kanji;haji(meru) / sho;初;primo / inizio;kun: はじ.め・はじ.めて・はつ | on: しょ — 初めて(はじめて);L24
+kanji;omo(u) / sou;想;pensiero / immaginare;kun: おも.う | on: そう・そ — 理想(りそう);L24
+kanji;ba(keru) / ka;化;trasformare / cultura;kun: ば.ける・ば.かす | on: か・け — 文化(ぶんか);L24
+kanji;oko(ru) / kyou;興;interesse / prosperare;kun: おこ.る・おこ.す | on: こう・きょう — 興味(きょうみ);L24
+kanji;to(ru) / satsu;撮;riprendere (foto);kun: と.る | on: さつ — 撮る(とる);L24
+kanji;hai(ru) / nyuu;入;entrare;kun: い.る・い.れる・はい.る | on: にゅう・じゅ — 入る(はいる);L24
+kanji;ta(tsu) / ritsu;立;stare in piedi / costruire;kun: た.つ・た.てる | on: りつ・りゅう — 立てる(たてる);L24
+kanji;era(bu) / sen;選;scegliere;kun: えら.ぶ | on: せん — 選ぶ(えらぶ);L24
+kanji;mi / jitsu;実;realtà / frutto;kun: み・みの.る | on: じつ — 実は(じつは);L24
+kanji;ryou (entrambi);両;entrambi;on: りょう — 両方(りょうほう);L24
+kanji;mugi / baku;麦;grano / orzo;kun: むぎ | on: ばく — 小麦(こむぎ);L24
+kanji;kome / bei;米;riso;kun: こめ | on: べい・まい — 米粉(こめこ);L24
+kanji;kona / fun;粉;polvere / farina;kun: こな・こ | on: ふん — 米粉(こめこ);L24
+kanji;tou (ceramica);陶;ceramica;on: とう — 陶器(とうき);L24
+kanji;utsuwa / ki;器;recipiente / strumento;kun: うつわ | on: き — 陶器(とうき);L24
+sostantivo;ryokousha;旅行者;viaggiatore;りょこうしゃ;L24
+sostantivo;kankouchi;観光地;luogo turistico;かんこうち;L24
+sostantivo;ryokou gaisha;旅行会社;agenzia di viaggi;りょこうがいしゃ;L24
+sostantivo;ryokou no keikaku;旅行の計画;programma di viaggio;りょこうのけいかく;L24
+sostantivo;keikaku;計画;piano / programma;けいかく;L24
+sostantivo;yoyaku;予約;prenotazione;よやく;L24
+sostantivo;katamichi;片道;solo andata;かたみち;L24
+sostantivo;oufuku;往復;andata e ritorno;おうふく;L24
+sostantivo;kuukou;空港;aeroporto;くうこう;L24
+sostantivo;densha;電車;treno;でんしゃ;L24
+sostantivo;shinkansen;新幹線;treno ad alta velocità giapponese;しんかんせん;L24
+sostantivo;basu;バス;autobus;バス;L24
+sostantivo;takushii;タクシー;taxi;タクシー;L24
+sostantivo;hikouki;飛行機;aereo;ひこうき;L24
+sostantivo;kuruma;車;automobile;くるま;L24
+sostantivo;fune;船;nave;ふね;L24
+sostantivo;norimono;乗り物;mezzo di trasporto;のりもの;L24
+sostantivo;noriba;乗り場;fermata / punto di imbarco;のりば;L24
+sostantivo;jikokuhyou;時刻表;orario;じこくひょう;L24
+sostantivo;untenshu;運転手;autista;うんてんしゅ;L24
+sostantivo;koutsuu;交通;traffico / trasporti;こうつう;L24
+sostantivo;koutsuu shudan;交通手段;mezzo di trasporto;こうつうしゅだん;L24
+sostantivo;michi annai;道案内;indicazioni stradali;みちあんない;L24
+sostantivo;keiken;経験;esperienza;けいけん;L24
+sostantivo;kibou;希望;desiderio / speranza;きぼう;L24
+sostantivo;ichido;一度;una volta;いちど;L24
+sostantivo;risou;理想;ideale;りそう;L24
+sostantivo;bunka;文化;cultura;ぶんか;L24
+sostantivo;sekai;世界;mondo;せかい;L24
+sostantivo;onsen;温泉;terme;おんせん;L24
+sostantivo;sakura;桜;ciliegio in fiore;さくら;L24
+sostantivo;ido;移動;spostamento;いどう;L24
+aggettivo;massugu;まっすぐ;dritto;まっすぐ;L24
+sostantivo;migi;右;destra;みぎ;L24
+sostantivo;hidari;左;sinistra;ひだり;L24
+aggettivo;chikai;近い;vicino;ちかい;L24
+aggettivo;hayai;速い;veloce;はやい;L24
+sostantivo;keshiki;景色;paesaggio;けしき;L24
+sostantivo;chizu;地図;mappa;ちず;L24
+sostantivo;juusho;住所;indirizzo;じゅうしょ;L24
+sostantivo;ryokan;旅館;locanda tradizionale giapponese;りょかん;L24
+sostantivo;nimotsu;荷物;bagaglio;にもつ;L24
+sostantivo;pasupooto;パスポート;passaporto;パスポート;L24
+sostantivo;saifu;財布;portafoglio;さいふ;L24
+sostantivo;shashin;写真;fotografia;しゃしん;L24
+sostantivo;omiyage;お土産;souvenir;おみやげ;L24
+sostantivo;hitoritabi;一人旅;viaggio in solitaria;ひとりたび;L24
+espressione;ryokou wo tanoshimu;旅行を楽しむ;godersi un viaggio;りょこうをたのしむ;L24
+sostantivo;berugii;ベルギー;Belgio;ベルギー;L24
+sostantivo;warushawa;ワルシャワ;Varsavia;ワルシャワ;L24
+sostantivo;shorui;書類;documenti;しょるい;L24
+sostantivo;youfuku;洋服;abbigliamento (occidentale);ようふく;L24
+sostantivo;mizuumi;湖;lago;みずうみ;L24
+sostantivo;chiku;地区;zona / distretto;ちく;L24
+espressione;jitsu wa;実は;in realtà / a dire il vero;じつは;L24
+espressione;ryouhou;両方;entrambi;りょうほう;L24
+sostantivo;romen densha;路面電車;tram;ろめんでんしゃ;L24
+sostantivo;tou;塔;torre;とう;L24
+sostantivo;kouji;工事;lavori in corso;こうじ;L24
+sostantivo;komugi arerugii;小麦アレルギー;allergia al grano;こむぎアレルギー;L24
+sostantivo;komeko pasuta;米粉パスタ;pasta di farina di riso;こめこパスタ;L24
+sostantivo;touki;陶器;ceramica;とうき;L24
+verbo;norikaeru;乗り換える;cambiare mezzo;のりかえる;L24
+verbo;oriru;降りる;scendere;おりる;L24
+verbo;touchaku suru;到着する;arrivare;とうちゃくする;L24
+verbo;okureru;遅れる;essere in ritardo;おくれる;L24
+verbo;isogu;急ぐ;affrettarsi;いそぐ;L24
+verbo;wataru;渡る;attraversare;わたる;L24
+verbo;tanoshimu;楽しむ;divertirsi / godersi;たのしむ;L24
+verbo;otozureru;訪れる;visitare (un luogo);おとずれる;L24
+verbo;mayou;迷う;perdersi / esitare;まよう;L24
+verbo;tateru;立てる;stabilire / costruire;たてる;L24
+verbo;erabu;選ぶ;scegliere;えらぶ;L24
+verbo;kakunin suru;確認する;verificare;かくにんする;L24
+verbo;yoyaku suru;予約する;prenotare;よやくする;L24
+verbo;kankou suru;観光する;fare il turista;かんこうする;L24
+verbo;idou suru;移動する;spostarsi;いどうする;L24
+verbo;taiken suru;体験する;provare / vivere (un'esperienza);たいけんする;L24
+espressione;tsumori desu;〜つもりです;ho intenzione di…;〜つもりです;L24
+espressione;te kara;〜てから;dopo aver…;〜てから;L24
+espressione;nagara;〜ながら;mentre… (due azioni insieme);〜ながら;L24
+espressione;mae ni;〜前に;prima di…;〜まえに;L24
+espressione;ta koto ga arimasu;〜たことがあります;ho già… / esperienza;〜たことがあります;L24
+espressione;tai desu vs tsumori desu;〜たいです / 〜つもりです;voglio… / ho intenzione di…;〜たいです / 〜つもりです;L24
+espressione;mada arimasen;まだありません;non ancora;まだありません;L24
+espressione;hajimete desu;初めてです;è la prima volta;はじめてです;L24
+espressione;tanoshimi desu;楽しみです;non vedo l'ora;たのしみです;L24
+frase;rainen nihon e iku tsumori desu;来年、日本へ行くつもりです;l'anno prossimo ho intenzione di andare in Giappone;らいねん、にほんへいくつもりです;L24
+frase;nihon e iku mae ni hoteru wo yoyaku shimasu;日本へ行く前に、ホテルを予約します;prima di andare in Giappone prenoto l'hotel;にほんへいくまえに、ホテルをよやくします;L24
+frase;nihon ni tsuite kara kyouto e ikimasu;日本に着いてから、京都へ行きます;dopo essere arrivato in Giappone vado a Kyoto;にほんについてから、きょうとへいきます;L24
+frase;densha ni norinagara ongaku wo kikimasu;電車に乗りながら、音楽を聞きます;ascolto musica mentre sono in treno;でんしゃにのりながら、おんがくをききます;L24
+frase;nihon e itta koto ga arimasu ka;日本へ行ったことがありますか;sei mai stato in Giappone?;にほんへいったことがありますか;L24
+frase;natsuyasumi ni nani wo suru tsumori desu ka;夏休みに何をするつもりですか;cosa hai intenzione di fare in estate?;なつやすみになにをするつもりですか;L24
+frase;toukyou kara kyouto made douyatte ikimasu ka;東京から京都までどうやって行きますか;come vai da Tokyo a Kyoto?;とうきょうからきょうとまでどうやっていきますか;L24
+frase;shinkansen de iku tsumori desu;新幹線で行くつもりです;ho intenzione di andare in Shinkansen;しんかんせんでいくつもりです;L24
+frase;shinkansen wa hayakute benri desu yo;新幹線は速くて便利ですよ;lo Shinkansen è veloce e comodo;しんかんせんははやくてべんりですよ;L24
+frase;itsuka nihon e ryokou suru tsumori desu;いつか日本へ旅行するつもりです;un giorno ho intenzione di viaggiare in Giappone;いつかにほんへりょこうするつもりです;L24
+frase;shashin wo torinagara machi wo arukitai desu;写真を撮りながら、町を歩きたいです;vorrei passeggiare per la città scattando foto;しゃしんをとりながら、まちをあるきたいです;L24
+frase;onsen ni haitta koto ga nai node isshido taiken shite mitai desu;温泉に入ったことがないので、一度体験してみたいです;non sono mai stato in un onsen, quindi vorrei provarlo una volta;おんせんにはいったことがないので、いちどたいけんしてみたいです;L24
+frase;nihon no densha wa itaria no densha yori benri da to omoimasu;日本の電車はイタリアの電車より便利だと思います;penso che i treni giapponesi siano più comodi di quelli italiani;にほんのでんしゃはイタリアのでんしゃよりべんりだとおもいます;L24
+frase;saigo ni itta kuni wa doko desu ka;最後に行った国はどこですか;qual è l'ultimo paese dove sei stato?;さいごにいったくにはどこですか;L24
+frase;saigo ni roma ni itta toki wa;最後にローマに行った時は;l'ultima volta che sono andato a Roma…;さいごにローマにいったときは;L24
+frase;jitsu wa tariatere wa watashi ga tsukurimashita;実は、タリアテッレは私が作りました;in realtà le tagliatelle le ho fatte io;じつは、タリアテッレはわたしがつくりました;L24
+frase;risubon wo arukimawarimashita;リスボンを歩き回りました;ho girato per Lisbona;リスボンをあるきまわりました;L24
+frase;doushite karutajirone desu ka;どうしてカルタジローネですか;perché Caltagirone?;どうしてカルタジローネですか;L24
+kanji;tsune / jou;常;ordinario / sempre;kun: つね・とこ | on: じょう — 日常生活(にちじょうせいかつ);L25
+kanji;taira / hei;平;piano / pace;kun: たい.ら・ひら | on: へい・びょう — 平日(へいじつ);L25
+kanji;fu (comune);普;comune / generale;on: ふ — 普段(ふだん);L25
+kanji;miga(ku) / ma;磨;lucidare / lavare (denti);kun: みが.く | on: ま — 歯を磨く(はをみがく);L25
+kanji;a(biru) / yoku;浴;farsi il bagno / esporsi;kun: あ.びる・あ.びせる | on: よく — シャワーを浴びる;L25
+kanji;ka(eru) / tai;替;sostituire / cambiare;kun: か.える・か.わる | on: たい — 着替える(きがえる);L25
+kanji;susu(gu) / taku;濯;sciacquare;kun: すす.ぐ | on: たく — 洗濯(せんたく);L25
+kanji;tsu(ku) / fu;付;attaccare / unire;kun: つ.く・つ.ける | on: ふ — 片付ける(かたづける);L25
+kanji;ta(ku) / sui;炊;cuocere (riso);kun: た.く | on: すい — 自炊(じすい);L25
+kanji;shiru / juu;汁;zuppa / brodo;kun: しる | on: じゅう — みそ汁(みそしる);L25
+kanji;taba / soku;束;fascio / promessa;kun: たば | on: そく — 約束(やくそく);L25
+kanji;isoga(shii) / bou;忙;occupato;kun: いそが.しい | on: ぼう — 忙しい(いそがしい);L25
+kanji;tsui(yasu) / hi;費;spendere / spesa;kun: つい.やす | on: ひ — 生活費(せいかつひ);L25
+kanji;kou (scuola);校;scuola;on: こう — 学校(がっこう);L25
+kanji;o(waru) / shuu;終;finire;kun: お.わる・お.える | on: しゅう — 終わる(おわる);L25
+kanji;haji(meru) / shi;始;iniziare;kun: はじ.める・はじ.まる | on: し — 始める(はじめる);L25
+kanji;tsuto(meru) / do;努;sforzarsi;kun: つと.める | on: ど — 努力(どりょく);L25
+kanji;chikara / ryoku;力;forza;kun: ちから | on: りょく・りき — 努力(どりょく);L25
+kanji;e(ru) / toku;得;ottenere;kun: え.る・う.る | on: とく — 得意(とくい);L25
+kanji;shiawa(se) / kou;幸;felicità;kun: さいわ.い・しあわ.せ・さち | on: こう — 幸せ(しあわせ);L25
+kanji;san;賛;approvare;on: さん — 賛成(さんせい);L25
+kanji;na(ru) / sei;成;diventare / riuscire;kun: な.る・な.す | on: せい・じょう — 賛成(さんせい);L25
+kanji;so(ru) / han;反;opposto / contro;kun: そ.る | on: はん・ほん・たん — 反対(はんたい);L25
+kanji;tsui / tai;対;contro / di fronte;on: たい・つい — 反対(はんたい);L25
+sostantivo;nichijou seikatsu;日常生活;vita quotidiana;にちじょうせいかつ;L25
+sostantivo;maiban;毎晩;ogni sera;まいばん;L25
+sostantivo;heijitsu;平日;giorni feriali;へいじつ;L25
+sostantivo;kyuujitsu;休日;giorno libero;きゅうじつ;L25
+espressione;kao wo arau;顔を洗う;lavarsi il viso;かおをあらう;L25
+espressione;ha wo migaku;歯を磨く;lavarsi i denti;はをみがく;L25
+espressione;shawaa wo abiru;シャワーを浴びる;fare la doccia;シャワーをあびる;L25
+sostantivo;asagohan (colazione);朝ご飯;colazione;あさごはん;L25
+sostantivo;hirugohan (pranzo);昼ご飯;pranzo;ひるごはん;L25
+sostantivo;yakusoku;約束;appuntamento / impegno / promessa;やくそく;L25
+aggettivo;isogashii;忙しい;impegnato;いそがしい;L25
+sostantivo;seikatsuhi;生活費;spese quotidiane;せいかつひ;L25
+sostantivo;kaji;家事;faccende domestiche;かじ;L25
+sostantivo;gaishoku;外食;mangiare fuori;がいしょく;L25
+sostantivo;jisui;自炊;cucinare a casa;じすい;L25
+sostantivo;miso shiru;みそ汁;zuppa di miso;みそしる;L25
+aggettivo;tokui;得意;bravo (in qualcosa);とくい;L25
+sostantivo;ichinichi juu;一日中;tutto il giorno;いちにちじゅう;L25
+espressione;saisho ni;最初に;per prima cosa;さいしょに;L25
+espressione;mazu;まず;innanzitutto;まず;L25
+sostantivo;rirakkusu;リラックス;relax;リラックス;L25
+verbo;kigaeru;着替える;cambiarsi (d'abito);きがえる;L25
+verbo;sentaku suru;洗濯する;fare il bucato;せんたくする;L25
+verbo;kaimono suru;買い物する;fare la spesa / shopping;かいものする;L25
+verbo;abiru;浴びる;fare la doccia / esporsi;あびる;L25
+verbo;migaku;磨く;lavare (denti) / lucidare;みがく;L25
+verbo;sugosu;過ごす;trascorrere (il tempo);すごす;L25
+verbo;suu;吸う;aspirare / fumare;すう;L25
+verbo;yameru;やめる;smettere;やめる;L25
+verbo;gaishoku suru;外食する;mangiare fuori;がいしょくする;L25
+verbo;jisui suru;自炊する;cucinare per sé;じすいする;L25
+verbo;sansei suru;賛成する;essere d'accordo;さんせいする;L25
+verbo;hantai suru;反対する;essere contrario;はんたいする;L25
+verbo;kuraberu;比べる;confrontare;くらべる;L25
+verbo;rirakkusu suru;リラックスする;rilassarsi;リラックスする;L25
+espressione;tari tari shimasu;〜たり〜たりします;fare cose come… e…;〜たり〜たりします;L25
+espressione;ato de;〜た後で;dopo aver…;〜たあとで;L25
+espressione;koto ga arimasu;〜ことがあります;a volte capita che… (verbo dizionario);〜ことがあります;L25
+espressione;ta koto ga arimasu vs koto ga arimasu;〜たことがある / 〜ことがある;esperienza (ta) / a volte (dizionario);〜たことがある / 〜ことがある;L25
+espressione;you ni shite iru;〜ようにしている;cerco di… (abitudine);〜ようにしている;L25
+espressione;nakute mo ii;〜なくてもいい;non serve… / non è necessario;〜なくてもいい;L25
+espressione;koto ga dekimasu;〜ことができます;posso… / sono in grado di;〜ことができます;L25
+espressione;you ni narimasu;〜ようになります;arrivare a… / diventare capace di;〜ようになります;L25
+espressione;shi shi;〜し、〜し;sia… sia… / e inoltre…;〜し、〜し;L25
+espressione;node;〜ので;siccome…;〜ので;L25
+espressione;to omoimasu;〜と思います;penso che…;〜とおもいます;L25
+espressione;watashi no iken de wa;私の意見では;secondo me;わたしのいけんでは;L25
+espressione;nazenara kara desu;なぜなら〜からです;perché…;なぜなら〜からです;L25
+espressione;watashi mo sou omoimasu;私もそう思います;lo penso anch'io;わたしもそうおもいます;L25
+espressione;tashika ni sou desu ne;確かにそうですね;è vero;たしかにそうですね;L25
+espressione;sore wa ii kangae da to omoimasu;それはいい考えだと思います;penso che sia una buona idea;それはいいかんがえだとおもいます;L25
+espressione;watashi wa sukoshi chigau to omoimasu;私は少し違うと思います;io la vedo un po' diversamente;わたしはすこしちがうとおもいます;L25
+espressione;sou desu ga;そうですが、〜;è vero, però…;そうですが、〜;L25
+espressione;sore mo ii desu ga;それもいいですが、〜;anche quello va bene, ma…;それもいいですが、〜;L25
+espressione;watashi no baai wa;私の場合は;nel mio caso;わたしのばあいは;L25
+frase;maiasa shichiji ni okimasu;毎朝7時に起きます;ogni mattina mi sveglio alle 7;まいあさしちじにおきます;L25
+frase;okite kara nani wo shimasu ka;起きてから、何をしますか;che cosa fai dopo esserti svegliato?;おきてから、なにをしますか;L25
+frase;kao wo aratte kara asa gohan wo tabemasu;顔を洗ってから、朝ご飯を食べます;mi lavo la faccia e poi faccio colazione;かおをあらってから、あさごはんをたべます;L25
+frase;isogashii hi wa tabenai koto mo arimasu;忙しい日は食べないこともあります;nei giorni impegnativi a volte non mangio;いそがしいひはたべないこともあります;L25
+frase;ongaku wo kikinagara ban gohan wo tsukurimasu;音楽を聞きながら、晩ご飯を作ります;preparo la cena ascoltando musica;おんがくをききながら、ばんごはんをつくります;L25
+frase;sono ato de terebi wo mitari hon wo yondari shimasu;その後で、テレビを見たり、本を読んだりします;dopo guardo la TV o leggo un libro;そのあとで、テレビをみたり、ほんをよんだりします;L25
+frase;maiasa sanjuppun gurai aruku you ni shite imasu;毎朝30分ぐらい歩くようにしています;cerco di camminare circa 30 minuti ogni mattina;まいあささんじゅっぷんぐらいあるくようにしています;L25
+frase;shuumatsu wa eiga wo mitari kaimono shitari shimasu;週末は映画を見たり、買い物したりします;nel weekend guardo film, faccio shopping e così via;しゅうまつはえいがをみたり、かいものしたりします;L25
+frase;neru mae ni ha wo migakimasu;寝る前に、歯を磨きます;prima di dormire mi lavo i denti;ねるまえに、はをみがきます;L25
+frase;asa gohan wo tabeta ato de shigoto ni ikimasu;朝ご飯を食べた後で、仕事に行きます;dopo colazione vado al lavoro;あさごはんをたべたあとで、しごとにいきます;L25
+frase;ongaku wo kikinagara shigoto ni ikimasu;音楽を聞きながら、仕事に行きます;ascolto musica mentre vado al lavoro;おんがくをききながら、しごとにいきます;L25
+frase;dekakeru mae ni shawaa wo abimasu;出かける前に、シャワーを浴びます;prima di uscire faccio la doccia;でかけるまえに、シャワーをあびます;L25
+frase;shigoto wo shite kara biiru wo nomi ni ikimasu;仕事をしてから、ビールを飲みに行きます;dopo il lavoro vado a bere una birra;しごとをしてから、ビールをのみにいきます;L25
+frase;asa hayaku okiru you ni shite imasu;朝早く起きるようにしています;cerco di svegliarmi presto la mattina;あさはやくおきるようにしています;L25
+frase;tokidoki yoru zutto gitaa wo hiku koto ga arimasu;ときどき、夜ずっとギターを弾くことがあります;a volte suono la chitarra tutta la sera;ときどき、よるずっとギターをひくことがあります;L25
+frase;kaji wo suru no ga suki desu ka;家事をするのが好きですか;ti piace fare i lavori domestici?;かじをするのがすきですか;L25
+frase;donna ongaku ga suki desu ka;どんな音楽が好きですか;che musica ti piace?;どんなおんがくがすきですか;L25
+frase;shuumatsu wa fudan nani wo shite imasu ka;週末は普段何をしていますか;cosa fai normalmente nel weekend?;しゅうまつはふだんなにをしていますか;L25
+frase;neru mae ni itsumo nani wo shimasu ka;寝る前に、いつも何をしますか;cosa fai di solito prima di dormire?;ねるまえに、いつもなにをしますか;L25
+frase;kenkou no tame ni nani ka ki wo tsukete imasu ka;健康のために、何か気をつけていますか;fai attenzione a qualcosa per la salute?;けんこうのために、なにかきをつけていますか;L25
+frase;mainichi tsuzukeru you ni shite iru shuukan wa nan desu ka;毎日続けるようにしている習慣は何ですか;quale abitudine cerchi di mantenere ogni giorno?;まいにちつづけるようにしているしゅうかんはなんですか;L25
+frase;gyuunyuu ni ireta shiriaru wo tabemasu;牛乳に入れたシリアルを食べます;mangio cereali nel latte;ぎゅうにゅうにいれたシリアルをたべます;L25
+frase;tokidoki wa suki desu;時々は好きです;a volte mi piace;ときどきはすきです;L25
+frase;risubon kara kaette kara;リスボンから帰ってから;dopo essere tornato da Lisbona;リスボンからかえってから;L25
+frase;nihon to itaria de wa asa gohan no shuukan ga chigau to omoimasu;日本とイタリアでは、朝ご飯の習慣が違うと思います;penso che in Giappone e in Italia le abitudini della colazione siano diverse;にほんとイタリアでは、あさごはんのしゅうかんがちがうとおもいます;L25
+frase;benri na seikatsu to shinpuru na seikatsu dochira ga ii;便利な生活とシンプルな生活、どちらがいい;vita comoda o vita semplice: quale è meglio?;べんりなせいかつとシンプルなせいかつ、どちらがいい;L25
+kanji;shi(ru) / chi;知;sapere / conoscere;kun: し.る | on: ち — お知らせ(おしらせ)・知る(しる);L26
+sostantivo;oshirase;お知らせ;avviso / comunicazione;おしらせ;L26
+sostantivo;yasumi no hi;休みの日;giorno di chiusura / giorno libero;やすみのひ;L26
+espressione;aite iru jikan;あいている時間;orario di apertura;あいているじかん;L26
+espressione;hitori (una persona);一人;una persona / da solo;ひとり;L26
+espressione;satsu;〜冊;contatore per libri (issatsu, nisatsu…);〜さつ;L26
+espressione;shuukan (durata in settimane);〜週間;durata in settimane (nishuukan = 2 settimane);〜しゅうかん;L26
+espressione;nichikan;〜日間;durata in giorni (muikakan = 6 giorni);〜にちかん;L26
+sostantivo;gakuseishou;学生証;tesserino da studente;がくせいしょう;L26
+sostantivo;namae;名前;nome;なまえ;L26
+sostantivo;keeki;ケーキ;torta;ケーキ;L26
+sostantivo;reizouko;冷蔵庫;frigorifero;れいぞうこ;L26
+sostantivo;omuraisu;オムライス;omurice;オムライス;L26
+sostantivo;karee;カレー;curry;カレー;L26
+sostantivo;apaato;アパート;appartamento / condominio;アパート;L26
+espressione;sangai;〜階;piano (sangai = terzo piano);〜かい;L26
+aggettivo;hiroi;広い;spazioso;ひろい;L26
+aggettivo;akarui;明るい;luminoso;あかるい;L26
+sostantivo;tori;鳥;uccello;とり;L26
+espressione;doko e mo ikimasen;どこへも行きません;non vado da nessuna parte;どこへもいきません;L26
+espressione;kara made;〜から〜まで;da… a…;〜から〜まで;L26
+espressione;te kureru;〜てくれる;fare qualcosa per me;〜てくれる;L26
+espressione;demo;でも;però / ma;でも;L26
+espressione;dakara;だから;perciò;だから;L26
+espressione;sorekara;それから;e poi;それから;L26
+espressione;totemo;とても;molto (con affermativo);とても;L26
+espressione;motte kimasu;持ってきます;porto (qui);もってきます;L26
+espressione;motte ikimasu;持って行きます;porto (là) / mi porto dietro;もっていきます;L26
+verbo;kariru;借りる;prendere in prestito;かりる;L26
+verbo;machigaeru;間違える;sbagliare;まちがえる;L26
+espressione;machigatta;間違った;sbagliato;まちがった;L26
+verbo;naku;鳴く;cantare / fare il verso (uccelli, animali);なく;L26
+verbo;kikoeru;聞こえる;si sente / è udibile;きこえる;L26
+verbo;aku;開く;aprirsi / essere aperto;あく;L26
+verbo;iu;言う;dire;いう;L26
+verbo;yakusoku suru;約束する;promettere / fissare un appuntamento;やくそくする;L26
+frase;heya wa amari hirokunai desu ga akarukute kirei desu;へやはあまりひろくないですが、あかるくてきれいです;la stanza non è molto grande ma è luminosa e pulita;へやはあまりひろくないですが、あかるくてきれいです;L26
+frase;mado no soto ni ookii kouen ga arimasu;まどのそとに大きいこうえんがあります;fuori dalla finestra c'è un grande parco;まどのそとにおおきいこうえんがあります;L26
+frase;totemo suki desu;この へやがとてもすきです;questa stanza mi piace molto;このへやがとてもすきです;L26
+frase;ame ga futte ita node suupaa e ikimasen deshita;あめがふっていたので、スーパーへ行きませんでした;siccome pioveva non sono andato al supermercato;あめがふっていたので、スーパーへいきませんでした;L26
+frase;reizouko ni tamago to gohan ga arimashita kara omuraisu wo tsukurimashita;れいぞうこにたまごとごはんがありましたから、オムライスを作りました;c'erano uova e riso nel frigo quindi ho fatto l'omurice;れいぞうこにたまごとごはんがありましたから、オムライスをつくりました;L26
+frase;tomodachi to hokkaidou e ryokou ni ikimasu;ともだちとほっかいどうへりょこうに行きます;vado in viaggio a Hokkaido con degli amici;ともだちとほっかいどうへりょこうにいきます;L26
+frase;hachigatsu tooka kara juugonichi made imasu;8月10日から15日までいます;ci sto dal 10 al 15 agosto;はちがつとおかからじゅうごにちまでいます;L26
+frase;watashi wa doko e mo ikimasen uchi de yukkuri yasumimasu;わたしはどこへも行きません。うちでゆっくりやすみます;non vado da nessuna parte, mi riposo a casa;わたしはどこへもいきません。うちでゆっくりやすみます;L26
+frase;kazoku ga keeki wo katte kuremashita;かぞくがケーキを買ってくれました;la famiglia mi ha comprato una torta;かぞくがケーキをかってくれました;L26
+frase;totemo oishikatta desu demo chotto amakatta desu;とてもおいしかったです。でも、ちょっとあまかったです;era molto buona, però un po' dolce;とてもおいしかったです。でも、ちょっとあまかったです;L26
+frase;rainen no tanjoubi ni resutoran de bangohan wo tabetai desu;らいねんのたんじょうびに、レストランでばんごはんを食べたいです;al compleanno dell'anno prossimo vorrei cenare al ristorante;らいねんのたんじょうびに、レストランでばんごはんをたべたいです;L26
+frase;densha ga okureta node nijihan ni tsukimashita;でんしゃがおくれたので、2じはんにつきました;il treno era in ritardo quindi sono arrivato alle 2:30;でんしゃがおくれたので、2じはんにつきました;L26
+frase;eki no chikaku no kissaten de matte iru yo;えきのちかくのきっさてんでまっているよ;ti sto aspettando in un bar vicino alla stazione;えきのちかくのきっさてんでまっているよ;L26
+frase;hon wa hitori gosatsu made nishuukan kariraremasu;本は一人5さつまで、2しゅうかんかりられます;si possono prendere fino a 5 libri a persona per 2 settimane;ほんはひとりごさつまで、にしゅうかんかりられます;L26
+frase;hajimete no hito wa namae to juusho ga wakaru mono wo motte kite kudasai;はじめての人は、なまえとじゅうしょがわかるものをもってきてください;chi viene la prima volta porti un documento con nome e indirizzo;はじめてのひとは、なまえとじゅうしょがわかるものをもってきてください;L26
+frase;maishuu suiyoubi ga yasumi no hi desu;まいしゅう水よう日が休みの日です;il giorno di chiusura è ogni mercoledì;まいしゅうすいようびがやすみのひです;L26
+kanji;kita / hoku;北;nord;kun: きた | on: ほく — 北口(きたぐち)・北(きた);L27
+kanji;minami / nan;南;sud;kun: みなみ | on: なん — 南口(みなみぐち)・南(みなみ);L27
+kanji;nishi / sei;西;ovest;kun: にし | on: せい・さい — 西口(にしぐち)・西(にし);L27
+kanji;yuu / seki;夕;sera;kun: ゆう | on: せき — 夕方(ゆうがた)・夕ご飯(ゆうごはん);L27
+kanji;inu / ken;犬;cane;kun: いぬ | on: けん — 犬(いぬ)・子犬(こいぬ);L27
+kanji;tama / gyoku;玉;sfera / gemma;kun: たま | on: ぎょく — けん玉(けんだま)・玉(たま);L27
+kanji;ou / (ou);王;re;kun: - | on: おう — 王(おう)・王子(おうじ);L27
+kanji;e / kai;絵;disegno / dipinto;kun: え | on: かい・え — 絵(え);L27
+kanji;aka(i) / seki;赤;rosso;kun: あか.い | on: せき・しゃく — 赤い(あかい)・赤(あか);L27
+kanji;ao(i) / sei;青;blu / azzurro;kun: あお.い | on: せい・しょう — 青い(あおい)・青(あお);L27
+kanji;kuro(i) / koku;黒;nero;kun: くろ.い | on: こく — 黒い(くろい)・黒(くろ);L27
+kanji;hiku(i) / tei;低;basso;kun: ひく.い | on: てい — 低い(ひくい);L27
+kanji;ko / shi (子);子;bambino;kun: こ | on: し・す — 子供(こども)・女の子(おんなのこ)・王子(おうじ);L27
+kanji;ushinau / shitsu;失;perdere;kun: うしな.う | on: しつ — 失礼(しつれい)・失敗(しっぱい);L27
+kanji;otto / fu;夫;marito;kun: おっと | on: ふ・ふう — 夫(おっと)・夫婦(ふうふ);L27
+sostantivo;nihongo;日本語;lingua giapponese;にほんご;L27
+sostantivo;kitaguchi;北口;uscita nord;きたぐち;L27
+sostantivo;minamiguchi;南口;uscita sud;みなみぐち;L27
+sostantivo;higashiguchi;東口;uscita est;ひがしぐち;L27
+sostantivo;nishiguchi;西口;uscita ovest;にしぐち;L27
+sostantivo;iriguchi;入り口;entrata;いりぐち;L27
+sostantivo;deguchi;出口;uscita;でぐち;L27
+sostantivo;gaikoku;外国;paese straniero;がいこく;L27
+sostantivo;gaikokujin;外国人;straniero;がいこくじん;L27
+sostantivo;denki;電気;elettricità / luce;でんき;L27
+sostantivo;denwa;電話;telefono;でんわ;L27
+sostantivo;kenkenma;けん玉;kendama (gioco giapponese);けんだま;L27
+sostantivo;ouji;王子;principe;おうじ;L27
+sostantivo;jisho;辞書;dizionario;じしょ;L27
+sostantivo;yuubinkyoku;郵便局;ufficio postale;ゆうびんきょく;L27
+aggettivo;kuroi;黒い;nero;くろい;L27
+aggettivo;akai;赤い;rosso;あかい;L27
+aggettivo;shiroi;白い;bianco;しろい;L27
+aggettivo;aoi;青い;blu;あおい;L27
+aggettivo;chiisai;小さい;piccolo;ちいさい;L27
+aggettivo;hikui;低い;basso;ひくい;L27
+frase;samukunakatta desu;さむくなかったです;non faceva freddo;さむくなかったです;L27
+frase;basu de kaisha e ikimasu;バスで会社へ行きます;vado in azienda in autobus;ばすでかいしゃへいきます;L27
+espressione;tomenaide kudasai;とめないでください;per favore non parcheggi;とめないでください;L27
+espressione;~nakute mo ii desu;〜なくてもいいです;non è necessario ~;なくてもいいです;L27
+frase;dare mo imasen;だれもいません;non c'è nessuno;だれもいません;L27
+espressione;~ni ikimasu (scopo);〜に行きます;vado a ~ (scopo);にいきます;L27
