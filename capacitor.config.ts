@@ -2,7 +2,7 @@ import type { CapacitorConfig } from '@capacitor/cli'
 
 const config: CapacitorConfig = {
   appId: 'com.nihongohigoro.app',
-  appName: '日本語ひごろ',
+  appName: 'Nihongo Higoro',
   webDir: 'dist',
   server: {
     androidScheme: 'https',
@@ -10,7 +10,7 @@ const config: CapacitorConfig = {
   plugins: {
     SplashScreen: {
       launchShowDuration: 1000,
-      backgroundColor: '#0f0f13',
+      backgroundColor: '#fdf5e6',
       showSpinner: false,
     },
   },

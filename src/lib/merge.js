@@ -23,6 +23,11 @@ export function lessonNumber(title) {
   return m ? parseInt(m[1], 10) : Infinity
 }
 
+// Title without the leading notebook emoji ("📗 Lezione 3 — …" → "Lezione 3 — …").
+export function cleanTitle(title) {
+  return String(title || '').replace(/^[\p{Extended_Pictographic}\uFE0F\u200D\s]+/u, '')
+}
+
 // Chronological order: by lesson number ascending (oldest first). Stable for
 // ties / number-less titles.
 export function sortLessons(lessons) {

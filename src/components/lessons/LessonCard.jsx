@@ -2,6 +2,7 @@ import { Fragment, useState } from 'react'
 import ReactMarkdown from 'react-markdown'
 import remarkGfm from 'remark-gfm'
 import rehypeRaw from 'rehype-raw'
+import { cleanTitle, lessonNumber } from '../../lib/merge.js'
 
 // --- helpers -------------------------------------------------------------
 
@@ -71,7 +72,7 @@ function extractHeadings(content, lessonId) {
 
 // --- component -----------------------------------------------------------
 
-export default function LessonCard({ lesson, defaultOpen = false, furigana = 'furigana', query = '' }) {
+export default function LessonCard({ lesson, color, defaultOpen = false, furigana = 'furigana', query = '' }) {
   const [manualOpen, setManualOpen] = useState(defaultOpen)
   const open = query ? true : manualOpen // searching forces the section open
 
@@ -114,7 +115,10 @@ export default function LessonCard({ lesson, defaultOpen = false, furigana = 'fu
         aria-expanded={open}
         className="tap flex w-full items-center justify-between gap-3 px-5 py-4 text-left transition hover:bg-accent-soft"
       >
-        <h2 className="text-base font-semibold text-txt sm:text-lg">{lesson.title}</h2>
+        <span className="flex min-w-0 items-center gap-3">
+          <Notebook color={color} number={lessonNumber(lesson.title)} />
+          <span className="text-base font-semibold text-txt sm:text-lg">{cleanTitle(lesson.title)}</span>
+        </span>
         <span
           className={['shrink-0 text-accent-500 transition-transform duration-300', open ? 'rotate-180' : ''].join(' ')}
           aria-hidden
@@ -152,5 +156,19 @@ export default function LessonCard({ lesson, defaultOpen = false, furigana = 'fu
         </div>
       )}
     </section>
+  )
+}
+
+// Little notebook with the lesson number on its cover.
+function Notebook({ color, number }) {
+  return (
+    <span
+      className="relative grid h-11 w-9 shrink-0 place-items-center overflow-hidden rounded-md pl-1.5 text-sm font-bold shadow-soft"
+      style={{ background: color.bg, color: color.ink }}
+      aria-hidden
+    >
+      <span className="absolute inset-y-0 left-0 w-1.5 bg-black/25" />
+      {Number.isFinite(number) ? number : '★'}
+    </span>
   )
 }

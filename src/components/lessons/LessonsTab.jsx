@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react'
 import LessonCard from './LessonCard.jsx'
-import { sortLessons } from '../../lib/merge.js'
+import { lessonNumber, sortLessons } from '../../lib/merge.js'
+import { assignNotebookColors, NOTEBOOK_COLORS } from '../../lib/notebookColors.js'
 import Empty from '../ui/Empty.jsx'
 
 export default function LessonsTab({ lessons, furigana = 'furigana' }) {
@@ -14,6 +15,12 @@ export default function LessonsTab({ lessons, furigana = 'furigana' }) {
       (l) => l.title.toLowerCase().includes(q) || (l.content || '').toLowerCase().includes(q),
     )
   }, [ordered, q])
+
+  // Colours follow the lesson number; neighbours in the visible list differ.
+  const colors = useMemo(
+    () => assignNotebookColors(filtered.map((l) => (Number.isFinite(lessonNumber(l.title)) ? lessonNumber(l.title) : l.title))),
+    [filtered],
+  )
 
   if (!lessons.length) {
     return (
@@ -48,7 +55,7 @@ export default function LessonsTab({ lessons, furigana = 'furigana' }) {
         <Empty icon="🔍" title="Nessun risultato" hint="Prova un altro termine di ricerca." />
       ) : (
         filtered.map((l, i) => (
-          <LessonCard key={l.title} lesson={l} defaultOpen={!q && i === 0} furigana={furigana} query={q} />
+          <LessonCard key={l.title} lesson={l} color={NOTEBOOK_COLORS[colors[i]]} defaultOpen={!q && i === 0} furigana={furigana} query={q} />
         ))
       )}
     </div>

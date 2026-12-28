@@ -193,10 +193,10 @@ export default function App() {
         {/* Header */}
         <header className="mb-6 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
           <div>
-            <h1 className="font-jp text-2xl font-bold tracking-tight text-txt sm:text-3xl">
-              <span className="text-accent-500">日本語</span>ひごろ
+            <h1 className="text-2xl font-bold tracking-tight text-txt sm:text-3xl">
+              <span className="text-accent-500">Nihongo</span> Higoro
             </h1>
-            <p className="mt-1 text-sm text-muted">Nihongo Higoro · impara il giapponese</p>
+            <p className="mt-1 text-sm text-muted">Impara il giapponese, un po’ ogni giorno</p>
           </div>
 
           <div className="flex flex-wrap items-center gap-2">

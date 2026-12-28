@@ -8,9 +8,9 @@ export default defineConfig({
     react(),
     VitePWA({
       registerType: 'autoUpdate',
-      includeAssets: ['torii.svg'],
+      includeAssets: ['favicon.ico', 'apple-touch-icon.png'],
       manifest: {
-        name: '日本語ひごろ',
+        name: 'Nihongo Higoro',
         short_name: 'Nihongo Higoro',
         description: 'Impara il giapponese: lezioni e flashcard, offline.',
         lang: 'it',
@@ -38,6 +38,7 @@ export default defineConfig({
     outDir: 'dist',
     emptyOutDir: true,
   },
+  test: { include: ['tests/**/*.test.js'] },
   // Same port for dev and preview so localStorage data (keyed by
   // http://localhost:5173) is shared between them.
   server: { port: 5173, strictPort: true },
