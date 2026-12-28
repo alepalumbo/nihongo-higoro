@@ -1,4 +1,4 @@
-# Building the Android APK — 日本語ひごろ
+# Building the Android APK — Nihongo Higoro
 
 The app is a Vite/React web app wrapped with **Capacitor**. It runs 100% offline
 after install (all data in the WebView `localStorage`; no backend, no network).
@@ -6,12 +6,12 @@ after install (all data in the WebView `localStorage`; no backend, no network).
 ## Prerequisites (one time)
 - Node.js 18+ and npm
 - **Android Studio** (includes the Android SDK + Gradle)
-- A JDK 17 (bundled with recent Android Studio)
+- A JDK 21 (bundled with recent Android Studio)
 
-> Network note: this machine intercepts TLS certificates. If `npm install`
-> fails with `UNABLE_TO_VERIFY_LEAF_SIGNATURE`, run installs with
-> `npm install --strict-ssl=false` (and for native binaries like `sharp`,
-> also set `NODE_TLS_REJECT_UNAUTHORIZED=0` for that command).
+> Network note: this network intercepts TLS. If `npm install` fails with
+> `UNABLE_TO_VERIFY_LEAF_SIGNATURE`, export the Windows root certificates to a
+> PEM file and set `NODE_EXTRA_CA_CERTS` to it (verification stays on). For git:
+> `git config --global http.sslBackend schannel`.
 
 ## Build steps (every time you change the app)
 1. Make changes to the React app (under `src/`).
@@ -45,21 +45,17 @@ cd android
 Output: `android/app/build/outputs/apk/debug/app-debug.apk`.
 
 ## Regenerating the app icon / splash
-Sources live in `assets/` (`icon-only.svg`, `icon-foreground.svg`,
-`icon-background.svg`, `splash.svg`, `splash-dark.svg`). To regenerate every
-density:
+The only source is `resources/icon.png` (square, at least 1024 px; it is never
+redrawn or stretched). This rebuilds favicon, PWA icons, `nihongo.ico`, the
+Android launcher icons (legacy + adaptive) and the splash screens:
 ```
-npx @capacitor/assets generate --android
+npm run icons
 ```
-> The headless rasterizer has no CJK font, so the icon uses a **torii** mark
-> instead of a kanji glyph. To use a kanji icon, drop a 1024×1024 PNG with the
-> glyph already rendered at `assets/icon-only.png` (+ `icon-foreground.png`) and
-> re-run the command.
 
 ## Key config
-- `capacitor.config.ts` — appId `com.nihongohigoro.app`, appName `日本語ひごろ`,
+- `capacitor.config.ts` — appId `com.nihongohigoro.app`, appName `Nihongo Higoro`,
   webDir `dist`, splash screen settings.
-- `vite.config.js` — `base: './'` so assets resolve inside the WebView.
+- `vite.config.js` — `base: '/'`: Capacitor and the PWA both serve the app from the root.
 - `android/app/src/main/AndroidManifest.xml` — offline-safe
   (`usesCleartextTraffic="false"`), storage permissions for the file picker,
   `screenOrientation="unspecified"` (portrait + landscape for tablets).
