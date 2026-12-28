@@ -66,3 +66,10 @@ npm run icons
 3. Force-close the app completely, turn on airplane mode, reopen.
 4. Cards and lessons must still be there and fully usable — confirms
    `localStorage` persistence and offline operation.
+
+## If the phone still shows the old version
+Up to version 1.0 the APK registered the PWA service worker, whose cache hid
+every update. Since 1.1 it is registered on the web only and `MainActivity`
+deletes the old one at startup (user data is kept). Raise `versionCode` /
+`versionName` in `android/app/build.gradle` at each release: the version shown
+in the phone's app info tells which APK is installed.

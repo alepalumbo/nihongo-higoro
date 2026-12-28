@@ -8,6 +8,7 @@ export default defineConfig({
     react(),
     VitePWA({
       registerType: 'autoUpdate',
+      injectRegister: false, // registered in src/main.jsx, on the web only
       manifest: {
         name: 'Nihongo Higoro',
         short_name: 'Nihongo Higoro',
