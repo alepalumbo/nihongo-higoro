@@ -4661,4 +4661,51 @@ Le quattro domande a scelta hanno come risposte: **2, 2, 1, 4**. Memo del panifi
 
 ---
 
-*Ultima lezione: Lezione 27 — 23 dicembre 2026*
+---
+
+# 📗 Lezione 28 — 30 dicembre 2026
+
+**Tema:** Modello d'esame **JLPT N5** (LiveABC): lessico e kanji, grammatica, lettura e ascolto. Più alcune frasi della giornata (Natale, regali, fratelli).
+
+## 📝 Risposte
+
+| Sezione | Risposte |
+|---|---|
+| 文字・語彙 問題1 (lettura) | 4 4 1 1 → つとめて · ぶんしょう · やおや · いつつ |
+| 文字・語彙 問題2 (kanji) | 1 3 1 → 起き · 上着 · 着て |
+| 文字・語彙 問題3 | 2 3 3 → じゅうぶんな · あげましょう · じゃまな |
+| 文字・語彙 問題4 | 2 4 → 空港 · 今日の朝 |
+| 文法 問題1 | 2 1 4 1 3 → 送って · 来ないで · から · から · 出しては |
+| 文法 問題2 (★) | 2 1 |
+| 文法 問題3 (tema di Lin) | 3 1 → 話したりします · 新しくなりました |
+| 読解 問題4 / 5 / 6 | 4 · 4 3 · 4 (ジョージ先生) |
+| 聴解 | 1 3 / 1 1 / 1 2 / 3 2 |
+
+## 🧭 Kanji nuovi
+Vedi le schede kanji L28 (勤 受 授 業 室 宿 店 弟 娘 男 女 歳 英 郵 階 隣 香 鳥 試 聴 基 礎 ecc.). Letture da ricordare: 勤める つとめる · 受ける うける · 授業 じゅぎょう · 研究室 けんきゅうしつ · 郵便局 ゆうびんきょく · 香水 こうすい · 歳 さい.
+
+## 📖 Grammatica
+
+| Struttura | Significato | Esempio |
+|---|---|---|
+| 〜てから | dopo aver fatto ~ | 帰ってきてから、ずっと寝ています |
+| 〜ては いけません | non si deve ~ | 大きい声を出してはいけません |
+| 〜たり〜たりする | fare cose come ~ e ~ | 食事をしたり、友達と話したりします |
+| 〜ないでください | per favore non ~ | 車で来ないでください |
+| 〜なければいけません | bisogna ~ | パスポートを見せなければいけません |
+| 〜なさい | imperativo gentile (genitori) | 早く起きなさい |
+| 〜に関して | riguardo a ~ | 作文に関して |
+| 全然 + negativo | per niente | 全然おいしくないです |
+| N + に + なります (età) | compiere ~ anni | 32歳になります |
+| A + に あげます | dare a ~ | 兄にトレーナーをあげました |
+| 兄 / 弟 | mio fratello maggiore / minore (parlando della propria famiglia) | 兄は会社員です |
+
+## 💬 Formule
+いってきます (esco) ↔ いってらっしゃい (a dopo) · ただいま (sono tornato) ↔ おかえりなさい · お出かけですか (esce?) · ちょっと郵便局まで
+
+## ⚠️ Trappole
+上着/下着 · 浮気/浮輪 · 起きる/置く · 買う/着る/切る/来る (て: 着て きて / 来て きて) · 8日 ようか, 5日 いつか, 10日 とおか
+
+---
+
+*Ultima lezione: Lezione 28 — 30 dicembre 2026*

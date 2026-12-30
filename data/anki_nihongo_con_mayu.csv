@@ -2077,3 +2077,79 @@ espressione;tomenaide kudasai;とめないでください;per favore non parcheg
 espressione;~nakute mo ii desu;〜なくてもいいです;non è necessario ~;なくてもいいです;L27
 frase;dare mo imasen;だれもいません;non c'è nessuno;だれもいません;L27
 espressione;~ni ikimasu (scopo);〜に行きます;vado a ~ (scopo);にいきます;L27
+kanji;jou / take (丈);丈;lunghezza / robusto;kun: たけ | on: じょう — 大丈夫(だいじょうぶ);L28
+kanji;boku / -;僕;io (maschile);kun: ぼく | on: ぼく — 僕(ぼく);L28
+kanji;zen / mattaku;全;tutto / intero;kun: まった.く・すべ.て | on: ぜん — 全然(ぜんぜん)・全部(ぜんぶ);L28
+kanji;kin / tsuto(meru);勤;lavorare per;kun: つと.める | on: きん — 勤める(つとめる)・勤務(きんむ);L28
+kanji;shu / to(ru);取;prendere;kun: と.る | on: しゅ — 取る(とる);L28
+kanji;ju / u(keru);受;ricevere / seguire;kun: う.ける | on: じゅ — 受ける(うける)・授業を受ける;L28
+kanji;dou / -;堂;sala / edificio;kun: - | on: どう — 食堂(しょくどう);L28
+kanji;jo / onna;女;donna;kun: おんな | on: じょ・にょ — 女(おんな)・彼女(かのじょ);L28
+kanji;musume / -;娘;figlia;kun: むすめ | on: じょう — 娘(むすめ);L28
+kanji;an / yasu(i);安;economico / tranquillo;kun: やす.い | on: あん — 安い(やすい);L28
+kanji;shitsu / muro;室;stanza;kun: むろ | on: しつ — 教室(きょうしつ)・研究室(けんきゅうしつ);L28
+kanji;shuku / yado;宿;alloggio;kun: やど | on: しゅく — 宿題(しゅくだい);L28
+kanji;ten / mise;店;negozio;kun: みせ | on: てん — 店(みせ)・喫茶店(きっさてん);L28
+kanji;tei / otouto;弟;fratello minore;kun: おとうと | on: てい・だい — 弟(おとうと);L28
+kanji;ju / -;授;insegnare / conferire;kun: さず.ける | on: じゅ — 授業(じゅぎょう);L28
+kanji;byou / ega(ku);描;disegnare;kun: えが.く・か.く | on: びょう — 描く(かく);L28
+kanji;son / mura;村;villaggio;kun: むら | on: そん — 村(むら)・中村(なかむら);L28
+kanji;gyou / waza;業;attività / lavoro;kun: わざ | on: ぎょう・ごう — 授業(じゅぎょう)・仕事・工業;L28
+kanji;hashi / kyou;橋;ponte;kun: はし | on: きょう — 橋(はし)・高橋(たかはし);L28
+kanji;sai / -;歳;anni (età);kun: - | on: さい・せい — 32歳(さんじゅうにさい);L28
+kanji;uki / fu;浮;galleggiare;kun: う.く | on: ふ — 浮気(うわき)・浮輪(うきわ);L28
+kanji;zen / shika(shi);然;naturale / così;kun: しか.し | on: ぜん・ねん — 全然(ぜんぜん)・自然(しぜん);L28
+kanji;you / mochi(iru);用;uso / affare;kun: もち.いる | on: よう — 用事(ようじ)・使用;L28
+kanji;dan / otoko;男;uomo;kun: おとこ | on: だん・なん — 男(おとこ)・男の人(おとこのひと);L28
+kanji;hyaku / momo;百;cento;kun: もも | on: ひゃく — 八百屋(やおや)・百(ひゃく);L28
+kanji;sara / -;皿;piatto;kun: さら | on: べい — お皿(おさら);L28
+kanji;ken / to(gu);研;studiare a fondo / lucidare;kun: と.ぐ | on: けん — 研究室(けんきゅうしつ);L28
+kanji;kyuu / kiwa(meru);究;approfondire;kun: きわ.める | on: きゅう — 研究(けんきゅう);L28
+kanji;kyuu / -;級;livello / classe;kun: - | on: きゅう — 上級(じょうきゅう)・中級(ちゅうきゅう);L28
+kanji;ei / -;英;Inghilterra / eccellente;kun: - | on: えい — 英語(えいご)・英作文(えいさくぶん);L28
+kanji;yuu / -;郵;posta;kun: - | on: ゆう — 郵便局(ゆうびんきょく);L28
+kanji;suzu / rei;鈴;campanello;kun: すず | on: りん・れい — 鈴木(すずき);L28
+kanji;kan / seki;関;barriera / riguardare;kun: せき | on: かん — 〜に関して(にかんして);L28
+kanji;kai / -;階;piano (edificio);kun: - | on: かい — 1階(いっかい)・2階(にかい);L28
+kanji;tonari / rin;隣;vicino / accanto;kun: とな.り | on: りん — 隣(となり);L28
+kanji;kou / kaori;香;profumo;kun: かお.り | on: こう — 香水(こうすい);L28
+kanji;tori / chou;鳥;uccello;kun: とり | on: ちょう — 鳥(とり);L28
+kanji;tan / -;誕;nascita;kun: - | on: たん — 誕生日(たんじょうび);L28
+kanji;ki / moto;基;base;kun: もと | on: き — 基礎(きそ);L28
+kanji;so / ishizue;礎;fondamenta;kun: いしずえ | on: そ — 基礎(きそ);L28
+kanji;shi / kokoro(miru);試;provare / esame;kun: こころ.みる・ため.す | on: し — 試合(しあい)・試験(しけん);L28
+kanji;chou / ki(ku);聴;ascoltare;kun: き.く | on: ちょう — 聴解(ちょうかい);L28
+verbo;tsutomeru;勤める;lavorare (presso);つとめる;L28
+sostantivo;yaoya;八百屋;fruttivendolo;やおや;L28
+numero;itsutsu;五つ;cinque (cose);いつつ;L28
+espressione;okinasai;起きなさい;alzati! (imperativo gentile);おきなさい;L28
+sostantivo;uwagi;上着;giacca;うわぎ;L28
+sostantivo;shitagi;下着;biancheria intima;したぎ;L28
+verbo;nugu;脱ぐ;togliersi (vestiti);ぬぐ;L28
+aggettivo;juubun na;十分な;sufficiente;じゅうぶんな;L28
+aggettivo;jama na;邪魔な;d'intralcio;じゃまな;L28
+sostantivo;shucchou;出張;trasferta di lavoro;しゅっちょう;L28
+sostantivo;kenkyuushitsu;研究室;studio del professore;けんきゅうしつ;L28
+sostantivo;youji;用事;impegno / faccenda;ようじ;L28
+sostantivo;shokudou;食堂;mensa / sala da pranzo;しょくどう;L28
+sostantivo;shukudai;宿題;compiti;しゅくだい;L28
+sostantivo;eisakubun;英作文;scrittura in inglese;えいさくぶん;L28
+giorno;shiasatte;明々後日;fra tre giorni;しあさって;L28
+sostantivo;otsuri;おつり;resto;おつり;L28
+saluto;ittekimasu;いってきます;esco (e torno);いってきます;L28
+saluto;itterasshai;いってらっしゃい;a dopo / buona giornata;いってらっしゃい;L28
+saluto;tadaima;ただいま;sono tornato;ただいま;L28
+frase;odekake desu ka;お出かけですか;esce?;おでかけですか;L28
+espressione;~tari ~tari suru;〜たり〜たりする;fare cose come ~ e ~;たりたりする;L28
+espressione;~ni kanshite;〜に関して;riguardo a ~;にかんして;L28
+espressione;zenzen~nai;全然〜ない;per niente;ぜんぜんない;L28
+sostantivo;kurisumasu;クリスマス;Natale;くりすます;L28
+sostantivo;toreenaa;トレーナー;felpa;とれーなー;L28
+sostantivo;paakaa;パーカー;felpa con cappuccio;ぱーかー;L28
+sostantivo;kousui;香水;profumo;こうすい;L28
+frase;takusan tabemashita;たくさん食べました;ho mangiato molto;たくさんたべました;L28
+frase;tabesugimashita;食べすぎました;ho mangiato troppo;たべすぎました;L28
+frase;onaka ga ippai desu;お腹がいっぱいです;sono pieno;おなかがいっぱいです;L28
+giorno;ichigatsu itsuka;1月5日;5 gennaio;いちがつ いつか;L28
+frase;sanjuu-ni sai;32歳;32 anni;さんじゅうにさい;L28
+espressione;~ni narimasu (eta);〜歳になります;compiere ~ anni;さいになります;L28

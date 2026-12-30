@@ -3349,5 +3349,159 @@
       "takatta": "tometakatta",
       "takunakatta": "tometakunakatta"
     }
+  },
+  {
+    "romaji": "tsutomeru",
+    "kana": "勤める",
+    "hiragana": "つとめる",
+    "italiano": "lavorare (presso)",
+    "gruppo": 2,
+    "forme": {
+      "presente_formale": "tsutomemasu",
+      "negativo_formale": "tsutomemasen",
+      "passato_formale": "tsutomemashita",
+      "passato_neg_formale": "tsutomemasen deshita",
+      "plain_past": "tsutometa",
+      "neg_informale": "tsutomenai",
+      "neg_informale_passato": "tsutomenakatta",
+      "forma_te": "tsutomete",
+      "forma_te_neg": "tsutomenakute",
+      "tai": "tsutometai",
+      "takunai": "tsutometakunai",
+      "takatta": "tsutometakatta",
+      "takunakatta": "tsutometakunakatta"
+    }
+  },
+  {
+    "romaji": "ukeru",
+    "kana": "受ける",
+    "hiragana": "うける",
+    "italiano": "ricevere / seguire (lezione)",
+    "gruppo": 2,
+    "forme": {
+      "presente_formale": "ukemasu",
+      "negativo_formale": "ukemasen",
+      "passato_formale": "ukemashita",
+      "passato_neg_formale": "ukemasen deshita",
+      "plain_past": "uketa",
+      "neg_informale": "ukenai",
+      "neg_informale_passato": "ukenakatta",
+      "forma_te": "ukete",
+      "forma_te_neg": "ukenakute",
+      "tai": "uketai",
+      "takunai": "uketakunai",
+      "takatta": "uketakatta",
+      "takunakatta": "uketakunakatta"
+    }
+  },
+  {
+    "romaji": "nugu",
+    "kana": "脱ぐ",
+    "hiragana": "ぬぐ",
+    "italiano": "togliersi (vestiti)",
+    "gruppo": 1,
+    "forme": {
+      "presente_formale": "nugimasu",
+      "negativo_formale": "nugimasen",
+      "passato_formale": "nugimashita",
+      "passato_neg_formale": "nugimasen deshita",
+      "plain_past": "nuida",
+      "neg_informale": "nuganai",
+      "neg_informale_passato": "nuganakatta",
+      "forma_te": "nuide",
+      "forma_te_neg": "nuganakute",
+      "tai": "nugitai",
+      "takunai": "nugitakunai",
+      "takatta": "nugitakatta",
+      "takunakatta": "nugitakunakatta"
+    }
+  },
+  {
+    "romaji": "okuru",
+    "kana": "送る",
+    "hiragana": "おくる",
+    "italiano": "inviare / spedire",
+    "gruppo": 1,
+    "forme": {
+      "presente_formale": "okurimasu",
+      "negativo_formale": "okurimasen",
+      "passato_formale": "okurimashita",
+      "passato_neg_formale": "okurimasen deshita",
+      "plain_past": "okutta",
+      "neg_informale": "okuranai",
+      "neg_informale_passato": "okuranakatta",
+      "forma_te": "okutte",
+      "forma_te_neg": "okuranakute",
+      "tai": "okuritai",
+      "takunai": "okuritakunai",
+      "takatta": "okuritakatta",
+      "takunakatta": "okuritakunakatta"
+    }
+  },
+  {
+    "romaji": "miseru",
+    "kana": "見せる",
+    "hiragana": "みせる",
+    "italiano": "mostrare",
+    "gruppo": 2,
+    "forme": {
+      "presente_formale": "misemasu",
+      "negativo_formale": "misemasen",
+      "passato_formale": "misemashita",
+      "passato_neg_formale": "misemasen deshita",
+      "plain_past": "miseta",
+      "neg_informale": "misenai",
+      "neg_informale_passato": "misenakatta",
+      "forma_te": "misete",
+      "forma_te_neg": "misenakute",
+      "tai": "misetai",
+      "takunai": "misetakunai",
+      "takatta": "misetakatta",
+      "takunakatta": "misetakunakatta"
+    }
+  },
+  {
+    "romaji": "katsu",
+    "kana": "勝つ",
+    "hiragana": "かつ",
+    "italiano": "vincere",
+    "gruppo": 1,
+    "forme": {
+      "presente_formale": "kachimasu",
+      "negativo_formale": "kachimasen",
+      "passato_formale": "kachimashita",
+      "passato_neg_formale": "kachimasen deshita",
+      "plain_past": "katta",
+      "neg_informale": "katanai",
+      "neg_informale_passato": "katanakatta",
+      "forma_te": "katte",
+      "forma_te_neg": "katanakute",
+      "tai": "kachitai",
+      "takunai": "kachitakunai",
+      "takatta": "kachitakatta",
+      "takunakatta": "kachitakunakatta"
+    }
+  },
+  {
+    "romaji": "tooru",
+    "kana": "通る",
+    "hiragana": "とおる",
+    "italiano": "passare",
+    "gruppo": 1,
+    "forme": {
+      "presente_formale": "toorimasu",
+      "negativo_formale": "toorimasen",
+      "passato_formale": "toorimashita",
+      "passato_neg_formale": "toorimasen deshita",
+      "plain_past": "tootta",
+      "neg_informale": "tooranai",
+      "neg_informale_passato": "tooranakatta",
+      "forma_te": "tootte",
+      "forma_te_neg": "tooranakute",
+      "tai": "tooritai",
+      "takunai": "tooritakunai",
+      "takatta": "tooritakatta",
+      "takunakatta": "tooritakunakatta"
+    }
   }
 ]
